@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<!--
+  ============================================================
+  ANGOLA DESPORTO - Página: Sobre
+  ============================================================
+
+  Tecnologias utilizadas:
+  - HTML5 semântico (header, nav, main, section, article, aside, footer)
+  - CSS3 puro (custom properties, flexbox, grid, animações, media queries)
+  - Zero dependências externas (exceto Google Fonts)
+
+  Estrutura do documento:
+  1. Header (cabeçalho fixo com navegação)
+  2. Conteúdo institucional (missão, equipa, contato)
+  3. Links úteis e Newsletter
+
+  Autor: Angola Desporto
+  Data: Fevereiro 2026
+  ============================================================
+-->
+<html lang="pt">
+<head>
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="shortcut icon" href="img/favicon.ico">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GIBÉLÉ NEWS — Sobre Nós</title>
+  <link rel="stylesheet" href="css/styles.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Saltar para o conteúdo</a>
+
+  <header class="site-header">
+    <!-- Barra superior com data e links secundarios -->
+    <div class="header-top-bar">
+      <!-- Data e localizacao -->
+      <span class="header-date">Luanda, Angola | 23 de Abril de 2026</span>
+      
+      <!-- Links secundarios - visiveis apenas em tablet+ -->
+      <div class="header-top-links">
+        <a href="sobre.html">Sobre</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="publicidade.html">Publicidade</a>
+      </div>
+    </div>
+
+    <!-- Seccao principal: logo e pesquisa -->
+    <div class="header-main">
+      <!-- Marca/Logo do site -->
+      <div class="header-brand">
+        <!-- Imagem do logo -->
+        <div class="header-logo-icon">
+          <img src="img/logo-new.png" alt="GIBÉLÉ NEWS - O Pulsar do Desporto Angolano" class="header-logo-image">
+        </div>
+        <div class="header-brand-text">
+          <h1 class="header-title">GIBÉLÉ NEWS</h1>
+          <p class="header-subtitle">O Pulsar do Desporto Angolano</p>
+        </div>
+      </div>
+
+      <!-- Campo de pesquisa - visivel apenas em desktop -->
+      <div class="header-search">
+        <div class="search-box">
+          <!-- Icone de lupa SVG -->
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"/>
+            <path d="m21 21-4.3-4.3"/>
+          </svg>
+          <!-- Input de pesquisa com label acessivel -->
+          <input type="search" placeholder="Pesquisar..." class="search-input" aria-label="Pesquisar no site">
+        </div>
+      </div>
+    </div>
+    <nav class="header-nav">
+      <a href="index.html" class="nav-link">Inicio</a>
+      <a href="futebol.html" class="nav-link">Futebol</a>
+      <a href="basquetebol.html" class="nav-link">Basquetebol</a>
+      <a href="andebol.html" class="nav-link">Andebol</a>
+      <a href="atletismo.html" class="nav-link">Atletismo</a>
+      <a href="sobre.html" class="nav-link nav-link--active">SOBRE</a>
+    </nav>
+  </header>
+
+  <div class="overlay-fundo"></div>
+
+  <main id="main-content" class="sobre-main">
+    <h1 class="font-display sobre-title">Sobre o GIBÉLÉ NEWS</h1>
+    <p class="sobre-text">O GIBÉLÉ NEWS é a sua fonte número um para notícias desportivas em Angola. Nosso compromisso é trazer as informações mais atualizadas e precisas sobre o futebol, basquetebol, andebol e todas as modalidades que fazem vibrar o coração dos angolanos.</p>
+    <p class="sobre-text">Nascido da paixão pelo desporto nacional, nosso portal busca elevar o jornalismo desportivo em Angola através de tecnologia moderna e uma interface intuitiva, sem abrir mão das raízes que nos unem.</p>
+
+    <!-- INSTITUCIONAL: Seções com âncoras para links do rodapé -->
+    <section id="sobre-nos" class="sobre-section">
+      <h2 class="section-title font-display">Sobre Nós</h2>
+      <p>A GIBÉLÉ NEWS é um projeto editorial independente dedicado a cobrir o desporto angolano com precisão, ética e paixão. Fundado por jornalistas e entusiastas do desporto, o portal publica notícias, análises e entrevistas que procuram valorizar as modalidades nacionais.</p>
+    </section>
+
+    <section id="equipa-editorial" class="sobre-section">
+      <h2 class="section-title font-display">Equipa Editorial</h2>
+      <p>A nossa equipa editorial é composta por repórteres, editores e analistas com experiência no contexto desportivo angolano e internacional. Trabalhamos diariamente para oferecer conteúdos rigorosos e contextualizados.</p>
+      <ul>
+        <li>Andrade Pacheco — Editor Chefe</li>
+        <li>Stenio Carvalho — Analista Desportiva</li>
+        <li>Alex Iova — Comentador</li>
+      </ul>
+    </section>
+
+    <section id="termos-de-uso" class="sobre-section">
+      <h2 class="section-title font-display">Termos de Uso</h2>
+      <p>Ao usar este site concorda com os nossos termos de uso, que regem a utilização do conteúdo, direitos de autor e responsabilidades. É proibida a reprodução integral dos conteúdos sem autorização prévia.</p>
+    </section>
+
+    <section id="politica-privacidade" class="sobre-section">
+      <h2 class="section-title font-display">Política de Privacidade</h2>
+      <p>Respeitamos a sua privacidade. Coletamos apenas dados necessários para enviar newsletters e melhorar a experiência do utilizador. Consulte esta secção para detalhes sobre cookies e tratamento de dados.</p>
+    </section>
+
+    <!-- ============================================================
+         NEWSLETTER (Subscricao)
+         Seccao centralizada com formulario para subscricao
+         de newsletter por email. O formulario tem validacao
+         nativa do HTML5 com atributo required e type="email".
+         ============================================================ -->
+    <section class="newsletter-section" aria-label="Newsletter">
+      <div class="newsletter-container">
+        <h2 class="newsletter-title font-display">Receba as Noticias</h2>
+        <p class="newsletter-description">
+          Subscreva a nossa newsletter e receba as melhores noticias do desporto 
+          angolano directamente no seu email.
+        </p>
+        <!-- Formulario com validacao HTML5 nativa -->
+        <form class="newsletter-form">
+          <!-- Label acessivel escondida visualmente -->
+          <label for="newsletter-email" class="sr-only">O seu email</label>
+          <!-- Campo de email com validacao nativa -->
+          <input 
+            id="newsletter-email" 
+            type="email" 
+            placeholder="O seu email..." 
+            class="newsletter-input" 
+            required
+          >
+          <!-- Botao de submissao -->
+          <button type="submit" class="newsletter-button">Subscrever</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer">
+    
+    <!-- Grid do rodape -->
+    <div class="footer-grid">
+      
+      <!-- Coluna 1: Marca -->
+      <div>
+        <div class="footer-brand">
+          <!-- Icone pequeno do logo -->
+          <div class="footer-logo-icon">
+            <img src="img/logo-new.png" alt="GIBÉLÉ NEWS" class="footer-logo-img">
+          </div>
+          <span class="footer-brand-name font-display">GIBÉLÉ NEWS</span>
+        </div>
+        <p class="footer-brand-description">
+          O portal de referencia do desporto angolano. Noticias, resultados, 
+          analises e muito mais.
+        </p>
+      </div>
+
+      <!-- Coluna 2: Modalidades -->
+      <div>
+        <h3 class="footer-column-title">Modalidades</h3>
+        <ul class="footer-links">
+          <li><a href="#">Futebol</a></li>
+          <li><a href="#">Basquetebol</a></li>
+          <li><a href="#">Andebol</a></li>
+          <li><a href="#">Atletismo</a></li>
+        </ul>
+      </div>
+
+      <!-- Coluna 3: Competicoes -->
+      <div>
+        <h3 class="footer-column-title">Competicoes</h3>
+        <ul class="footer-links">
+          <li><a href="#">Girabola</a></li>
+          <li><a href="#">Taca de Angola</a></li>
+          <li><a href="#">Supertaca</a></li>
+          <li><a href="#">Liga Africana</a></li>
+          <li><a href="#">CAN</a></li>
+          <li><a href="#">Qualificacao Mundial</a></li>
+        </ul>
+      </div>
+
+      <!-- Coluna 4: Institucional -->
+      <div>
+        <h3 class="footer-column-title">Institucional</h3>
+        <ul class="footer-links">
+          <li><a href="#sobre-nos">Sobre Nos</a></li>
+          <li><a href="#equipa-editorial">Equipa Editorial</a></li>
+          <li><a href="#termos-de-uso">Termos de Uso</a></li>
+          <li><a href="#politica-privacidade">Politica de Privacidade</a></li>
+        </ul>
+      </div>
+    </div>
+
+      <!-- Seccao Adicional: Redes Sociais -->
+      <div class="footer-social-section">
+        <h3 class="font-display">Siga-nos</h3>
+        <p>Receba as notícias em primeira mão nas nossas redes sociais.</p>
+        <div class="social-links">
+          <a href="#" class="social-link">Facebook</a>
+          <a href="#" class="social-link">Instagram</a>
+        </div>
+      </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+<script src="js/interactions.js"></script></body>
+</html>

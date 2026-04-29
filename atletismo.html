@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<!--
+  ============================================================
+  ANGOLA DESPORTO - Página: Atletismo
+  ============================================================
+
+  Tecnologias utilizadas:
+  - HTML5 semântico (header, nav, main, section, article, aside, footer)
+  - CSS3 puro (custom properties, flexbox, grid, animações, media queries)
+  - Zero dependências externas (exceto Google Fonts)
+
+  Estrutura do documento:
+  1. Header (cabeçalho fixo com navegação)
+  2. Hero Section (notícia de destaque)
+  3. Últimas Notícias (grid de artigos)
+  4. Modalidades (categorias desportivas)
+  5. Opinião e Newsletter
+
+  Autor: Angola Desporto
+  Data: Fevereiro 2026
+  ============================================================
+-->
+<html lang="pt">
+<head>
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="shortcut icon" href="img/favicon.ico">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GIBÉLÉ NEWS — Atletismo Angolano</title>
+  <link rel="stylesheet" href="css/styles.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Saltar para o conteúdo</a>
+
+  <!-- ============================================================
+       HEADER (CABECALHO)
+       Cabecalho fixo no topo com 3 seccoes:
+       1. Barra superior (data + links)
+       2. Marca (logo + pesquisa)
+       3. Navegacao por categorias
+       ============================================================ -->
+  <header class="site-header">
+    
+    <!-- Barra superior com data e links secundarios -->
+    <div class="header-top-bar">
+      <!-- Data e localizacao -->
+      <span class="header-date">Luanda, Angola | 23 de Abril de 2026</span>
+      
+      <!-- Links secundarios - visiveis apenas em tablet+ -->
+      <div class="header-top-links">
+        <a href="sobre.html">Sobre</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="publicidade.html">Publicidade</a>
+      </div>
+    </div>
+
+    <!-- Seccao principal: logo e pesquisa -->
+    <div class="header-main">
+      <!-- Marca/Logo do site -->
+      <div class="header-brand">
+        <!-- Imagem do logo -->
+        <div class="header-logo-icon">
+          <img src="img/logo-new.png" alt="GIBÉLÉ NEWS - O Pulsar do Desporto Angolano" class="header-logo-image">
+        </div>
+        <div class="header-brand-text">
+          <h1 class="header-title">GIBÉLÉ NEWS</h1>
+          <p class="header-subtitle">O Pulsar do Desporto Angolano</p>
+        </div>
+      </div>
+
+      <!-- Campo de pesquisa - visivel apenas em desktop -->
+      <div class="header-search">
+        <div class="search-box">
+          <!-- Icone de lupa SVG -->
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"/>
+            <path d="m21 21-4.3-4.3"/>
+          </svg>
+          <!-- Input de pesquisa com label acessivel -->
+          <input type="search" placeholder="Pesquisar..." class="search-input" aria-label="Pesquisar no site">
+        </div>
+      </div>
+    </div>
+
+    <!-- Navegacao principal por categorias -->
+    <nav class="header-nav" aria-label="Menu principal">
+      <!-- Link activo tem a classe nav-link--active -->
+      <a href="index.html" class="nav-link">Inicio</a>
+      <a href="futebol.html" class="nav-link">Futebol</a>
+      <a href="basquetebol.html" class="nav-link">Basquetebol</a>
+      <a href="andebol.html" class="nav-link">Andebol</a>
+      <a href="atletismo.html" class="nav-link nav-link--active">Atletismo</a>
+      <a href="sobre.html" class="nav-link">SOBRE</a>
+    </nav>
+  </header>
+
+  <div class="overlay-fundo"></div>
+
+  <!-- Conteudo principal do site -->
+  <main id="main-content">
+
+    <!-- ============================================================
+         HERO SECTION (Noticia de Destaque)
+         Layout em grid: artigo principal grande (2/3)
+         e dois artigos secundarios empilhados (1/3).
+         As imagens tem gradiente escuro por cima para
+         garantir legibilidade do texto sobreposto.
+         ============================================================ -->
+    <section class="hero-section" aria-label="Noticia em destaque">
+      <div class="hero-grid">
+        
+        <!-- Artigo principal de destaque -->
+        <article class="hero-main">
+          <div class="hero-main-image">
+            <!-- Imagem do destaque com alt text descritivo -->
+            <img src="img/interclube 50 anos.png" alt="Taça dos Campeões Africanos de Andebol">
+            <!-- Gradiente sobre a imagem para legibilidade -->
+            <div class="hero-overlay"></div>
+            <!-- Conteudo textual posicionado no fundo da imagem -->
+            <div class="hero-main-content">
+              <!-- Badge de categoria -->
+              <span class="badge badge--primary">Destaque</span>
+              <!-- Titulo da noticia principal -->
+              <h2 class="hero-main-title font-display">
+                <a href="#">Marcelino Jaime vence Corrida Pedestre “Interclube 50 anos” na Marginal de Luanda</a>
+              </h2>
+              <!-- Resumo da noticia -->
+              <p class="hero-main-excerpt">
+             O vencedor da prova, que contou com a participação do ministro do Interior, Manuel Homem, arrecadou o prémio monetário de 300 mil kwanzas. Na classe feminina, Luacia Kapingala foi a mais rápida, com o tempo de 37 minutos e 21 segundos.
+              <!-- Metadados: autor e data -->
+              <div class="article-meta">
+                <span>Por Andrade Pacheco</span>
+                <span class="article-meta-separator" aria-hidden="true">|</span>
+                <time datetime="2026-02-16" class="article-date">16 fev 2026</time>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Artigos secundarios (empilhados verticalmente) -->
+        <div class="hero-side">
+          
+          <!-- Artigo secundario 1: Basquetebol -->
+          <article class="hero-side-article">
+            <div class="hero-side-image">
+              <img src="img/falta de competicoes atletismo.png" alt="">
+              <div class="hero-side-overlay"></div>
+              <div class="hero-side-content">
+                <span class="badge badge--secondary">Atletismo</span>
+                <h3 class="hero-side-title font-display">
+                  <a href="#">Falta de competições oficiais de atletismo ″empurra″ atletas para corporativas</a>
+                </h3>
+                <time datetime="2025-07-31" class="article-date">31 Dez 2025</time>
+              </div>
+            </div>
+          </article>
+
+          <!-- Artigo secundario 2: Atletismo -->
+          <article class="hero-side-article">
+            <div class="hero-side-image">
+              <img src="img/falha ao podio atletismo.png" alt="">
+              <div class="hero-side-overlay"></div>
+              <div class="hero-side-content">
+                <span class="badge badge--primary">Atletismo</span>
+                <h3 class="hero-side-title font-display">
+                  <a href="#">Jogos Africanos da Juventude: Atletismo falha pódio</a>
+                </h3>
+                <time datetime="2026-01-15" class="article-date">29 Jan 2026</time>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+     <!-- ============================================================
+         ULTIMAS NOTICIAS (News Grid)
+         Grid responsiva de artigos: 
+         1 coluna (mobile) > 2 colunas (tablet) > 4 colunas (desktop)
+         Cada cartao tem imagem, badge de categoria, titulo,
+         excerto e metadados.
+         ============================================================ -->
+
+    <section class="news-section">
+      <div class="section-header">
+        <div class="section-title-group">
+          <div class="section-bar section-bar--primary"></div>
+          <h2 class="section-title font-display">Atletismo Angolano</h2>
+        </div>
+      </div>
+
+      <div class="news-grid">
+        <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/adelaide machado atletismo.png" alt="São Silvestre 2026">
+            <div class="news-card-badge"><span class="badge badge--primary">São Silvestre</span></div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">Adelaide Machado brilha na 69.ª Edição da São Silvestre</h3>
+            <p class="news-card-excerpt">ATLETAS DO INTERCLUBE CONQUISTAM DOIS LUGARES NO PÓDIO DA SÃO SILVESTRE INTERNACIONAL DE LUANDA
+Dois atletas do Interclube Adelaide Machado e Regina Rebeca conquistaram, nesta noite (31.12.24), o 2º  e o 3º lugar, em feminino, da tradicional corrida pedestre, São Silvestre Internacional de Luanda, depois de percorrer 10 km, atingindo à meta no estádio dos Coqueiros.
+Na prova, em que participaram mais de 300 pessoas, entre profissionais nacionais e internacionais, bem como, amadores, a agremiação afecto ao Ministério do Interior participou com 10 atletas, dos quais seis masculinos e quatro femininos.
+Sublinhe-se que, esta foi a 68ª edição, da maior prova de fim de ano da modalidade, disputado anualmente na capital do País.</p>
+            
+            <div class="news-card-meta"><span>Stenio Carvalho</span> | <time>Jan 2026</time></div>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/campo de atletismo.png" alt="Pistas de Tartan">
+            <div class="news-card-badge"><span class="badge badge--secondary">Infraestrutura</span></div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">Angola terá duas novas pistas de tartan a médio prazo</h3>
+            <p class="news-card-excerpt">O Presidente da República, João Lourenço, inaugura, hoje, em Caxito, província do Bengo, o Complexo Desportivo Paralímpico José Armando Sayovo, localizado no bairro Bucula, município do Dande, no âmbito das celebrações dos 50 Anos de Independência Nacional.
+              Erguida numa área de cerca de 15 hectares (equivalente a 15 campos de futebol), a infra-estrutura moder- na foi concebida para inspirar e suportar o crescimento contínuo do desporto na província, e não só.
+
+O Complexo de Alto Rendimento dispõe de um campo de futebol de relva sintética, pista de tartan para a prática de atletismo, incluindo o lançamento de dardo, peso e martelo, piscina olímpica de 50x25 metros e pavilhão multiuso (basquetebol, andebol, futsal, voleibol, hóquei em patins e ténis de mesa).
+
+A estrutura física conta com uma área comercial, 68 dormitórios para 250 atletas, refeitório com 150 lugares, enfermaria, áreas administrativas e lazer e parque de estacionamento com capacidade para 50 de viaturas.
+
+Com a construção do empreendimento desportivo, Angola faz história e torna-se num dos países da África Austral a possuir uma infra-estrutura de grande dimensão com inovação tecnológica, pensada para proporcionar momentos inesquecíveis que celebram a paixão pelo desporto.
+
+Orçado em 70 milhões de dólares, o imóvel foi desenhado para ser um catalisador do Desporto Adaptado no país, com o propósito de formar novos talentos e oferecer melhores condições, quer de preparação, quer de competição para atletas paralímpicos e convencionais.
+
+O acto de consignação da empreitada e lançamento da primeira pedra, em homenagem ao ex-recordista paralímpico, ocorreu em Junho de 2022 e, um ano depois tiveram início as obras. 
+</p>
+           
+            <div class="news-card-meta"><span>Admin</span> | <time>out 2025</time></div>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/A evolucao do atletismo.png" alt="evolucao do atletismo angolano">
+            <div class="news-card-badge"><span class="badge badge--primary">História</span></div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">A Evolução do Atletismo Angolano: A Influência da F.A.A. no Desenvolvimento Esportivo</h3>
+            <p class="news-card-excerpt">A Fundação e o Crescimento da F.A.A.
+A Federação Angolana de Atletismo (F.A.A.) foi estabelecida em 1979, em um contexto em que o atletismo começava a ganhar espaço no panorama esportivo nacional. O principal objetivo da F.A.A. ao ser fundada era promover o desenvolvimento do atletismo em todas as suas vertentes, criando condições adequadas para a prática dessa modalidade no país. A missão da entidade envolvia não apenas a participação em competições internacionais, mas também o fomento à formação de atletas locais, treinadores e dirigentes, garantindo que Angola tivesse uma representação sólida no atletismo global.
+
+Ao longo dos anos, a F.A.A. desempenhou um papel crucial na regulamentação da prática do atletismo em Angola. Com a criação de normas e diretrizes, a federação assegurou que as competições fossem organizadas de maneira profissional, respeitando os padrões internacionais. Isso não apenas elevou a qualidade das competições, mas também ajudou a aumentar o interesse do público e dos jovens atletas pela modalidade. As iniciativas da F.A.A. atraíram patrocinadores e parceiros estratégicos, que viabilizaram investimentos significativos no atletismo angolano, com destaque para a realização de eventos e competições.
+
+Entre as principais conquistas da F.A.A. estão os diversos títulos continentais e a participação em eventos mundiais, que elevaram o nome de Angola no cenário esportivo. A federação também tem promovido programas de desenvolvimento, visando a inclusão social e a descoberta de novos talentos. Essas ações não apenas contribuíram para o crescimento da modalidade, mas também para a valorização do esporte como um meio de integração e desenvolvimento pessoal e comunitário. A trajetória da F.A.A. reflete um compromisso constante com a qualidade e a evolução do atletismo em Angola, solidificando sua importância na cultura esportiva do país.
+</p>   
+            <div class="news-card-meta"><span>Redação</span> | <time>Jan 2026</time></div>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/Manuel Homem atletismo.png" alt="São Silvestre 2026">
+            <div class="news-card-badge"><span class="badge badge--primary">São Silvestre</span></div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">Manuel Homem participa na corrida de atletismo Interclube 50 Anos</h3>
+            <p class="news-card-excerpt">O ministro do Interior, Manuel Homem, foi um dos atletas’ a participar, este Domingo, na corrida de atletismo Interclube 50 anos’, em alusão ao meio século de existência deste clube desportivo.
+
+16 de Fevereiro, 2026
+: Facebook Manuel Homem
+Facebook Manuel Homem
+"Mais do que uma corrida, é uma disposição para a boa saúde, nestes 50 anos do Interclube", afirmou Manuel Homem, citado num vídeo divulgado na sua página de Facebook e a que o VerAngola teve acesso.
+
+O governante também salientou que a iniciativa representa mais do que uma celebração, sendo também uma forma de "promover uma condição de vida que todos" deviam colocar na "agenda".
+
+"Mais do que celebrar, promover uma condição de vida que todos devíamos colocar na nossa agenda. Cinco minutos, dez minutos, meia hora, praticar exercício físico é fundamental para a boa disposição, mas também para uma melhoria da nossa coordenação motora, para pensar melhor, porque de facto um país que se quer desenvolver deve apostar em factores sociais que potenciam esse desenvolvimento e o desporto, sem sobra de dúvidas, é parte desta iniciativa que devemos todos continuar a privilegiar", afirmou.
+
+Numa outra publicação a que o VerAngola teve acesso, o titular da pasta do Interior considerou que a corrida também serviu de homenagem a todos os que ajudaram o clube a crescer.
+
+"Juntámo-nos à corrida em celebração dos 50 anos do Grupo Desportivo Interclube, num percurso dividido entre 5 e 10 quilómetros, movidos pelo desejo de celebrar uma história construída com dedicação, superação e espírito de equipa", escreveu, acrescentando: "Mais do que a distância, foi o significado que nos uniu: homenagear o legado de todos aqueles que, ao longo destas cinco décadas, contribuíram para o crescimento do nosso clube e para a promoção do desporto no país".
+
+Já o Interclube, numa publicação no seu Facebook a que o VerAngola teve acesso, além de ter destacado a participação de várias figuras, como a do ministro do Interior e do comandante geral da Polícia Nacional de Angola, entre outros, realçou também que "homens e mulheres, adultos e crianças, singulares e representantes de empresas acorreram à Marginal de Luanda para, a par da saúde, dizerem ao Interclube que estão presentes e juntos pelo desporto podem continuar a trilhar o caminho do sucesso".
+
+A corrida pedestre em alusão aos 50 anos do Interclube decorreu na manhã deste Domingo na capital do país.</p>
+            
+            <div class="news-card-meta"><span>Alexandre Yova</span> | <time>Jan 2026</time></div>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/desculpas atletismo.png" alt="São Silvestre 2026">
+            <div class="news-card-badge"><span class="badge badge--primary">São Silvestre</span></div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">Presidente da Federação Angolana de Atletismo pede desculpas pelos constrangimentos que marcaram a edição 69 da S. Silvestre</h3>
+            <p class="news-card-excerpt">Ainda os ecos do que foi a edição 69 da S. Silvestre, a tradicional corrida que acontece todos os anos em Luanda e que mais uma vez deu Djibouti e Quénia em masculinos, com Aden Ivaben a fazer 28 minutos e 09 segundos, seguido do seu compatriota Mouftar Ismil e do queniano Sadrack Curri.
+
+Nos angolanos, António Teko, fundista do Petro de Luanda, que terminou a corrida em 7.º lugar, acabou por ser o melhor.
+
+Já em femininos, numa prova vencida pela queniana Valentina Ruttu, que fez os 10 km em 33 minutos e 06 segundos, destaque para duas angolanas que subiram ao pódio, Adelaide Machado e Josefina Baptista, ambas atletas do Interclube, que fizeram 35 minutos e 32 segundos e 35 minutos e 55 segundos, respectivamente. </p>
+            
+            <div class="news-card-meta"><span>Alexandre Yova</span> | <time>Jan 2026</time></div>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/carlos rosa.png" alt="Carlos Rosa">
+            <div class="news-card-badge"><span class="badge badge--primary">Opinião</span></div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">Carlos Rosa: “A estagnação do atletismo angolano começou depois do brilharete nos Jogos da África Central”</h3>
+            <p class="news-card-excerpt">Num momento em que o atletismo angolano luta para reencontrar relevância competitiva e identidade estrutural, o antigo presidente do órgão que rege a modalidade no país, Carlos Rosa, faz uma leitura frontal e desassombrada sobre o estado real da modalidade. Entre a estagnação dos recordes nacionais, ausência de políticas públicas eficazes, debilidades na formação de base e a escassa valorização dos técnicos, o então líder da Federação Angolana de Atletismo (FAA) defende que Angola não “sofre” de falta de talento, mas sim de incapacidade crónica de o identificar, formar e reter. Durante a entrevista ao Jornal OPAÍS, Carlos Rosa insistiu na ideia central segundo a qual tudo passa pela formação contínua assente numa visão estratégica.</p>
+            
+            <div class="news-card-meta"><span>Edmilson Pontes</span> | <time>Dez 2025</time></div>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/Abertura do calendario atletismo.png" alt="Calendário de Atletismo">
+            <div class="news-card-badge"><span class="badge badge--primary">Calendário</span></div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">Atletismo abre hoje calendário no Bengo</h3>
+            <p class="news-card-excerpt">As provas de atletismo da quarta edição dos Jogos Africanos da Juventude em Sub-16 arrancam hoje, em Caxito, capital da província do Bengo, no Complexo Desportivo “José Armando Sayovo”, com o envolvimento de 364 atletas, em representação de 54 países.Durante cinco dias, a melhor nata do atletismo africano compete nas provas de 100, 200, 400, 800, 1.500, 5 mil e 10 mil metros, estafeta 4x100 e 4x400 metros, salto em comprimento, arremesso de peso, salto triplo, salto à vara, lançamento de dardo, disco e martelo.
+
+O grosso das delegações estrangeiras já se encontra no palco da competição em terras de Jacaré Bangão. No Centro de Alto Rendimento estão alojados 250 atletas, enquanto os outros 114 foram distribuídos por unidades hoteleiras de Luanda e Bengo.
+</p>
+            
+            <div class="news-card-meta"><span>Jadiel Domingos</span> | <time>Dex 2025</time></div>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/Atletismo em Alta.png" alt="International Marathon">
+            <div class="news-card-badge"><span class="badge badge--primary">Internacional</span></div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">Atletismo angolano em alta no panorama internacional</h3>
+            <p class="news-card-excerpt">Maratona como uma disciplina de atletismo, é uma corrida de longa distância ou de fundo, realizada parcial ou totalmente fora da pista, ou seja, em estrada. É uma prova que envolve grande resistência física, sendo o seu percurso estabelecido em 42 quilómetros e 195 metros.
+
+03 de Outubro, 2022
+: 
+A prova anual de Maratona mais antiga acontece desde 1897, no Dia do Patriota, em Boston, nos Estados Unidos.
+
+Em 2022 participaram mais de 24 mil atletas neste evento (1% da população total de Luanda) provenientes de vários países do mundo. A prova distribuiu mais de $800 mil dólares entre os participantes e os vencedores levaram para casa de $150 à $25 mil dólares norte Americanos.
+
+Em Angola, não há registos oficias de provas de estrada com mais de 21.1 quilómetros de distância.
+
+Entretanto, a modalidade cresceu exponencialmente durante o período da pandemia. Muitos angolanos demonstraram grande preocupação com a saúde o que levou a um aumento na prática de desportos e a criação de muitos grupos de corridas.
+
+Nesta altura do ano, milhares de atletas profissionais e amadores de atletismo espalhados pelo mundo, concluem os seus treinos de preparação para as provas de maratona neste outono de 2022.
+
+Em Angola, através dos grupos de corrida, Amigos do Asfalto, Bichos do Mato, Caminhada do Kilamba, Amigos da Corrida de Benguela, Luanda Runners, Kufukula, Team, Mama Muxima, Team Okupuluka entre outros, vários atletas preparam-se para fazer sentir a presença do País que já conta com mais de 50 atletas inscritos com vontade de mostrar o potencial angolano e ajudar a trilhar novos caminhos para uma classe de corredores de elite em longas distancias que possam competir à nível internacional como fazem os já muito conhecidos Quenianos e Etíopes.
+
+Considerando o grande número de pessoas (mais de 138 mil atletas) que as maratonas internacionais mobilizam como as Maratonas de Berlin, Chicago, Londres, Lisboa, Cape Town e Amsterdão por exemplo. É evidente que o atletismo angolano pode servir igualmente como catalisador socioeconómico potencializando o turismo com actividades em todo território nacional.
+
+Força a todos os atletas que vão representar Angola ao redor do mundo.</p>
+            
+            <div class="news-card-meta"><span>Stenio Carvalho</span> | <time>Out 2022</time></div>
+          </div>
+
+        </article>
+         <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/Dipanda atletismo.png" alt="Andebol">
+            <div class="news-card-badge"><span class="badge badge--primary">Nacional</span></div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">Grande Prémio “Dipanda” junta nomes do atletismo</h3>
+            <p class="news-card-excerpt">António Xavier, Jeremias Kandumbo, Paulino Holua, João Cativa e Horácio Domingos são os principais nomes do atletismo nacional inscritos na terceira edição do Grande Prémio Dipanda, a disputar-se, hoje, a partir das 8h00, em Viana, no quadro das celebrações dos 50 Anos da Independência.Domingo, em conferência de imprensa de apresentação da prova de 10 quilómetros, Santana João, presidente da Associação Municipal de Atletismo de Viana (AMAV), assegurou a participação dos expoentes máximos da especialidade.
+
+No sector feminino, o destaque recai para Maria Calequela, Josefina Baptista, Alda Paulo e Delfina Amuanesse, num grupo de 60 senhoras inscritas. Ao todo 178 corredores estão confirmados, entre os quais 128 em masculino.
+
+O tiro de partida acontece na Rua 11 de Novembro, defronte ao Jardim da Administração Municipal, segue em direcção à Comandante Valódia, depois toma o sentido da Saidy Mingas, passa pela rua de Cabo Verde, até atingir a Hoji-ya-Henda.
+
+Depois, os corredores entram na Rua da Jamba Eva até atingir a Avenida Luther Rescova. Em seguida viram à esquerda e tomam novamente a 11 de Novembro, passam pelos quatro campos, imediações da Igreja Católica até à meta, que vai estar instalada defronte à Administração Municipal.
+
+Aos vencedores, das duas classes, estão reservados prémios de 300 mil kwanzas, ao passo que o segundo e terceiro vão receber 200 e 150 mil. A organização prevê, na classificação-geral, premiar até ao oitavo colocado.
+
+Os três primeiros paralímpicos vão receber 200 mil, 150 e 100 mil kwanzas. Haverá, igualmente, prémios para o veterano e mais velho da prova.</p>
+            <div class="news-card-meta"><span>Andrade Pacheco</span> | <time>Nov 2025</time></div>
+          </div>
+        </article>
+
+         <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/taca Zee.jpeg" alt="Taça ZEE de Atletismo">
+            <div class="news-card-badge"><span class="badge badge--primary">Nacional</span></div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">Atletismo: Paulino Holua vence Taça ZEE</h3>
+            <p class="news-card-excerpt">Paulino Holua, fundista do Okupuluka Time, arrebatou, na categoria sénior masculina, o título da segunda edição da Taça ZEE em atletismo, disputada sabado, na estrada da Zona Económica Especial, na província de Icolo e Bengo. Num percurso de 10 quilómetros, o campeão, de 19 anos, terminou com o tempo de 30:04 minutos, mas teve de se aplicar a fundo para chegar um segundo a frente de Severino Vicente, Petro de Luanda, segundo classificado, com o registo de 30:05 minutos.
+
+Os dois atletas tiveram uma disputa aguerrida e correram juntos durante a competição, tendo Paulino, cortado a meta antes do opositor.
+O facto de os dois terminarem separados por apenas um segundo evidencia o nível competitivo dos corredores no evento que visou saudar o 16.° aniversário da Zona Económica Especial-EP.
+André Gabriel, do Petro de Luanda, 30:10 minutos, ocupou o último lugar do pódio.
+
+Josefina Baptista, fundista da Caminhada do Kilamba, venceu o troféu em feminino, com o tempo de 37:17 minutos. Joana Vicente, atleta individual, 38:05 minutos, terminou na segunda posição. Delfina Amanuesse, com a marca de 38:30 minutos, conquistou o terceiro lugar.</p>       
+            <div class="news-card-meta"><span>Edmilson Pontes</span> | <time>Out 2025</time></div>
+          </div>
+        </article>
+
+         <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/bengo jogos atletismo.png" alt="atletismo">
+            <div class="news-card-badge"><span class="badge badge--primary">Nacional</span></div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">Bengo alberga provas de atletismo dos Jogos</h3>
+            <p class="news-card-excerpt">Com a inauguração do Complexo Desportivo José Sayovo, a província do Bengo vai acolher o torneio de atletismo da quarta edição dos Jogos Africanos da Juventude, a decorrer de 10 a 20 de Dezembro deste ano, em Luanda, Bengo, Icolo e Bengo. Segundo o secretário-geral do Comité Paralímpico Angolano (CPA), António da Luz, o empreendimento tem as valências para o evento.
+
+O dirigente garantiu que a infra-estrutura oferece condições adequadas para acolher as provas de atletismo dos Jogos da Juventude, pois dispõe de uma pista de tartan, espaços para o lançamento de dardo, peso, martelo e salto em comprimento.
+
+“O Complexo está pronto para receber provas . Os dirigentes do ACNOA ficaram impressionados com a infra-estrutura oferece para o desenvolvimento do desporto em Angola. Por este facto, indicaram a província do Bengo para albergar o torneio de atletismo. O local dispõe de condições favoráveis para alojamento, restauração e campos de treinos”, destacou.
+
+Além da promoção do desporto, António da Luz referiu que Angola torna-se no primeiro país da África Austral a construir um Complexo Desportivo Paralímpico com todas as valências, e beneficia também o convencional.</p>
+            <div class="news-card-meta"><span>Admin</span> | <time>Out 2025</time></div>
+          </div>
+        </article>
+
+         <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/corta mato atletismo.jpeg" alt="atletismo">
+            <div class="news-card-badge"><span class="badge badge--primary">Rural</span></div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">Atletismo: Organização do corta-mato aprimora detalhes da prova</h3>
+            <p class="news-card-excerpt">A seleção feminina de andebol foca-se na melhoria do desempenho internacional.</p>
+            <div class="news-card-meta"><span>Admin</span> | <time>Jan 2025</time></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         OPINIAO (Opinion Section)
+         Cartoes de artigos de opiniao com avatar do autor,
+         nome, funcao, titulo e excerto.
+         Grid de 3 colunas em desktop.
+         ============================================================ -->
+    <section class="opinion-section" aria-label="Opiniao">
+      
+      <!-- Cabecalho com link "Ver Todas" -->
+      <div class="section-header">
+        <div class="section-title-group">
+          <div class="section-bar section-bar--secondary" aria-hidden="true"></div>
+          <h2 class="section-title font-display">Opiniao</h2>
+        </div>
+        <button class="btn-add-opinion" aria-label="Adicionar opinião">+ Adicionar Opinião</button>
+      </div>
+
+      <!-- Grid de cartoes de opiniao -->
+      <div class="opinion-grid">
+        
+        <!-- Opiniao 1: Manuel Sousa -->
+        <article class="opinion-card">
+          <div class="opinion-card-header">
+            <!-- Avatar com iniciais do autor -->
+            <div class="opinion-avatar">MS</div>
+            <div>
+              <p class="opinion-author-name">Manuel Sousa</p>
+              <p class="opinion-author-role">Editor Chefe</p>
+            </div>
+          </div>
+          <h3 class="opinion-title font-display">
+            <a href="#">O Girabola precisa de investir na formacao</a>
+          </h3>
+          <p class="opinion-excerpt">
+            O futuro do futebol angolano depende do investimento na formacao de jovens talentos. 
+            Os clubes precisam de academias modernas...
+          </p>
+          <a href="#" class="opinion-read-more">Ler Mais</a>
+        </article>
+
+        <!-- Opiniao 2: Ana Martins -->
+        <article class="opinion-card">
+          <div class="opinion-card-header">
+            <div class="opinion-avatar">AM</div>
+            <div>
+              <p class="opinion-author-name">Ana Martins</p>
+              <p class="opinion-author-role">Analista Desportiva</p>
+            </div>
+          </div>
+          <h3 class="opinion-title font-display">
+            <a href="#">Basquetebol angolano: o gigante adormecido</a>
+          </h3>
+          <p class="opinion-excerpt">
+            Angola ja foi uma potencia africana no basquetebol. Com o investimento certo, 
+            podemos voltar ao topo do continente...
+          </p>
+          <a href="#" class="opinion-read-more">Ler Mais</a>
+        </article>
+
+        <!-- Opiniao 3: Carlos Mendes -->
+        <article class="opinion-card">
+          <div class="opinion-card-header">
+            <div class="opinion-avatar">CM</div>
+            <div>
+              <p class="opinion-author-name">Carlos Mendes</p>
+              <p class="opinion-author-role">Comentador</p>
+            </div>
+          </div>
+          <h3 class="opinion-title font-display">
+            <a href="#">A nova geracao dos Palancas Negras</a>
+          </h3>
+          <p class="opinion-excerpt">
+            Com jovens talentos a brilhar na Europa, a seleccao angolana tem motivos 
+            para sonhar com o regresso a uma fase final...
+          </p>
+          <a href="#" class="opinion-read-more">Ler Mais</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Modal para Adicionar Opinião -->
+    <div class="opinion-modal">
+      <div class="modal-content">
+        <button class="modal-close" aria-label="Fechar modal">&times;</button>
+        <h3 class="modal-title font-display">Adicione a Sua Opinião</h3>
+        <form class="opinion-form">
+          <div class="form-group">
+            <label for="opinion-name">Seu Nome *</label>
+            <input type="text" id="opinion-name" placeholder="Seu nome completo" required>
+          </div>
+          <div class="form-group">
+            <label for="opinion-role">Seu Cargo/Função *</label>
+            <input type="text" id="opinion-role" placeholder="Ex: Jornalista, Analista" required>
+          </div>
+          <div class="form-group">
+            <label for="opinion-title">Título da Opinião *</label>
+            <input type="text" id="opinion-title" placeholder="Título em maiúsculas" required>
+          </div>
+          <div class="form-group">
+            <label for="opinion-text">Sua Opinião *</label>
+            <textarea id="opinion-text" placeholder="Escreva a sua opinião aqui..." rows="6" required></textarea>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn-submit">Publicar Opinião</button>
+            <button type="button" class="btn-cancel" onclick="document.querySelector('.opinion-modal').classList.remove('active')">Cancelar</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- ============================================================
+         NEWSLETTER (Subscricao)
+         Seccao centralizada com formulario para subscricao
+         de newsletter por email. O formulario tem validacao
+         nativa do HTML5 com atributo required e type="email".
+         ============================================================ -->
+    <section class="newsletter-section" aria-label="Newsletter">
+      <div class="newsletter-container">
+        <h2 class="newsletter-title font-display">Receba as Noticias</h2>
+        <p class="newsletter-description">
+          Subscreva a nossa newsletter e receba as melhores noticias do desporto 
+          angolano directamente no seu email.
+        </p>
+        <!-- Formulario com validacao HTML5 nativa -->
+        <form class="newsletter-form">
+          <!-- Label acessivel escondida visualmente -->
+          <label for="newsletter-email" class="sr-only">O seu email</label>
+          <!-- Campo de email com validacao nativa -->
+          <input 
+            id="newsletter-email" 
+            type="email" 
+            placeholder="O seu email..." 
+            class="newsletter-input" 
+            required
+          >
+          <!-- Botao de submissao -->
+          <button type="submit" class="newsletter-button">Subscrever</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    
+    <!-- Grid do rodape -->
+    <div class="footer-grid">
+      
+      <!-- Coluna 1: Marca -->
+      <div>
+        <div class="footer-brand">
+          <!-- Icone pequeno do logo -->
+          <div class="footer-logo-icon">
+            <img src="img/logo-new.png" alt="GIBÉLÉ NEWS" class="footer-logo-img">
+          </div>
+          <span class="footer-brand-name font-display">GIBÉLÉ NEWS</span>
+        </div>
+        <p class="footer-brand-description">
+          O portal de referencia do desporto angolano. Noticias, resultados, 
+          analises e muito mais.
+        </p>
+      </div>
+
+      <!-- Coluna 2: Modalidades -->
+      <div>
+        <h3 class="footer-column-title">Modalidades</h3>
+        <ul class="footer-links">
+          <li><a href="#">Futebol</a></li>
+          <li><a href="#">Basquetebol</a></li>
+          <li><a href="#">Andebol</a></li>
+          <li><a href="#">Atletismo</a></li>
+        </ul>
+      </div>
+
+      <!-- Coluna 3: Competicoes -->
+      <div>
+        <h3 class="footer-column-title">Competicoes</h3>
+        <ul class="footer-links">
+          <li><a href="#">Girabola</a></li>
+          <li><a href="#">Taca de Angola</a></li>
+          <li><a href="#">Supertaca</a></li>
+          <li><a href="#">Liga Africana</a></li>
+          <li><a href="#">CAN</a></li>
+          <li><a href="#">Qualificacao Mundial</a></li>
+        </ul>
+      </div>
+
+      <!-- Coluna 4: Institucional -->
+      <div>
+        <h3 class="footer-column-title">Institucional</h3>
+        <ul class="footer-links">
+          <li><a href="sobre.html#sobre-nos">Sobre Nos</a></li>
+          <li><a href="sobre.html#equipa-editorial">Equipa Editorial</a></li>
+          <li><a href="sobre.html#termos-de-uso">Termos de Uso</a></li>
+          <li><a href="sobre.html#politica-privacidade">Politica de Privacidade</a></li>
+        </ul>
+      </div>
+    </div>
+
+      <!-- Seccao Adicional: Redes Sociais -->
+      <div class="footer-social-section">
+        <h3 class="font-display">Siga-nos</h3>
+        <p>Receba as notícias em primeira mão nas nossas redes sociais.</p>
+        <div class="social-links">
+          <a href="#" class="social-link">Facebook</a>
+          <a href="#" class="social-link">Instagram</a>
+        </div>
+      </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+<script src="js/interactions.js"></script></body>
+</html>

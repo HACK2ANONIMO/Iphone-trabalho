@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<!--
+  ============================================================
+  ANGOLA DESPORTO - Página: Andebol
+  ============================================================
+
+  Tecnologias utilizadas:
+  - HTML5 semântico (header, nav, main, section, article, aside, footer)
+  - CSS3 puro (custom properties, flexbox, grid, animações, media queries)
+  - Zero dependências externas (exceto Google Fonts)
+
+  Estrutura do documento:
+  1. Header (cabeçalho fixo com navegação)
+  2. Hero Section (notícia de destaque)
+  3. Últimas Notícias (grid de artigos)
+  4. Modalidades (categorias desportivas)
+  5. Opinião e Newsletter
+
+  Autor: Angola Desporto
+  Data: Fevereiro 2026
+  ============================================================
+-->
+<html lang="pt">
+<head>
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="shortcut icon" href="img/favicon.ico">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GIBÉLÉ NEWS — Andebol Angolano</title>
+  <link rel="stylesheet" href="css/styles.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Saltar para o conteúdo</a>
+
+  <!-- ============================================================
+       HEADER (CABECALHO)
+       Cabecalho fixo no topo com 3 seccoes:
+       1. Barra superior (data + links)
+       2. Marca (logo + pesquisa)
+       3. Navegacao por categorias
+       ============================================================ -->
+  <header class="site-header">
+    
+    <!-- Barra superior com data e links secundarios -->
+    <div class="header-top-bar">
+      <!-- Data e localizacao -->
+      <span class="header-date">Luanda, Angola | 23 de Abril de 2026</span>
+      
+      <!-- Links secundarios - visiveis apenas em tablet+ -->
+      <div class="header-top-links">
+        <a href="sobre.html">Sobre</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="publicidade.html">Publicidade</a>
+      </div>
+    </div>
+
+    <!-- Seccao principal: logo e pesquisa -->
+    <div class="header-main">
+      <!-- Marca/Logo do site -->
+      <div class="header-brand">
+        <!-- Imagem do logo -->
+        <div class="header-logo-icon">
+          <img src="img/logo-new.png" alt="GIBÉLÉ NEWS - O Pulsar do Desporto Angolano" class="header-logo-image">
+        </div>
+        <div class="header-brand-text">
+          <h1 class="header-title">GIBÉLÉ NEWS</h1>
+          <p class="header-subtitle">O Pulsar do Desporto Angolano</p>
+        </div>
+      </div>
+
+      <!-- Campo de pesquisa - visivel apenas em desktop -->
+      <div class="header-search">
+        <div class="search-box">
+          <!-- Icone de lupa SVG -->
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"/>
+            <path d="m21 21-4.3-4.3"/>
+          </svg>
+          <!-- Input de pesquisa com label acessivel -->
+          <input type="search" placeholder="Pesquisar..." class="search-input" aria-label="Pesquisar no site">
+        </div>
+      </div>
+    </div>
+
+    <!-- Navegacao principal por categorias -->
+    <nav class="header-nav" aria-label="Menu principal">
+      <!-- Link activo tem a classe nav-link--active -->
+      <a href="index.html" class="nav-link">Inicio</a>
+      <a href="futebol.html" class="nav-link">Futebol</a>
+      <a href="basquetebol.html" class="nav-link">Basquetebol</a>
+      <a href="andebol.html" class="nav-link nav-link--active">Andebol</a>
+      <a href="atletismo.html" class="nav-link">Atletismo</a>
+      <a href="sobre.html" class="nav-link">SOBRE</a>
+    </nav>
+  </header>
+
+  <div class="overlay-fundo"></div>
+
+  <!-- Conteudo principal do site -->
+  <main id="main-content">
+
+    <!-- ============================================================
+         HERO SECTION (Noticia de Destaque)
+         Layout em grid: artigo principal grande (2/3)
+         e dois artigos secundarios empilhados (1/3).
+         As imagens tem gradiente escuro por cima para
+         garantir legibilidade do texto sobreposto.
+         ============================================================ -->
+    <section class="hero-section" aria-label="Noticia em destaque">
+      <div class="hero-grid">
+        
+        <!-- Artigo principal de destaque -->
+        <article class="hero-main">
+          <div class="hero-main-image">
+            <!-- Imagem do destaque com alt text descritivo -->
+            <img src="img/taça dos campeões africano andebol.png" alt="Taça dos Campeões Africanos de Andebol">
+            <!-- Gradiente sobre a imagem para legibilidade -->
+            <div class="hero-overlay"></div>
+            <!-- Conteudo textual posicionado no fundo da imagem -->
+            <div class="hero-main-content">
+              <!-- Badge de categoria -->
+              <span class="badge badge--primary">Destaque</span>
+              <!-- Titulo da noticia principal -->
+              <h2 class="hero-main-title font-display">
+                <a href="#">Angola vai organizar fase final da Taça dos Campeões Africanos de andebol em ambos os géneros</a>
+              </h2>
+              <!-- Resumo da noticia -->
+              <p class="hero-main-excerpt">
+             Capacidade de organização de grandes eventos de novo reconhecida... Uma excelente notícia para o andebol masculino, que depois de cinco anos - ausente por constrangimentos financeiros - volta a estar na competição.
+              <!-- Metadados: autor e data -->
+              <div class="article-meta">
+                <span>Por Manuel Sousa</span>
+                <span class="article-meta-separator" aria-hidden="true">|</span>
+                <time datetime="2025-08-24" class="article-date">24 Ago 2025</time>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Artigos secundarios (empilhados verticalmente) -->
+        <div class="hero-side">
+          
+          <!-- Artigo secundario 1: Basquetebol -->
+          <article class="hero-side-article">
+            <div class="hero-side-image">
+              <img src="img/mundial de Andebol.png" alt="Guerreiros vencem Nigéria (25-20) e garantem presença no Mundial de andebol">
+              <div class="hero-side-overlay"></div>
+              <div class="hero-side-content">
+                <span class="badge badge--secondary">Vitória</span>
+                <h3 class="hero-side-title font-display">
+                  <a href="#">Guerreiros vencem Nigéria (25-20) e garantem presença no Mundial de andebol</a>
+                </h3>
+                <time datetime="2026-02-07" class="article-date">30 Jan 2026</time>
+              </div>
+            </div>
+          </article>
+
+          <!-- Artigo secundario 2: Atletismo -->
+          <article class="hero-side-article">
+            <div class="hero-side-image">
+              <img src="img/vitoria no mundial de andebol.png" alt="">
+              <div class="hero-side-overlay"></div>
+              <div class="hero-side-content">
+                <span class="badge badge--primary">Victória</span>
+                <h3 class="hero-side-title font-display">
+                  <a href="#">Angola a uma vitória do Mundial de andebol</a>
+                </h3>
+                <time datetime="2026-01-29" class="article-date">29 Jan 2026</time>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+     <!-- ============================================================
+         ULTIMAS NOTICIAS (News Grid)
+         Grid responsiva de artigos: 
+         1 coluna (mobile) > 2 colunas (tablet) > 4 colunas (desktop)
+         Cada cartao tem imagem, badge de categoria, titulo,
+         excerto e metadados.
+         ============================================================ -->
+    <section class="news-section">
+      <div class="section-header">
+        <div class="section-title-group">
+          <div class="section-bar section-bar--primary"></div>
+          <h2 class="section-title font-display">Andebol Angolano</h2>
+        </div>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/Angola falha na meia-final do can de andebol.png" alt="Taça Campeões Africanos">
+            <div class="news-card-badge"><span class="badge badge--primary">Africano</span></div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">Angola falha meia-final do CAN de andebol mas ainda sonha com Mundial</h3>
+            <p class="news-card-excerpt">Guerreiros perderam nos quartos de final e têm de vencer os dois próximos jogos para garantir o 5.º lugar e estarem no Mundial
+Contra todas as expectativas, face ao histórico de confrontos, Angola perdeu, na manhã desta terça-feira, diante da Argélia, por 22-27, e falhou o apuramento para meias-finais do campeonato africano sénior masculino de andebol, que decorre em Kigali, no Ruanda.
+
+Ao intervalo Angola perdia por 14-10, na segunda parte, os 'Guerreiros' foram com tudo para cima da Argélia, mas voltaram a perder, ainda que por apenas um golo de diferença (13-12). O resultado ficou fechado em (27-22) a favor da Argélia. 
+
+Os ‘ Guerreiros ‘ continuam em prova e têm mais dois jogos pela frente. O próximo adversário do Sete Nacional sairá do grupo 2, desta segunda fase principal da competição, e só é conhecido depois dos confortos: Cabo-Verde-Tunísia e Guiné - Marrocos.
+
+Angola continua a depender de si para garantir o apuramento para o mundial, sendo que precisa de vencer os próximos dois jogos, para garantir o quinto lugar, e carimbar o passaporte para o próximo Mundial da modalidade. 
+
+</p>
+            <div class="news-card-meta"><span>Admin</span> | <time>27 Jan 2026</time></div>
+          </div>
+        </article>
+
+
+        <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/andebol.png" alt="Andebol">
+            <div class="news-card-badge"><span class="badge badge--primary">Nacional</span></div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">Pérolas de África em estágio para o Mundial</h3>
+            <p class="news-card-excerpt">A seleção feminina de andebol foca-se na melhoria do desempenho internacional.</p>
+            <div class="news-card-details">
+              <p>As Pérolas estão a realizar um estágio de alta intensidade na Europa. A equipa técnica acredita que a experiência internacional será crucial para atingir os objetivos traçados para a fase final do campeonato do mundo.</p>
+            </div>
+            <div class="news-card-meta"><span>Admin</span> | <time>2026</time></div>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/Angola a um passo do mundial de andebol.png" alt="Arbitragem">
+            <div class="news-card-badge"><span class="badge badge--secondary">Campeonato</span></div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">Angola vence Nigéria (27-24) e fica a um passo do Mundial de Andebol</h3>
+            <p class="news-card-excerpt">Equipa de Filipe Cruz já está entre as seis melhores seleções africanas no Campeonato Africano das Nações em Andebol...
+A selecção nacional angolana sénior masculina de Andebol venceu, no princípio da tarde deste domingo, a Nigéria por 27-24, em partida referente a segunda fase principal do campeonato africano que decorre em Kigali-Rwanda. O experimentado guarda-redes angolano, Giovane Muschissengue, foi o MVP da partida.
+Com este resultado, Angola está a uma vitória das meias-finais da prova, estando já entre as seis melhores, o que faz superar a oitava posição alcançada na edição anterior.
+Uma vitória frente ao segundo classificado do grupo A, Argélia, coloca Angola no próximo campeonato do mundo. 
+Angola volta a jogar esta segunda-feira, às 11:30, de Luanda, precisamente diante da Argélia. Um jogo decisivo e que pode ajudar a fazer história.
+
+</p>
+            <div class="news-card-meta"><span>Pacheco</span> | <time>25 Jan 2026</time></div>
+          </div>
+        </article>
+
+         <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/angola para os quartos de finais andebol.png" alt="Andebol">
+            <div class="news-card-badge"><span class="badge badge--secondary">Mundial</span></div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">Angola vence e segue para os 'quartos' no africano de andebol</h3>
+            <p class="news-card-excerpt">Angola apurou-se este sábado para os quartos-de-final do campeonato africano de andebol sénior masculino, depois da vitória diante da similar do Gabão, por (33-21), com parcial de (19-8 ), ao intervalo.
+
+O meia-distância angolano Sebastião Gabriel foi o MVP do encontro.
+Com este resultado, Angola termina a fase de grupos na segunda posição com quatro pontos, atrás do Egipto que fez seis, fruto de três vitórias em igual número de jogos.
+O Gabão terminou na terceira posição com dois pontos, ao passo que o Uganda ficou na última posição com três derrotas.
+O próximo jogo de Angola, será às 11H30 deste domingo, diante da Nigéria, líder invicta do grupo A.Na terça-feira, igualmente às 11:30, os Guerreiros medem forças com a congênere da Argélia, que ficou no segundo lugar do mesmo grupo.De recordar que Angola pretende terminar, no mínimo, no quinto lugar, para garantir um lugar no próximo Campeonato do Mundo
+
+
+</p>
+            <div class="news-card-meta"><span>Pacheco</span> | <time>24 Jan 2026</time></div>
+          </div>
+        </article>
+
+         <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/Angola perde comEgito no can andebol.png" alt="Andebol">
+            <div class="news-card-badge"><span class="badge badge--secondary">CAN</span></div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">Angola perde com Egito (28-41) no CAN de andebol</h3>
+            <p class="news-card-excerpt">A seleção de andebol de Angola perdeu esta quinta-feira com o Egito, por 28-41, em jogo da segunda jornada do Campeonato Africano das Nações que está a decorrer no Ruanda.
+
+A equipa angolana já perdia ao intervalo por cinco golos de diferença (13-18), sendo que os campeões africanos aumentaram ainda mais as distâncias na segunda parte.
+
+O egípcio Omar Yahia foi considerado o MVP do jogo, que se disputou no BK Arena de Kigali.
+
+De recordar que Angola venceu o Uganda, 37-21, no jogo da primeira jornada e que vai agora medir forças com o Gabão, no sábado, jogo decisivo para as aspirações angolanas. Já O Egito defronta o Uganda. Os dois primeiros classificados seguem para os quartos de final.
+
+</p>
+            <div class="news-card-meta"><span>Pacheco</span> | <time>22 Jan 2026</time></div>
+          </div>
+        </article>
+
+         <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/angola vence uganda andebol.png" alt="Andebol">
+            <div class="news-card-badge"><span class="badge badge--secondary">CAN</span></div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">Angola vence Uganda no CAN de Andebol (37-21)</h3>
+            <p class="news-card-excerpt">A selecção masculina de andebol de Angola goleou esta terça-feira a similar do Uganda por 37-21 em jogo da primeira jornada do grupo B, da CAN do Rwanda.
+No primeiro tempo, o combinado angolano abriu uma ligeira vantagem, com que recolheu aos balneários (15 -11). A segunda parte foi ainda melhor para os comandados de Filipe Cruz, que venceram este período por 12 pontos de de diferença, fechando as contas em 37-21.
+
+O lateral direito do conjunto angolano Cláudio Chicola foi o MVP do jogo.
+
+Os próximos adversários do combinado angolano jogaram entre si, com o Egipto, campeão em título, a vencer o Gabão sem surpresa (36-25).
+
+Angola volta a jogar esta quinta-feira diante do Egipto. O último jogo desta fase regular, acontece no sábado, dia 24, frente a selecção do Gabão.
+</p>
+            <div class="news-card-meta"><span>Pacheco</span> | <time>21 Jan 2026</time></div>
+          </div>
+        </article>
+
+         <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/defronta uganda andebol.png" alt="Angola defronta Uganda no arranque da CAN de Andebol masculino">
+            <div class="news-card-badge"><span class="badge badge--secondary">Campeonato</span></div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">Angola defronta Uganda no arranque da CAN de Andebol masculino</h3>
+            <p class="news-card-excerpt">A seleção masculina de andebol de Angola entra em ação esta quarta-feira no campeonato africano, que se realiza no Ruanda.
+
+Em jogo da primeira jornada do Grupo B, Angola defronta o Uganda, que se estreia nestes palcos, e assume natural favoritismo, O jogo está agendado para as 11 horas de Luanda.
+
+Angola joga quinta-feira com o Egito, campeão africano em título, e encerram a fase de grupos no sábado com o Gabão.
+
+Os dois primeiros classificados seguem em frente para os quartos de final da CAN de Andebol. Competição que garante cinco vagas para o Mundial masculino de 2027, na Alamanha.
+</p>
+            <div class="news-card-meta"><span>Pacheco</span> | <time>25 Jan 2026</time></div>
+          </div>
+        </article>
+
+         <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/vence coreia do sul andebol.png" alt="Angola vence Coreia do Sul no CAN de Andebol feminino">
+            <div class="news-card-badge"><span class="badge badge--secondary">Campeonato</span></div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">Angola vence a poderosa Coreia do Sul e garante segunda vitória no Campeonato do Mundo de Andebol Feminino</h3>
+            <p class="news-card-excerpt">As Pérolas de África escreveram na noite deste sábado, 29 de novembro, uma nova página no andebol nacional ao garantirem, este sábado, o apuramento para a Fase Principal do Campeonato do Mundo de 2025.
+
+Com uma exibição de grande nível, Angola venceu a Coreia do Sul por 34-23, no segundo jogo do Grupo H, somando a segunda vitória consecutiva na competição.
+
+Com uma actuação irrepreensível, Marta Alberto foi eleita MVP da partida, confirmando o seu crescente protagonismo neste Mundial.
+
+Com quatro pontos já acumulados e com o regulamento a determinar a qualificação das três melhores equipas de cada grupo, a Selecção Nacional tem, matematicamente, assegurada a passagem à fase seguinte, não podendo cair abaixo do terceiro lugar.
+
+Um arranque de sonho que coloca Angola entre as 24 melhores selecções do mundo.
+
+O próximo jogo de Angola será diante da Noruega, na segunda-feira.
+</p>
+            <div class="news-card-meta"><span>Pacheco</span> | <time>25 Jan 2026</time></div>
+          </div>
+        </article>
+
+         <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/nelson pedro enaltece.png" alt="Andebol">
+            <div class="news-card-badge"><span class="badge badge--secondary">CAN</span></div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">Andebol: Nelson Pedro enaltece bom ambiente do grupo
+</h3>
+            <p class="news-card-excerpt">O estreante Nelson Pedro, lateral-esquerdo do Petro de Luanda, assegurou que o grupo está motivado e determinado a fazer uma boa campanha no Campeonato Africano das Nações de andebol sénior masculino, com palco em Kigali, Rwanda.
+
+O atleta destacou o bom ambiente vivido no seio do grupo e a determinação colectiva para uma prestação positiva na competição continental.
+
+“A perspectiva é muito boa, porque o grupo está motivado e focado em fazer uma boa prestação no Campeonato Africano”, reiterou.
+
+A recepção ao combinado angolano mereceu comentário: “Graças a Deus, fui bem recebido, sobretudo pelos jogadores mais experientes, que me têm passado toda a orientação necessária dia após dia”.
+O atleta garantiu ainda empenho total para corresponder à confiança do seleccionador nacional, Filipe Cruz.
+
+“Vou dar o meu melhor em cada jogo para justificar a convocatória. Temos um grupo jovem, unido e engajado, com ambição de vencer o Africano”, sublinhou, para acrescentar que a sua integração resulta da entrega demonstrada nos treinos intensos realizados pela equipa.
+
+Por sua vez, o também estreante Joaquim dos Prazeres Manuel, 24 anos, considerou a chamada à equipa nacional como a concretização de um sonho e um reconhecimento do trabalho desenvolvido.
+
+“É o desejo de qualquer jovem atleta integrar a Selecção. Esta convocatória é a prova de que os esforços estão a ser recompensados”, disse.
+
+O pivô do 1.º de Agosto mostrou-se disposto a aprender com os companheiros mais experientes para, assim, evoluir ao longo da competição.
+
+“Vou aprender com atletas que estão num nível diferente do meu, para poder evoluir jogo-a-jogo. Vou dar o melhor de mim para ajudar o grupo”, assegurou.
+
+Apesar de reconhecer a exigência do grupo em que Angola está inserida, Joaquim mostrou-se confiante na capacidade dos Guerreiros.
+
+“Mesmo estando num grupo difícil, com o Egipto, vamos dar o máximo para passar à próxima fase. Acredito que temos condições para terminar entre os três melhores”, perspectivou.
+
+</p>
+            <div class="news-card-meta"><span>Pontes</span> | <time>28 Dez 2025</time></div>
+          </div>
+
+        </article>
+         <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/terceiro amistoso.png" alt="Andebol">
+            <div class="news-card-badge"><span class="badge badge--secondary">Amistoso</span></div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">Andebol: Selecção cumpre terceiro amistoso de preparação</h3>
+            <p class="news-card-excerpt">A Selecção Nacional sénior masculina de andebol "Guerreiros" mede forças hoje, em horário não especificado, diante do Futebol Clube do Porto, no terceiro jogo de controlo no estágio que cumpre em Portugal, visando o 27.º Campeonato Africano agendado para Kigali, Rwanda de 21 a 31 do corrente.
+
+O desafio de hoje conta já com a integração do lateral direito do Al Sadd do Qatar, Adelino Pestana "Amarelo", último dos 18 atletas convocados a integrar o grupo.
+
+Amarelo, de acordo com a área de comunicação da Federação Angolana de Andebol (FAAND), teve "alguns problemas burocráticos" e apenas ontem juntou-se aos colegas de equipa e pode ser opção no "apronto" de hoje.
+
+A equipa técnica da selecção busca, entre outros aspectos, a melhoria da gestão das transições, aspecto em que o desempenho do lateral é fundamental, sobretudo defensivamente, para evitar a primeira vaga de ataque adversário.
+
+Filipe Cruz procedeu a uma avaliação do desempenho dos Guerreiros nos dois jogos anteriores, diante da equipa do Águas Santas, quinto classificado do campeonato português, empate a 32 golos, e de Cabo Verde, quarto do último "africano" em que perdia (5-8), aos 10 minutos, quando teve de ser interrompido devido à humidade no piso, na sequência das baixas temperaturas que se registaram em Portugal.
+
+A partir de hoje o treinador pretende melhorar a comunicação e trocas defensivas nas transições. O técnico identificou, igualmente, a necessidade de criar e finalizar oportunidades, diante de defesas compactas, mas sem precipitações. Também a tomada de decisão sob pressão, para reduzir perdas de bola em zonas perigosas.
+
+A Selecção Nacional cumpre uma preparação iniciada no país a 15 de Dezembro de 2025 e, desde oito do corrente, estagia em solo português, onde prevê realizar cinco jogos de controlo. Amanhã a equipa volta a encontrar Cabo Verde. No sábado os Guerreiros testam novamente diante de uma equipa portuguesa, o ABC de Braga, quarto do campeonato principal daquele país.
+
+As equipas técnicas de Angola e de Cabo Verde acordaram voltar a jogar no domingo, a fim de repor o jogo não terminado e marcar o encerramento da preparação.
+
+Em Kigali, no Grupo B, os Guerreiros estreiam-se no dia 21, diante do Uganda. No dia seguinte encaram o Egipto e fecham a fase preliminar diante do Gabão.  
+
+A Selecção Nacional vai marcar em Kigali a 20.ª presença em campeonatos africanos, com o objectivo de melhorar o oitavo lugar das duas últimas edições.
+</p>
+            <div class="news-card-meta"><span>Carvalho</span> | <time>14 Jan 2026</time></div>
+          </div>
+        </article>
+
+         <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/GUERREIROS CAEM ANDEBOL.PNG" alt="Andebol">
+            <div class="news-card-badge"><span class="badge badge--secondary"></span></div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">Andebol: Guerreiros caem aos pés dos campeões em Kigali
+</h3>
+            <p class="news-card-excerpt">A Selecção Nacional sénior masculina de andebol perdeu, 28-41, diante da similar do Egipto em partida da segunda jornada do Grupo preliminar B do 27.º Campeonato Africano das Nações (CAN), disputada ontem na Arena de Kigali, Rwanda.O desfecho já era previsível dada a diferença competitiva entre ambas as selecções. A superioridade dos faraós começou a ser desenhada no controlo do ritmo do encontro, desde os instantes iniciais, e reflectida no, 18-13, ao intervalo.
+
+Os Guerreiros às ordens de Filipe Cruz não entregaram o jogo, pois estavam combativos, mas a inferioridade competitiva evidenciava -se nos erros técnicos e falhas cometidas em números cada vez mais crescentes.
+
+Aos 11 minutos, por exemplo, a vantagem dos campeões africanos estava limitada, 7-3, a quatro golos. Cinco minutos depois Angola concretizou outros dois tentos, enquanto o Egipto acertou três na baliza defendida pelo veterano Geovani Muachissengue. Até aí o guardião não defraudou as expectativas.
+
+A dada altura, os pupilos de Filipe Cruz jogavam pela menor diferença de golos em relação ao resultado dos gaboneses diante dos egípcios, tais eram as preocupações defensivas. Ao final da primeira parte, o combinado angolano dava sinais de vitalidade, apesar da vantagem do adversário.
+
+O segundo tempo trouxe uma Selecção Nacional menos certeira, sobretudo nos aspectos defensivos e uma congénere egípcia mais apressada sobre a bola. Decorridos 13 minutos, Angola tinha marcado cinco golos, enquanto o Egipto já comemorava o dobro. Os números, 28-18, eram esclarecedores sobre o rumo do jogo.
+
+Os egípcios somaram a segunda vitória na prova e colocam-se, de forma isolada, na liderança do Grupo B, com o apuramento aos quartos-de-final assegurado, à frente de Angola e do Gabão, ambos vencedores dos respectivos duelos diante do Uganda na primeira e segundas jornadas.
+
+Ainda ontem, o Gabão garantiu a primeira vitória no Campeonato Africano, 33-16, sobre o Uganda, na abertura da segunda ronda. Hoje, a competição regista pausa geral. Os Guerreiros treinam de manhã e à tarde está reservada para o passeio na cidade de Kigali.
+
+</p>
+            <div class="news-card-meta"><span>Iova</span> | <time>23 Jan 2026</time></div>
+          </div>
+        </article>
+
+         <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/adebol senior masculino.png" alt="Andebol">
+            <div class="news-card-badge"><span class="badge badge--secondary">Andebol</span></div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">Andebol sénior masculino: Selecção falha pódio no acesso às “meias”</h3>
+            <p class="news-card-excerpt">A Selecção Nacional sénior masculina de andebol falhou, terça-feira, o apuramento à meia-final do 27.º Campeonato Africano das Nações, ao consentir derrota, 22-27, diante da similar da Argélia, no segundo jogo da fase principal.
+
+Num prélio para serem ou não semi-finalistas, os "Guerreiros", designação do conjunto nacional, entraram submissos no marcador, e tiveram de correr sempre atrás, por um ou dois golos, até aos 19 minutos, quando os argelinos alteraram a estratégia defensiva, ao subiram a defesa e passaram a actuar longe da linha dos seis metros.
+
+Com isso, pressionaram o ataque angolano levando-o a cometer inúmeros erros e a falhar na concretização.
+
+Angola não parecia preparada para as variantes defensivas 3:3, 4:2, 5:1 implementadas e levou um banho táctico  em que, em mais de 10 minutos, concretizou apenas um ataque, chegando ao intervalo, 10-14, a desfavor dos comandados do seleccionador Filipe Cruz.
+
+No reatamento, Angola correu atrás do resultado, subiu a defesa, desconsertou o ataque alheio e marcou com mais frequência em contra-ataque.
+
+Chegou a empatar, 17-17, aos 13´. No entanto, as defesas altas no andebol são muito exigentes fisicamente, requerem um banco de suplentes mais elástico e com recursos técnicos maiores dos que estavam à disposição de Filipe Cruz.
+
+As principais unidades do conjunto angolano não estiveram em "dia sim". Cláudio Chicola, nove golos no jogo anterior, produziu a modesta cifra de dois. O central Gabriel Sebastião, MVP e decisivo com o Gabão, marcou insuficientes quatro golos.
+
+Anderson Pestana "Amarelo" foi a melhor unidade angolana, terminou o jogo com sete tentos.
+
+Depois da intensidade imprimida ao jogo, a equipa pagou a factura física pelo esforço. Três minutos depois a Argélia tinha construído 17-21, e voltou aos quatro golos de diferença. À medida que se chegava ao fim do jogo, a folga no marcador aumentava para os do magrebe, já em "modo comemoração".
+
+Hoje cumpre-se folga, a selecção aguarda, para o jogo de amanhã, pelo adversário do "mini torneio" de disputa do quinto ao oitavo lugar, que pode ser entre a Guiné ou Marrocos.
+
+Realçar que nas duas últimas edições, depois de se apurar para a disputa do quinto ao oitavo lugar, os Guerreiros não venceram qualquer jogo e classificaram-se no lugar menos desejado.
+</p>
+            <div class="news-card-meta"><span>Pacheco</span> | <time>28 Jan 2026</time></div>
+          </div>
+        </article>
+
+        
+        
+      </div>
+    </section>
+
+    <!-- ============================================================
+         OPINIAO (Opinion Section)
+         Cartoes de artigos de opiniao com avatar do autor,
+         nome, funcao, titulo e excerto.
+         Grid de 3 colunas em desktop.
+         ============================================================ -->
+    <section class="opinion-section" aria-label="Opiniao">
+      
+      <!-- Cabecalho com link "Ver Todas" -->
+      <div class="section-header">
+        <div class="section-title-group">
+          <div class="section-bar section-bar--secondary" aria-hidden="true"></div>
+          <h2 class="section-title font-display">Opiniao</h2>
+        </div>
+        <button class="btn-add-opinion" aria-label="Adicionar opinião">+ Adicionar Opinião</button>
+      </div>
+
+      <!-- Grid de cartoes de opiniao -->
+      <div class="opinion-grid">
+        
+        <!-- Opiniao 1: Manuel Sousa -->
+        <article class="opinion-card">
+          <div class="opinion-card-header">
+            <!-- Avatar com iniciais do autor -->
+            <div class="opinion-avatar">MS</div>
+            <div>
+              <p class="opinion-author-name">Manuel Sousa</p>
+              <p class="opinion-author-role">Editor Chefe</p>
+            </div>
+          </div>
+          <h3 class="opinion-title font-display">
+            <a href="#">O Girabola precisa de investir na formacao</a>
+          </h3>
+          <p class="opinion-excerpt">
+            O futuro do futebol angolano depende do investimento na formacao de jovens talentos. 
+            Os clubes precisam de academias modernas...
+          </p>
+          <a href="#" class="opinion-read-more">Ler Mais</a>
+        </article>
+
+        <!-- Opiniao 2: Ana Martins -->
+        <article class="opinion-card">
+          <div class="opinion-card-header">
+            <div class="opinion-avatar">AM</div>
+            <div>
+              <p class="opinion-author-name">Ana Martins</p>
+              <p class="opinion-author-role">Analista Desportiva</p>
+            </div>
+          </div>
+          <h3 class="opinion-title font-display">
+            <a href="#">Basquetebol angolano: o gigante adormecido</a>
+          </h3>
+          <p class="opinion-excerpt">
+            Angola ja foi uma potencia africana no basquetebol. Com o investimento certo, 
+            podemos voltar ao topo do continente...
+          </p>
+          <a href="#" class="opinion-read-more">Ler Mais</a>
+        </article>
+
+        <!-- Opiniao 3: Carlos Mendes -->
+        <article class="opinion-card">
+          <div class="opinion-card-header">
+            <div class="opinion-avatar">CM</div>
+            <div>
+              <p class="opinion-author-name">Carlos Mendes</p>
+              <p class="opinion-author-role">Comentador</p>
+            </div>
+          </div>
+          <h3 class="opinion-title font-display">
+            <a href="#">A nova geracao dos Palancas Negras</a>
+          </h3>
+          <p class="opinion-excerpt">
+            Com jovens talentos a brilhar na Europa, a seleccao angolana tem motivos 
+            para sonhar com o regresso a uma fase final...
+          </p>
+          <a href="#" class="opinion-read-more">Ler Mais</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Modal para Adicionar Opinião -->
+    <div class="opinion-modal">
+      <div class="modal-content">
+        <button class="modal-close" aria-label="Fechar modal">&times;</button>
+        <h3 class="modal-title font-display">Adicione a Sua Opinião</h3>
+        <form class="opinion-form">
+          <div class="form-group">
+            <label for="opinion-name">Seu Nome *</label>
+            <input type="text" id="opinion-name" placeholder="Seu nome completo" required>
+          </div>
+          <div class="form-group">
+            <label for="opinion-role">Seu Cargo/Função *</label>
+            <input type="text" id="opinion-role" placeholder="Ex: Jornalista, Analista" required>
+          </div>
+          <div class="form-group">
+            <label for="opinion-title">Título da Opinião *</label>
+            <input type="text" id="opinion-title" placeholder="Título em maiúsculas" required>
+          </div>
+          <div class="form-group">
+            <label for="opinion-text">Sua Opinião *</label>
+            <textarea id="opinion-text" placeholder="Escreva a sua opinião aqui..." rows="6" required></textarea>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn-submit">Publicar Opinião</button>
+            <button type="button" class="btn-cancel" onclick="document.querySelector('.opinion-modal').classList.remove('active')">Cancelar</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- ============================================================
+         NEWSLETTER (Subscricao)
+         Seccao centralizada com formulario para subscricao
+         de newsletter por email. O formulario tem validacao
+         nativa do HTML5 com atributo required e type="email".
+         ============================================================ -->
+    <section class="newsletter-section" aria-label="Newsletter">
+      <div class="newsletter-container">
+        <h2 class="newsletter-title font-display">Receba as Noticias</h2>
+        <p class="newsletter-description">
+          Subscreva a nossa newsletter e receba as melhores noticias do desporto 
+          angolano directamente no seu email.
+        </p>
+        <!-- Formulario com validacao HTML5 nativa -->
+        <form class="newsletter-form">
+          <!-- Label acessivel escondida visualmente -->
+          <label for="newsletter-email" class="sr-only">O seu email</label>
+          <!-- Campo de email com validacao nativa -->
+          <input 
+            id="newsletter-email" 
+            type="email" 
+            placeholder="O seu email..." 
+            class="newsletter-input" 
+            required
+          >
+          <!-- Botao de submissao -->
+          <button type="submit" class="newsletter-button">Subscrever</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    
+    <!-- Grid do rodape -->
+    <div class="footer-grid">
+      
+      <!-- Coluna 1: Marca -->
+      <div>
+        <div class="footer-brand">
+          <!-- Icone pequeno do logo -->
+          <div class="footer-logo-icon">
+            <img src="img/logo-new.png" alt="GIBÉLÉ NEWS" class="footer-logo-img">
+          </div>
+          <span class="footer-brand-name font-display">GIBÉLÉ NEWS</span>
+        </div>
+        <p class="footer-brand-description">
+          O portal de referencia do desporto angolano. Noticias, resultados, 
+          analises e muito mais.
+        </p>
+      </div>
+
+      <!-- Coluna 2: Modalidades -->
+      <div>
+        <h3 class="footer-column-title">Modalidades</h3>
+        <ul class="footer-links">
+          <li><a href="#">Futebol</a></li>
+          <li><a href="#">Basquetebol</a></li>
+          <li><a href="#">Andebol</a></li>
+          <li><a href="#">Atletismo</a></li>
+        </ul>
+      </div>
+        </ul>
+      </div>
+
+      <!-- Coluna 3: Competicoes -->
+      <div>
+        <h3 class="footer-column-title">Competicoes</h3>
+        <ul class="footer-links">
+          <li><a href="#">Girabola</a></li>
+          <li><a href="#">Taca de Angola</a></li>
+          <li><a href="#">Supertaca</a></li>
+          <li><a href="#">Liga Africana</a></li>
+          <li><a href="#">CAN</a></li>
+          <li><a href="#">Qualificacao Mundial</a></li>
+        </ul>
+      </div>
+
+      <!-- Coluna 4: Institucional -->
+      <div>
+        <h3 class="footer-column-title">Institucional</h3>
+        <ul class="footer-links">
+          <li><a href="sobre.html#sobre-nos">Sobre Nos</a></li>
+          <li><a href="sobre.html#equipa-editorial">Equipa Editorial</a></li>
+          <li><a href="sobre.html#termos-de-uso">Termos de Uso</a></li>
+          <li><a href="sobre.html#politica-privacidade">Politica de Privacidade</a></li>
+        </ul>
+      </div>
+    </div>
+
+      <!-- Seccao Adicional: Redes Sociais -->
+      <div class="footer-social-section">
+        <h3 class="font-display">Siga-nos</h3>
+        <p>Receba as notícias em primeira mão nas nossas redes sociais.</p>
+        <div class="social-links">
+          <a href="#" class="social-link">Facebook</a>
+          <a href="#" class="social-link">Instagram</a>
+        </div>
+      </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+<script src="js/interactions.js"></script></body>
+</html>

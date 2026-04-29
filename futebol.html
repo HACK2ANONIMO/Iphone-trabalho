@@ -1,0 +1,1210 @@
+<!DOCTYPE html>
+<!--
+  ============================================================
+  ANGOLA DESPORTO - Blog de Noticias Desportivo Angolano
+  ============================================================
+  
+  Tecnologias utilizadas:
+  - HTML5 semantico (header, nav, main, section, article, aside, footer)
+  - CSS3 puro (custom properties, flexbox, grid, animacoes, media queries)
+  - Zero dependencias externas (excepto Google Fonts)
+  
+  Estrutura do documento:
+  1. Header (cabecalho fixo com navegacao)
+  2. Resultados ao Vivo (barra de scores)
+  3. Hero Section (noticia de destaque)
+  4. Ultimas Noticias (grid de artigos)
+  5. Modalidades (categorias desportivas)
+  6. Em Tendencia (noticias mais lidas + proximos jogos)
+  7. Classificacao (tabela do Girabola)
+  8. Opiniao (artigos de colunistas)
+  9. Newsletter (formulario de subscricao)
+  10. Footer (rodape com links e redes sociais)
+  
+  Autor: Angola Desporto
+  Data: Fevereiro 2026
+  ============================================================
+-->
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="shortcut icon" href="img/favicon.ico">
+
+  
+  
+  <!-- Meta tags essenciais para o documento -->
+  <!-- Viewport responsivo - fundamental para mobile -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- SEO: descricao do site -->
+  <meta name="description" content="As melhores noticias do desporto angolano. Futebol, Basquetebol, Andebol, Atletismo e mais.">
+  
+  <!-- Titulo do site - aparece na aba do navegador -->
+  <title>GIBÉLÉ NEWS — O Pulsar do Desporto Angolano</title>
+  
+  <!-- Folha de estilos externa com todo o CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Saltar para o conteúdo</a>
+
+  <!-- ============================================================
+       HEADER (CABECALHO)
+       Cabecalho fixo no topo com 3 seccoes:
+       1. Barra superior (data + links)
+       2. Marca (logo + pesquisa)
+       3. Navegacao por categorias
+       ============================================================ -->
+  <header class="site-header">
+    
+    <!-- Barra superior com data e links secundarios -->
+    <div class="header-top-bar">
+      <!-- Data e localizacao -->
+      <span class="header-date">Luanda, Angola | 23 de Abril de 2026</span>
+      
+      <!-- Links secundarios - visiveis apenas em tablet+ -->
+      <div class="header-top-links">
+        <a href="sobre.html">Sobre</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="publicidade.html">Publicidade</a>
+      </div>
+    </div>
+
+    <!-- Seccao principal: logo e pesquisa -->
+    <div class="header-main">
+      <!-- Marca/Logo do site -->
+      <div class="header-brand">
+        <!-- Imagem do logo -->
+        <div class="header-logo-icon">
+          <img src="img/logo-new.png" alt="GIBÉLÉ NEWS - O Pulsar do Desporto Angolano" class="header-logo-image">
+        </div>
+        <div class="header-brand-text">
+          <h1 class="header-title">GIBÉLÉ NEWS</h1>
+          <p class="header-subtitle">O Pulsar do Desporto Angolano</p>
+        </div>
+      </div>
+
+      <!-- Campo de pesquisa - visivel apenas em desktop -->
+      <div class="header-search">
+        <div class="search-box">
+          <!-- Icone de lupa SVG -->
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"/>
+            <path d="m21 21-4.3-4.3"/>
+          </svg>
+          <!-- Input de pesquisa com label acessivel -->
+          <input type="search" placeholder="Pesquisar..." class="search-input" aria-label="Pesquisar no site">
+        </div>
+      </div>
+    </div>
+
+    <!-- Navegacao principal por categorias -->
+    <nav class="header-nav" aria-label="Menu principal">
+      <!-- Link activo tem a classe nav-link--active -->
+      <a href="index.html" class="nav-link">Inicio</a>
+      <a href="futebol.html" class="nav-link nav-link--active">Futebol</a>
+      <a href="basquetebol.html" class="nav-link">Basquetebol</a>
+      <a href="andebol.html" class="nav-link">Andebol</a>
+      <a href="atletismo.html" class="nav-link">Atletismo</a>
+      <a href="sobre.html" class="nav-link">SOBRE</a>
+    </nav>
+  </header>
+
+  <div class="overlay-fundo"></div>
+
+  <!-- Conteudo principal do site -->
+  <main id="main-content">
+
+    <!-- ============================================================
+         HERO SECTION (Noticia de Destaque)
+         Layout em grid: artigo principal grande (2/3)
+         e dois artigos secundarios empilhados (1/3).
+         As imagens tem gradiente escuro por cima para
+         garantir legibilidade do texto sobreposto.
+         ============================================================ -->
+    <section class="hero-section" aria-label="Noticia em destaque">
+      <div class="hero-grid">
+        
+        <!-- Artigo principal de destaque -->
+        <article class="hero-main">
+          <div class="hero-main-image">
+            <!-- Imagem do destaque com alt text descritivo -->
+            <img src="img/ANGOLA VS ARGENTINA.webp" alt="Petro de Luanda vence classico contra 1 de Agosto">
+            <!-- Gradiente sobre a imagem para legibilidade -->
+            <div class="hero-overlay"></div>
+            <!-- Conteudo textual posicionado no fundo da imagem -->
+            <div class="hero-main-content">
+              <!-- Badge de categoria -->
+              <span class="badge badge--primary">Destaque</span>
+              <!-- Titulo da noticia principal -->
+              <h2 class="hero-main-title font-display">
+                <a href="#">Angola joga com Argentina em 2025</a>
+              </h2>
+              <!-- Resumo da noticia -->
+              <p class="hero-main-excerpt">
+                 A Selecção Nacional de futebol (Palancas Negras) defronta a Argentina, campeã do mundo, para um jogo amistoso nas festividades do 50.º aniversário de independência nacional, e perde por 2-0.
+              </p>
+              <!-- Metadados: autor e data -->
+              <div class="article-meta">
+                <span>Por Manuel Sousa</span>
+                <span class="article-meta-separator" aria-hidden="true">|</span>
+                <time datetime="2026-02-08" class="article-date">8 Fev 2026</time>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Artigos secundarios (empilhados verticalmente) -->
+        <div class="hero-side">
+          
+          <!-- Artigo secundario 1: Basquetebol -->
+          <article class="hero-side-article">
+            <div class="hero-side-image">
+              <img src="img/afrobasket 2026.png" alt="Seleccao de basquetebol em preparacao">
+              <div class="hero-side-overlay"></div>
+              <div class="hero-side-content">
+                <span class="badge badge--secondary">Basquetebol</span>
+                <h3 class="hero-side-title font-display">
+                  <a href="#">Seleccao de basquetebol inicia preparacao para o AfroBasket 2026</a>
+                </h3>
+                <time datetime="2026-02-07" class="article-date">7 Fev 2026</time>
+              </div>
+            </div>
+          </article>
+
+          
+        
+
+          <!-- Artigo secundario 2: Atletismo -->
+          <article class="hero-side-article">
+            <div class="hero-side-image">
+              <img src="img/tres medalhas .png" alt="Atletismo angolano em destaque">
+              <div class="hero-side-overlay"></div>
+              <div class="hero-side-content">
+                <span class="badge badge--primary">Atletismo</span>
+                <h3 class="hero-side-title font-display">
+                  <a href="#">Angola conquista tres medalhas no Campeonato Africano de Atletismo</a>
+                </h3>
+                <time datetime="2026-02-06" class="article-date">6 Fev 2026</time>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         ULTIMAS NOTICIAS (News Grid)
+         Grid responsiva de artigos: 
+         1 coluna (mobile) > 2 colunas (tablet) > 4 colunas (desktop)
+         Cada cartao tem imagem, badge de categoria, titulo,
+         excerto e metadados.
+         ============================================================ -->
+    <section class="news-section" aria-label="Ultimas noticias">
+      
+      <!-- Cabecalho da seccao -->
+      <div class="section-header">
+        <div class="section-title-group">
+          <!-- Barra decorativa vermelha -->
+          <div class="section-bar section-bar--primary" aria-hidden="true"></div>
+          <h2 class="section-title font-display">Ultimas Noticias</h2>
+        </div>
+        <!-- Link para ver todas as noticias -->
+        <a href="#" class="section-link">Ver Todas</a>
+      </div>
+
+      <!-- Grid de cartoes de noticias -->
+      <div class="news-grid">
+        
+        <!-- Artigo 1: Contratacao -->
+        <article class="news-card" data-expanded="false">
+          <div class="news-card-image">
+            <img src="img/contrato com brasileiro.png" alt="Sagrada Esperanca contrata avancado brasileiro">
+            <!-- Badge de categoria sobre a imagem -->
+            <div class="news-card-badge">
+              <span class="badge badge--primary">Futebol</span>
+            </div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">
+              <a href="#">Sagrada Esperanca contrata avancado brasileiro para reforcar plantel</a>
+            </h3>
+            <p class="news-card-excerpt">
+              O clube da Lunda Norte anunciou a contratacao do avancado Carlos Silva, 
+              ex-jogador do Flamengo, para a segunda metade da temporada.
+            </p>
+            <div class="news-card-details">
+              <p>Carlos Silva chega ao Sagrada Esperança com um contrato de dois anos. O jogador expressou entusiasmo em atuar no Girabola e espera ajudar a equipa a alcançar os lugares cimeiros da tabela classificativa. A direção do clube acredita que a sua experiência no futebol brasileiro será uma mais-valia para o ataque.</p>
+            </div>
+            <div class="news-card-meta">
+              <span>Joao Pedro</span>
+              <span aria-hidden="true">|</span>
+              <time datetime="2026-02-07">7 Fev 2026</time>
+            </div>
+          </div>
+        </article>
+
+        <!-- Artigo 2: Convocatoria -->
+        <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/Pedro gonçalves.png" alt="Pedro Goncalves convocado para a seleccao angolana">
+            <div class="news-card-badge">
+              <span class="badge badge--secondary">Seleccao</span>
+            </div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">
+              <a href="#">Pedro Goncalves convocado para a seleccao angolana pela primeira vez</a>
+            </h3>
+            <p class="news-card-excerpt">
+              O seleccionador nacional anunciou a convocatoria do jovem medio-campista 
+              que brilha no campeonato portugues.
+            </p>
+            <div class="news-card-meta">
+              <span>Ana Martins</span>
+              <span aria-hidden="true">|</span>
+              <time datetime="2026-02-06">6 Fev 2026</time>
+            </div>
+          </div>
+        </article>
+
+        <!-- Artigo 3: Novo treinador -->
+        <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/novo treinador do Interclube.png" alt="Interclube anuncia novo treinador">
+            <div class="news-card-badge">
+              <span class="badge badge--primary">Girabola</span>
+            </div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">
+              <a href="#">Interclube anuncia novo treinador para a segunda volta do Girabola</a>
+            </h3>
+            <p class="news-card-excerpt">
+              O tecnico mocambicano Abel Chicungo foi apresentado como novo treinador 
+              do Interclube de Luanda.
+            </p>
+            <div class="news-card-meta">
+              <span>Carlos Mendes</span>
+              <span aria-hidden="true">|</span>
+              <time datetime="2026-02-05">5 Fev 2026</time>
+            </div>
+          </div>
+        </article>
+
+        <!-- Artigo 4: Infraestrutura -->
+        <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/Estadio-Nacional-do-Uige-Vici-Antoniooo.png" alt="Novo estadio de Cabinda">
+            <div class="news-card-badge">
+              <span class="badge badge--muted">Infraestrutura</span>
+            </div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">
+              <a href="#">Novo estádio de futebol do Uíge com data definida para sua inauguração</a>
+            </h3>
+            <p class="news-card-excerpt">
+              O novo estádio de futebol do Uíge com capacidade para dez mil espectadores, será inaugurado na primeira semana do mês de Novembro. O anúncio foi feito ontem, sexta-feira(10), e pelo Ministro da Juventude e Desportos, Rui Falcão que trabalhou naquela parcela do país, onde também deixou a promessa da construção de um pavilhão com capacidade para 4 mil lugares
+            </p>
+            <div class="news-card-meta">
+              <span>Rosa Fernandes</span>
+              <span aria-hidden="true">|</span>
+              <time datetime="2026-02-04">4 Fev 2026</time>
+            </div>
+          </div>
+        </article>
+      </div>
+
+        <div class="news-grid">
+        
+        <!-- Artigo 1: Contratacao -->
+        <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/senegal vence Egito.png" alt="Sagrada Esperanca contrata avancado brasileiro">
+            <!-- Badge de categoria sobre a imagem -->
+            <div class="news-card-badge">
+              <span class="badge badge--primary">Futebol</span>
+            </div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">
+              <a href="#">Senegal vence Egito apático e é o primeiro finalista</a>
+            </h3>
+            <p class="news-card-excerpt">
+           O Senegal tornou-se o primeiro finalista da Taça das Nações Africanas de 2025 (CAN2025) de futebol, após bater o Egito por 1-0, em Tanger, Marrocos.
+
+Horas antes de a seleção anfitriã e a Nigéria discutirem a outra vaga no jogo decisivo, marcado para domingo, em Rabat, o avançado Sadio Mané voltou a ser o herói nacional do Senegal, marcando o único tento da partida, aos 78 minutos.
+
+A terceira presença senegalesa numa final da principal competição africana de seleções foi garantida num lance de insistência ofensiva em que a bola acabou em Sadio Mané, com o avançado do Al Nassr a rematar de fora da área, com a bola a passar junto a dois contrários e a impedir a reação do guarda-redes.
+
+Numa meia-final de qualidade sofrível, o Senegal foi a única equipa a procurar o golo, mas sem criar muito perigo ante um Egito demasiado defensivo, que até à altura não tinha feito qualquer remate.
+
+Os ‘faraós’, recordistas de vitórias na CAN, com sete títulos, em 10 finais, ainda tentaram mudar a sorte do jogo, mas desorganizados e sem discernimento, acabando por nem sequer sobressaltar a defesa adversária.
+
+O Senegal procura o segundo triunfo na competição, depois do êxito em 2021 – foi ‘vice’ em 2002 e 2019 -, enquanto o Egito continua sem alcançar um título que lhe escapa desde 2010, quando o conquistou em Angola.
+
+Na outra meia-final, o anfitrião Marrocos tem no currículo o triunfo no distante 1977, já a Nigéria conta três títulos, em 1980, 1994 e 2013, partilhando ainda com o Gana o recorde de cinco finais perdidas.
+            </p>
+            <div class="news-card-meta">
+              <span>Joao Pedro</span>
+              <span aria-hidden="true">|</span>
+              <time datetime="2026-02-07">7 Fev 2026</time>
+            </div>
+          </div>
+        </article>
+
+        <!-- Artigo 2: Convocatoria -->
+        <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/AKWÁ.png" alt="Pedro Goncalves convocado para a seleccao angolana">
+            <div class="news-card-badge">
+              <span class="badge badge--secondary">Seleccao</span>
+            </div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">
+              <a href="#">Akwá lamenta ausência de ex-jogadores no particular Angola-Argentina por falta de bilhetes</a>
+            </h3>
+            <p class="news-card-excerpt">
+            O ex-capitão e maior goleador da história da seleção angolana de futebol, Akwá, lamentou hoje a ausência dos ex-internacionais por Angola no particular entre a seleção africana e a Argentina, por falta de bilhetes.
+
+O ex-avançado do SL Benfica criticou a Federação Angolana de Futebol, sem deixar de citar o nome do vice-presidente das seleções angolanas, o ex-defesa do Barreirense, Carlos Alonso "Kali", pelo sucedido.
+
+"Há uma associação dos ex-internacionais, liderada por Paulo Silva, e o Kali, inclusive, faz parte desta associação.
+
+Estranha-me é que o Kali estando na federação, e numa mensagem telefónica, disse que se estava a ver a possibilidade de se fazer chegar os bilhetes aos ex-internacionais.
+
+Um jogo que já se sabia que aconteceria há mais de três meses.
+
+Não estou a ver eu a casar e entregar os convites do meu casamento a faltar um do dia para a festa. Isso é sinal de que não estávamos nos planos da Federação Angolana de Futebol para sermos convidados" criticou.
+
+Os bilhetes para o particular entre Angola e Argentina, no estádio 11 de Novembro, em Luanda, esgotaram no terceiro dia de venda, quando faltavam dois dias para o jogo, após FAF colocar à disposição 48 mil bilhetes para um jogo disputado num estádio com capacidade para 50 mil espetadores.
+
+Muitos adeptos angolanos sentiram-se frustrados e acusaram a federação de futebol do país de usar a "máfia" na venda de bilhetes para o jogo com a Argentina, contestando também os custos associados à realização da partida comemorativa da Independência.
+
+A seleção da Argentina venceu esta sexta-feira em Luanda com golos de Lautaro Martínez, aos 43 minutos, e Lionel Messi, aos 81..
+            </p>
+            <div class="news-card-meta">
+              <span>Ana Martins</span>
+              <span aria-hidden="true">|</span>
+              <time datetime="2026-02-06">6 Fev 2026</time>
+            </div>
+          </div>
+        </article>
+
+        <!-- Artigo 3: Novo treinador -->
+        <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/Angola perde para africa do sul.png" alt="Interclube anuncia novo treinador">
+            <div class="news-card-badge">
+              <span class="badge badge--primary">Seleção</span>
+            </div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">
+              <a href="#">CAN’2025: Angola perde para África do Sul na estreia</a>
+            </h3>
+            <p class="news-card-excerpt">
+              Angola perdeu hoje com a África do Sul, por 2-1, no arranque do Grupo B da Taça das Nações Africanas de futebol (CAN2025), em Marrakesh, Marrocos, num jogo em que pagou caro a eficácia sul-africana.
+
+Appollis marcou para a África do Sul, aos 21 minutos, Show empatou para Angola, aos 35, e Lyle Foster fechou o resultado, aos 79, confirmando a melhor segunda parte dos 'Bafana Bafana', terceiros classificados na última CAN.
+
+Yaya Sithole (médio do Tondela), pela África do Su, e Jonathan Buatu (central do Gil Vicente), por Angola, foram os dois 'portugueses' titulares nas respetivas equipas, numa primeira parte em que Angola teve mais baliza e a África do Sul foi mais eficaz.
+
+Os 'Bafana Bafana' marcaram no único remate enquadrado que efetuaram, aos 21 minutos, por intermédio de Appollis, após uma bola que a defesa angolana não conseguiu afastar da área.
+
+Antes disso, Fredy já tinha testado o guarda-redes Ronwen Williams, aos 15 minutos, com um remate de pé esquerdo, num lance que espelhava a irreverência e a maior presença dos 'Palancas Negras no meio-campo adversário, tendência que se acentuou após o golo sofrido,
+
+Chico Banza ficou perto do empate, aos 22 minutos, negado pouco depois por Ronwen Williams a Gelson Dala, antecipando o merecido golo, marcado por Show, aos 35.
+
+O médio a atuar na Turquia, com passagens anteriores pela B SAD e Boavista, desviou um livre lateral com um toque acrobático, marcando de calcanhar, num golo que fez jus ao поте
+
+No segundo tempo, inverteram-se os papéis, com a formação orientada pelo experiente belga Hugo Broos mais proativa e rematadora, enquanto Angola teve pouca presença ofensiva.
+
+O suplente Moremi marcou logo no recomeço, mas a jogada foi invalidada pela posição irregular do sul-africano, cuja seleção voltou a ficar perto do golo aos 58 minutos, num remate ao 'ferro' de Mbokazi.
+
+Angola sentia dificuldade em reagir e acabou por sofrer aos 79 minutos, com Lyle Foster a marcar num remate frontal, aproveitando alguna passividade defensiva da seleção angolana, de pouco valendo aos 'Palancas' o esforço final, mais com o coração do que com a cabeça.
+            </p>
+            <div class="news-card-meta">
+              <span>Carlos Mendes</span>
+              <span aria-hidden="true">|</span>
+              <time datetime="2026-02-05">5 Fev 2026</time>
+            </div>
+          </div>
+        </article>
+
+        <!-- Artigo 4: Infraestrutura -->
+        <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/despedida de pedro gonçalves.png" alt="Novo estadio de Cabinda">
+            <div class="news-card-badge">
+              <span class="badge badge--muted badge--luto">Luto</span>
+            </div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">
+              <a href="#">Pedro Gonçalves emociona-se na despedida da seleção de Angola</a>
+            </h3>
+            <p class="news-card-excerpt">
+             Técnico português deixou mensagem sentida após cinco anos no comando, marcado por títulos inéditos e a melhor participação de sempre na CAN.
+Pedro Gonçalves quebrou hoje o silêncio sobre a saída da seleção angolana, oficializada a 18 de setembro, deixando uma mensagem de forte emoção e agradecimento pelo percurso vivido em África.
+
+O treinador português, que se tornou o mais vitorioso da história dos Palancas Negras, lembrou os feitos alcançados: a qualificação para a CAN2023, a conquista da Taça COSAFA em 2024 — 20 anos depois — e a melhor campanha de sempre de Angola numa Taça das Nações Africanas, com a presença nos quartos de final da edição de 2024.
+
+“Missão quase completa. Terminou uma etapa admirável da minha vida. Foram mais de uma centena de jogos a representar um país ímpar, com um povo vibrante e generoso. Levo comigo momentos inesquecíveis: o recorde de jogos e vitórias, a conquista das duas COSAFAS, a ascensão no ranking FIFA e a histórica CAN”, destacou Gonçalves.
+
+A saída do técnico deveu-se ao falhanço no grande objetivo da federação angolana: a qualificação para o Mundial2026, que será disputado nos Estados Unidos, México e Canadá. Ainda assim, o português sublinhou que a sua ligação ao país será eterna.
+
+“A história da minha vida ficará para sempre ligada a Angola e ficar na história dos Palancas Negras é algo que me enche de orgulho. Eternamente Palanca Negra. Angola avante”, concluiu.
+            </p>
+            <div class="news-card-meta">
+              <span>Rosa Fernandes</span>
+              <span aria-hidden="true">|</span>
+              <time datetime="2026-02-04">4 Fev 2026</time>
+            </div>
+          </div>
+        </article>
+      </div>
+
+    
+  <div class="news-grid">
+        
+        <!-- Artigo 1: Contratacao -->
+        <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/NOVO TREINADOR.png" alt="Sagrada Esperanca contrata avancado brasileiro">
+            <!-- Badge de categoria sobre a imagem -->
+            <div class="news-card-badge">
+              <span class="badge badge--primary badge--novidade">Novidade</span>
+            </div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">
+              <a href="#">Francês Patrice Beaumelle é o novo técnico da seleção angolano de futebol</a>
+            </h3>
+            <p class="news-card-excerpt">
+             O francês Patrice Beaumelle vai orientar a seleção angolana de futebol nos próximos dois anos, substituindo no cargo o português Pedro Gonçalves, noticiou hoje a rádio pública angolana.
+
+A confirmação surgiu uma hora depois de o presidente do órgão que dirige o futebol angolano, Alves Simões, partilhar uma fotografia a entregar a camisola oficial de Angola ao treinador de 47 anos, em França.
+
+Em comunicado, a Federação Angolana de futebol confirmou que o novo selecionador angolano vai ser oficialmente apresentado na segunda-feira, em Luanda.
+
+Patrice Beaumelle começou a temporada passada no MC Alger, da Argélia, e terminou no Umm-Salal, do Qatar. Já tinha sido, inclusive, treinador adjunto de Angola, em 2009. Depois disso foi também selecionador da Costa do Marfim, entre 2020 e 2022. Regressa, assim, às seleções. 
+            </p>
+            <div class="news-card-meta">
+              <span>Joao Pedro</span>
+              <span aria-hidden="true">|</span>
+              <time datetime="2026-02-07">7 Fev 2026</time>
+            </div>
+          </div>
+        </article>
+
+        <!-- Artigo 2: Convocatoria -->
+        <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/Gonçalves é despedido.png" alt="Pedro Goncalves convocado para a seleccao angolana">
+            <div class="news-card-badge">
+              <span class="badge badge--secondary badge--quente">Quente</span>
+            </div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">
+              <a href="#">Pedro Gonçalves demitido do comando da seleção angolana de futebol</a>
+            </h3>
+            <p class="news-card-excerpt">
+             O técnico luso era até então o treinador com mais 'tempo de casa' entre todas as seleções africanas, cinco no total, após a saída de Aliou Cissé do comando técnico do Senegal. O objetivo falhado do apuramento para o Mundial'2026 esteve na origem da decisão.
+
+O treinador português Pedro Gonçalves foi hoje demitido do comando técnico da seleção angolana de futebol, após falhar o apuramento ao Mundial2026, anunciou a federação em comunicado.
+
+Segundo o documento, a Federação Angolana de Futebol, além de agradecer, reconheceu os feitos alcançados pelo treinador luso no comando da equipa, mas falou no fim de uma etapa.
+
+"A direção da Federação Angolana de Futebol decidiu, por iniciativa própria, avançar com a medida que marca o encerramento de uma etapa construída com trabalho árduo, entrega total e verdadeiro compromisso com a bandeira nacional. Pedro Gonçalves foi mais que um treinador, foi um parceiro, um líder que acreditou no potencial de Angola e deu rosto e dignidade a uma seleção que voltou a sonhar", refere.
+
+A FAF reconheceu que, sob liderança de Pedro Gonçalves, a seleção angolana cresceu não só em campo, mas também na confiança de "todo um povo", com vitórias inesquecíveis pelo meio.
+
+Pedro Gonçalves fez história no futebol angolano ao tornar-se o treinador mais vitorioso da seleção angolana, alcançando feitos inéditos como a qualificação para a CAN2023, a conquista da Taça COSAFA em 2024, 20 anos depois, e liderar Angola à sua melhor participação de sempre na CAN2023, realizada em 2024.
+
+Para ale disso liderou antes a equipa numa inédita qualificação para o Mundial de sub-17 e, em setembro de 2024, foi nomeado para os prémios da Confederação Africana de Futebol (CAF) como o melhor treinador do ano.
+
+O timoneiro luso era até então o treinador com mais 'tempo de casa' entre todas as seleções africanas, cinco no total, após a saída de Aliou Cissé do comando técnico do Senegal.
+            </p>
+            <div class="news-card-meta">
+              <span>Ana Martins</span>
+              <span aria-hidden="true">|</span>
+              <time datetime="2026-02-06">6 Fev 2026</time>
+            </div>
+          </div>
+        </article>
+
+        <!-- Artigo 3: Novo treinador -->
+        <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/logo-new.png" alt="Interclube anuncia novo treinador">
+            <div class="news-card-badge">
+              <span class="badge badge--primary">Girabola</span>
+            </div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">
+              <a href="#">Gibelé regressa ao Petro por empréstimo</a>
+            </h3>
+            <p class="news-card-excerpt">
+             Notícias de Angola – O futebolista angolano Gilberto “Gibelé”, vinculado ao Orlando Pirates da África do Sul, regressa ao Petro de Luanda por empréstimo até o final da temporada 2024/2025.
+
+A informação foi esta sexta-feira divulgada pelo campeão nacional, na sua página oficial do facebook, mas antes, o clube sul-africano tivera anunciado igualmente no seu site.
+
+Com poucas oportunidades de jogo, o avançado disputou apenas 13 jogos e 323 minutos, vai reforçar o ataque tricolor, tendo em conta à saída do hondurenho Bryan Róchez e as possibilidades de Valter Zacarias e Pedro Aparício também deixarem a equipa do catetão.
+
+Todavia, o internacional pelos Palancas Negras é um reforço ideal para a segunda volta do Campeonato Nacional (Girabola), que regressa em Fevereiro próximo.
+            </p>
+            <div class="news-card-meta">
+              <span>Carlos Mendes</span>
+              <span aria-hidden="true">|</span>
+              <time datetime="2026-02-05">5 Fev 2026</time>
+            </div>
+          </div>
+        </article>
+
+        <!-- Artigo 4: Infraestrutura -->
+        <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/Petro vence.png" alt="Novo estadio de Cabinda">
+            <div class="news-card-badge">
+              <span class="badge badge--primary">Girabola</span>
+            </div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">
+              <a href="#">Petro de Luanda conquista terceira Supertaça angolana de futebol consecutiva</a>
+            </h3>
+            <p class="news-card-excerpt">
+             O Petro de Luanda venceu este sábado o Kabuscorp do Palanca por 3-1 e conquistou, pela terceira vez consecutiva, a Supertaça de Angola em futebol, no jogo de abertura da época 2025/2026, disputado em Luanda.
+
+Um 'bis' do avançado brasileiro Thiago Reis, que marcou aos 41 e 57 minutos, e um autogolo de Zamorano (78) ditaram o triunfo do Petro de Luanda, tendo o Kabuscorp do Palanca, reduzido por Nkunku, aos 76.
+
+O campeão angolano volta a jogar em 20 de setembro, no reduto do Cercle de Joachim, das Ilhas Maurícias, no encontro inaugural da fase de acesso à fase de grupos da Liga dos Clubes Campeões Africanos.
+            </p>
+            <div class="news-card-meta">
+              <span>Rosa Fernandes</span>
+              <span aria-hidden="true">|</span>
+              <time datetime="2026-02-04">4 Fev 2026</time>
+            </div>
+          </div>
+        </article>
+      </div>
+
+        <div class="news-grid">
+        
+        <!-- Artigo 1: Contratacao -->
+        <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/arbitros angolanos.png" alt="Árbitros angolanos alcançam categoria FIFA">
+            <!-- Badge de categoria sobre a imagem -->
+            <div class="news-card-badge">
+              <span class="badge badge--primary badge--nacional">Nacional</span>
+            </div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">
+              <a href="#">Árbitros angolanos alcançam categoria FIFA</a>
+            </h3>
+            <p class="news-card-excerpt">
+              Angola passa a contar com 18 árbitros FIFA para 2026, três deles no futebol-salão. Hélder Martins, presidente do Conselho Central de Árbitros da Federação Angolana de Futebol (CCA-FAF), promete continuar a trabalhar, de forma a rejuvenescer a arbitragem nacional e recuperar os lugares perdidos na FIFA
+
+Foto: DR
+O presidente do Conselho Central de Árbitros da Federação Angolana de Futebol (CCA-FAF), Hélder Martins, prometeu continuar a trabalhar para rejuvenescer a arbitragem angolana.
+
+Em declarações ao Novo Jornal, a propósito da ascensão de sete novos árbitros nos quadros da FIFA, em ambos os sexos, nas modalidades de futebol, futebol-salão e futebol de praia, o número um da arbitragem angolana considera que o resultado alcançado é fruto de trabalho árduo desenvolvido durante o primeiro ano de mandato. "Neste mandato, conseguimos recuperar os lugares perdidos na FIFA, aumentámos a presença feminina no futebol 11 e no futebol-salão", conta.
+
+Segundo o antigo árbitro internacional, o CCA-FAF vai continuar a trabalhar com a classe, de forma a preparar o futuro e a elevar a arbitragem angolana para merecer confiança e, consequentemente, a indicação para as competições da COSAFA e do CAN, em diversas categorias. "Da nossa parte, não resta outra coisa, senão continuar a trabalhar para uma boa qualidade da arbitragem angolana além-fronteiras", sublinha.
+            </p>
+            <div class="news-card-meta">
+              <span>Joao Pedro</span>
+              <span aria-hidden="true">|</span>
+              <time datetime="2026-02-07">7 Fev 2026</time>
+            </div>
+          </div>
+        </article>
+
+        <!-- Artigo 2: Convocatoria -->
+        <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/angola perde apuramento pro mundial.png" alt="Pedro Goncalves convocado para a seleccao angolana">
+            <div class="news-card-badge">
+              <span class="badge badge--secondary">Seleccao</span>
+            </div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">
+              <a href="#">Mundial2026: Angola perde com Líbia e fica sem hipóteses de apuramento</a>
+            </h3>
+            <p class="news-card-excerpt">
+             A seleção angolana de futebol perdeu em casa com a Líbia, por 0-1, com um golo de El Mariamy, aos 47 minutos, e ficou sem hipóteses de apuramento para o Mundial2026.
+Na sétima jornada do Grupo D, o conjunto orientado pelo português Pedro Gonçalves voltou a demonstrar fragilidades defensivas e ineficácias ofensivas, apesar de dominar o jogo.
+            </p>
+            <div class="news-card-meta">
+              <span>Ana Martins</span>
+              <span aria-hidden="true">|</span>
+              <time datetime="2026-02-06">6 Fev 2026</time>
+            </div>
+          </div>
+        </article>
+
+        <!-- Artigo 3: Novo treinador -->
+        <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/GOVERNO PAGA  +400MIL EUROS.png" alt="Governo angolano paga 500 mil euros por jogo particular com Argentina">
+            <div class="news-card-badge">
+              <span class="badge badge--primary badge--gastos">Gastos</span>
+            </div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">
+              <a href="#">Governo angolano diz que gastou 500 mil euros no jogo particular com a Argentina</a>
+            </h3>
+            <p class="news-card-excerpt">
+              O governo angolano revelou esta quinta-feira que gastou entre 400 a 500 mil euros no jogo particular de futebol entre as seleções de Angola e Argentina, em Luanda, enquadrado nas celebrações dos 50 anos da independência do país africano.
+
+Os número foram tornados públicos pelo ministro angolano da Juventude e Desportos, Rui Falcão, que voltou a negar os montantes financeiros especulados.
+
+"O jogo da Argentina foi mais um jogo. Não tem nada a ver com as mil mentiras que estão a ser ditas por aí. Eu já ouvi dizer de tantos valores em relação ao jogo entre Angola e Argentina. O acordo firmado entre as partes previa que nós nos responsabilizássemos pela vinda da Argentina a Angola (...) e a solução foi por via da nossa companhia aérea, e esses dois voos deve ter ficado entre 400 a 500 mil euros", afirmou o governante.
+
+A este montante acresceu, segundo Rui Falcão, o valor da estada da comitiva da seleção argentina, em Luanda, e o transporte interno.
+
+"A outra exigência da Federação Argentina era de que nós assegurássemos a sua estadia, alimentação e transporte interno, sendo que a vinda deles seria num espaço muito curto (...), além de assumirmos também os encargos com a equipa de arbitragem", prosseguiu.
+
+Dias antes da realização do jogo disputado em 14 de novembro, no Estádio 11 de Novembro, em Luanda, o governante angolano garantiu que os custos do jogo, com a campeã mundial, estariam sob responsabilidade voluntária de alguns empresários.
+
+A iniciativa tem gerado polémica, depois de alguns órgãos de comunicação social angolana terem avançado montantes substancialmente mais elevados, a ronda os 12 milhões de euros.
+
+A UNITA, principal partido político na oposição, criticou os gastos, estimando os gastos em 20 milhões dólares (cerca de 18,5 milhões de euros), enquanto a população "está a morrer de fome e malária".
+
+A seleção da Argentina venceu o jogo "amigável" com golos de Lautaro Martínez, aos 43 minutos, e Lionel Messi, aos 81.
+            </p>
+            <div class="news-card-meta">
+              <span>Carlos Mendes</span>
+              <span aria-hidden="true">|</span>
+              <time datetime="2026-02-05">5 Fev 2026</time>
+            </div>
+          </div>
+        </article>
+
+        <!-- Artigo 4: Infraestrutura -->
+        <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/angola classifica para can 2025.png" alt="Angola classifica para a CAN 2025">
+            <div class="news-card-badge">
+              <span class="badge badge--muted">Seleção</span>
+            </div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">
+              <a href="#">Angola vence Níger por 1-0 e qualifica-se para a CAN'2025</a>
+            </h3>
+            <p class="news-card-excerpt">
+             A Selecção Nacional qualificou-se, para o CAN 2025, depois de vencer, por 1-0, diante do Níger, e assegurou a décima presença no torneio com duas jornadas por disputar.
+
+Angola entrou para o relvado, em Casablanca, Marrocos, casa emprestada do Níger, com Núrio Fortuna, Maestro, Milson e Zini a titulares. De fora ficaram David Carmo (por acumulação de cartões amarelos) Sandro Cruz, Mabululu e Gelson Dala (lesionado).
+
+O combinado nacional procurava garantir a décima participação no Campeonato Africano das Nações (CAN), à semelhança de 1996, 1998, 2006, 2008, 2010, 2012, 2019, 2021, 2023.
+
+Caso os pupilos de Pedro Gonçalves vencessem passariam a somar 12 pontos, quatro vitórias em quatro encontros. Em caso de empate, manteriam a série de jogos sem perder e apuravam-se para o torneio a disputar, em 2025, no Reino de Marrocos.
+
+Sem dar espaço para respirar, no primeiro minuto, Zini leu o mau posicionamento da defensiva nigerina ligou "a mota" levou tudo à frente e contornou a oposição do guardião Abiboulaye Hainikoye para abrir o activo.
+
+A formação angolana procurou vários desequilíbrios, todavia os anfitriões nunca baixaram os braços e dificultaram a tarefa à turma visitante ao povoarem o meio campo e ao levarem a Selecção a bater directo que perdia as divididas no centro do terreno devido ao poderio físico dos Menas.
+            </p>
+            <div class="news-card-meta">
+              <span>Rosa Fernandes</span>
+              <span aria-hidden="true">|</span>
+              <time datetime="2026-02-04">4 Fev 2026</time>
+            </div>
+          </div>
+        </article>
+      </div>
+
+        <div class="news-grid">
+        
+        <!-- Artigo 1: Contratacao -->
+        <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/Brincar de Futebol.png" alt="Brincar de Futebol">
+            <!-- Badge de categoria sobre a imagem -->
+            <div class="news-card-badge">
+              <span class="badge badge--primary">Futebol</span>
+            </div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">
+              <a href="#">«Estamos a brincar de fazer desporto, mas quem está lá pensa que está a fazer um bom trabalho», Armando Machado, antigo presidente da FAF</a>
+            </h3>
+            <p class="news-card-excerpt">
+             Nascido a 2 de Janeiro de 1940, no Huambo, Armando Machado é um exemplo de determinação e conquista, com uma trajectória brilhante no desporto. Foi co-fundador do Petro de Luanda e do Huambo e presidente da Federação Angolana de Futebol (FAF), por dois mandatos. Foi responsável pela construção da sede da organização desportiva e do hotel Palanca Negra, na Cidadela. Como líder, conduziu o Petro de Luanda a cinco títulos consecutivos, marcando a história do clube e do desporto nacional.
+
+
+Dirigiu a Federação Angolana de Futebol (FAF) por dois mandatos. Que recordação guarda do seu consulado?
+
+Muitas recordações. São lembranças que não me saem do coração, que me marcaram por toda a vida. E, se quer que lhe diga, eu era como irmão do Rui Mingas. O Rui Mingas foi o primeiro secretário de Estado de Educação Física e Desportos. O Rui Mingas virou-se para mim e disse: "vou nomear-te presidente da Federação Angolana de Futebol (FAF)". E eu disse-lhe que não aceito, porque não queria ser indicado para lá, não queria ser nomeado. Só aceitei com eleições e as pessoas a votarem em mim e poder responder a estas pessoas a minha capacidade de governação.
+
+Quando tomou posse como presidente da federação, o que encontrou, em termos financeiros?
+
+Vazio não, mas limpo. Não tinha dinheiro.
+
+E como sobreviveu, como geriu a federação sem dinheiro?
+
+Tive a sorte de ter um Presidente da República, José Eduardo dos Santos, que era um homem do desporto, tinha vestido a camisola do Futebol Clube de Luanda e ajudado a construir a Cidadela Desportiva. Eu tinha uma direcção extremamente boa, integrada por Diógenes Boavida, Rui Falcão Pinto Andrade, Lara, antigo presidente do Mambroa e tantos outros. Tinha, efectivamente, uma sustentabilidade de pessoas que me iam dar a possibilidade de poder fazer o trabalho. Então, a primeira coisa que fiz foi defender os interesses da federação a nível das competições que iam aparecer, porque eu tinha recebido um novo treinador, que era o Carlos Alinho.
+            </p>
+            <div class="news-card-meta">
+              <span>Joao Pedro</span>
+              <span aria-hidden="true">|</span>
+              <time datetime="2026-02-07">7 Fev 2026</time>
+            </div>
+          </div>
+        </article>
+
+        <!-- Artigo 2: Convocatoria -->
+        <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/Agentes desportivos.png" alt="Agentes desportivos defendem rigor na gestão financeira da Liga Unitel Girabola">
+            <div class="news-card-badge">
+              <span class="badge badge--secondary">Seleccao</span>
+            </div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">
+              <a href="#">Agentes desportivos defendem rigor na gestão financeira da Liga Unitel Girabola - Valor do contrato não foi revelado</a>
+            </h3>
+            <p class="news-card-excerpt">
+             Contrato para patrocínio da Liga Unitel foi assinado entre a operadora telefónica com o mesmo nome, ANCAF e FAF. Valor do contrato não foi revelado, o que levanta questionamentos dos agentes desportivos que pedem rigor e transparência na gestão financeira da liga. Akwa, antigo futebolista, considera fiasco a não-divulgação do valor do contrato, Gouveia de Sá Miranda, presidente do 1.º de Agosto, também é a favor da transparência.
+
+A entrada da Unitel como principal patrocinadora do Campeonato de Futebol da 1.ª divisão foi aplaudida por agentes desportivos, mas não-divulgação do valor do acordo entre a operadora, a ANCAF e a FAF está a gerar polémicas.
+
+Ao NJ, Fabrice Alcibíades Maieco "Akwa" defende transparência na gestão, o que, na sua óptica, será determinante para a sustentabilidade da parceria.
+
+"A não-revelação do valor é um fiasco, porque se fica, praticamente, no escuro", considera.
+
+O antigo capitão dos Palancas Negras sublinha que todas as parcerias são bem-vindas, desde que acrescentem valor ao futebol nacional.
+            </p>
+            <div class="news-card-meta">
+              <span>Ana Martins</span>
+              <span aria-hidden="true">|</span>
+              <time datetime="2026-01-31">31 Jan  2026</time>
+            </div>
+          </div>
+        </article>
+
+        <!-- Artigo 3: Novo treinador -->
+        <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/can 2025 senegal vence.png" alt="">
+            <div class="news-card-badge">
+              <span class="badge badge--africa">ÁFRICA</span>
+            </div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">
+              <a href="#">CAN-2025: Senegal aproveita desperdiço de Marrocos, numa final polémica, e sagrou-se campeão</a>
+            </h3>
+            <p class="news-card-excerpt">
+             Terminou este domingo, 19, a maior festa do futebol africano, o Campeonato Africano das Nações (CAN-2025), que decorreu de 21 de Dezembro a 18 de Janeiro de 2026, em Marrocos, com o Senegal a sagrar-se campeão da prova, após derrotar os marroquinos por 1 - 0, nos prolongamentos, após um empate a zero ao longo dos 90 minutos do jogo.
+
+Foto: DR
+A final desta 35ª edição do CAN ficou marcada por forte polémica e momentos de grande tensão, no último minuto do tempo regulamentar, após oito minutos de compensação.
+
+O árbitro do jogo assinalou grande penalidade a favor de Marrocos, por uma alegada falta sobre Brahim Díaz. A decisão gerou forte indignação entre os jogadores senegaleses que chegaram mesmo a abandonar o relvado em protesto contra a má arbitragem.
+
+A polémica surgiu pelo facto de momentos antes, um golo do Senegal ter sido anulado sobre alegada falta a um jogador marroquino e na jogada a seguir, o árbitro ter assinalado penálti contra o Senegal.
+
+No entanto, os jogadores do Senegal abandonaram o campo, apenas o craque Sadio Mané ficou no relvado e foi convencer o grupo a regressar ao jogo.
+
+O grupo regressou ao relvado e a partida foi retomada. Para a tristeza e frustração de Marrocos, Brahim Diaz falhou a marcação do penálti, pois o guarda-redes Édouard Mendy defendeu, levando o jogo ao prolongamento.
+
+Aos quatro minutos de prolongamento, Pape Gueye marcou o golo do Senegal, congelando por completo o estádio e os milhares de adeptos marroquinos.
+
+Do lado marroquino, o técnico Walid Regragui, não escondeu a frustração e lamentou o penálti falhado no fim do tempo regulamentar.
+
+Com este resultado, o Senegal conquista o seu segundo título continental, depois de conquistar o primeiro em 2021, nos Camarões, onde venceram o Egipto na final.
+
+Marrocos, que acolheu a 35.ª edição do CAN, soma assim o seu segundo título de vice-campeão, depois do alcançado em 2004. O único título que tem do CAN foi conquistado há 50 anos.
+
+Angola participou, nesta edição do CAN, mas não passou da fase de grupos onde ficou na terceira posição com dois pontos, fruto de dois empates e uma derrota.
+
+A próxima edição do CAN, acontece em 2027, e será a última no formate de dois anos, passando a ser de quatro em quatro anos.
+            </p>
+            <div class="news-card-meta">
+              <span>Carlos Mendes</span>
+              <span aria-hidden="true">|</span>
+              <time datetime="2026-02-05">5 Fev 2026</time>
+            </div>
+          </div>
+        </article>
+
+        <!-- Artigo 4: Infraestrutura -->
+        <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/campo 11 de novembro.png" alt="Novo estadio de Cabinda">
+            <div class="news-card-badge">
+              <span class="badge badge--muted">Infraestrutura</span>
+            </div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">
+              <a href="#">Estádio 11 de Novembro é o 'papão' das verbas para manutenção e reabilitação - Em 2025 recebeu ajuste directo de 13,6 milhões de dólares</a>
+            </h3>
+            <p class="news-card-excerpt">
+             Recinto construído para albergar o Campeonato Africano das Nações (CAN) de 2010 volta a ocupar o topo da lista, com maior valor atribuído à reabilitação das infra-estruturas desportivas inscritas no OGE. O estádio vai receber 3,8 mil milhões de kwanzas. Já o segundo da lista, o da Tundavala, beneficiará de 3,4 mil milhões Kz.
+
+O Estádio Nacional 11 de Novembro vai beneficiar de 3,8 mil milhões de kwanzas para a sua reabilitação no Orçamento Geral do Estado (OGE 2026).
+
+O recinto, construído para albergar o Campeonato Africano das Nações (CAN) de 2010, volta, assim, a ocupar o topo da lista, com o maior valor atribuído para a reabilitação das infra-estruturas desportivas inscritas no OGE.
+
+Para além desta verba, receberá valores para a sua manutenção anual, fixados em 204 milhões de kwanzas no OGE/2026.
+            </p>
+            <div class="news-card-meta">
+              <span>Rosa Fernandes</span>
+              <span aria-hidden="true">|</span>
+              <time datetime="2025-12-06">06 Dez 2025</time>
+            </div>
+          </div>
+        </article>
+      </div>
+
+    
+    
+    </section>
+    <!-- ============================================================
+         MODALIDADES (Sport Categories)
+         Cartoes visuais com imagem de fundo para cada desporto.
+         O gradiente escuro garante legibilidade do texto.
+         O hover faz zoom na imagem para efeito interactivo.
+         ============================================================ -->
+
+<section class="categories-section" aria-label="Categorias desportivas">
+      
+      <!-- Cabecalho da seccao -->
+      <div class="section-header">
+        <div class="section-title-group">
+          <div class="section-bar section-bar--primary" aria-hidden="true"></div>
+          <h2 class="section-title font-display">Modalidades</h2>
+        </div>
+      </div>
+
+      <!-- Grid de categorias -->
+      <div class="categories-grid">
+        
+        <!-- Categoria: Futebol -->
+        <a href="#" class="category-card">
+          <div class="category-card-image">
+            <img src="img/Seleção.png" alt="Futebol">
+            <div class="category-overlay"></div>
+            <div class="category-content">
+              <h3 class="category-name font-display">Futebol</h3>
+              <p class="category-description">Girabola, Taca de Angola e mais</p>
+              <span class="category-count">124 artigos</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Categoria: Basquetebol -->
+        <a href="#" class="category-card">
+          <div class="category-card-image">
+            <img src="img/lendas do basket,png.jpeg" alt="Basquetebol">
+            <div class="category-overlay"></div>
+            <div class="category-content">
+              <h3 class="category-name font-display">Basquetebol</h3>
+              <p class="category-description">Liga nacional e AfroBasket</p>
+              <span class="category-count">56 artigos</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Categoria: Andebol -->
+        <a href="#" class="category-card">
+          <div class="category-card-image">
+            <img src="img/andebol.png" alt="Andebol">
+            <div class="category-overlay"></div>
+            <div class="category-content">
+              <h3 class="category-name font-display">Andebol</h3>
+              <p class="category-description">Campeonato e seleccao</p>
+              <span class="category-count">38 artigos</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Categoria: Atletismo -->
+        <a href="#" class="category-card">
+          <div class="category-card-image">
+            <img src="img/atletismo.png" alt="Atletismo">
+            <div class="category-overlay"></div>
+            <div class="category-content">
+              <h3 class="category-name font-display">Atletismo</h3>
+              <p class="category-description">Provas nacionais e internacionais</p>
+              <span class="category-count">42 artigos</span>
+            </div>
+          </div>
+        </a>
+      </div>
+    <!-- ============================================================
+         EM TENDENCIA (Trending Section)
+         Dividida em duas partes:
+         - Lista numerada das noticias mais lidas (2/3)
+         - Sidebar com proximos jogos do Girabola (1/3)
+         Os numeros grandes semi-transparentes criam 
+         hierarquia visual forte.
+         ============================================================ -->
+    <section class="trending-section" aria-label="Em tendencia">
+      <div class="trending-grid">
+        
+        <!-- Coluna principal: lista de tendencias -->
+      
+          
+          <!-- Lista de items trending -->
+      
+
+        <!-- Sidebar: Proximos Jogos -->
+     
+
+            
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CLASSIFICACAO (Standings Table)
+         Tabela completa do Girabola 2026 com:
+         - Posicao (com badge colorido)
+         - Nome da equipa
+         - Jogos, Vitorias, Empates, Derrotas
+         - Golos Marcados, Golos Sofridos
+         - Pontos
+         As posicoes top-2 tem fundo destacado.
+         ============================================================ -->
+  
+
+    <!-- ============================================================
+         OPINIAO (Opinion Section)
+         Cartoes de artigos de opiniao com avatar do autor,
+         nome, funcao, titulo e excerto.
+         Grid de 3 colunas em desktop.
+         ============================================================ -->
+    <section class="opinion-section" aria-label="Opiniao">
+      
+      <!-- Cabecalho com link "Ver Todas" -->
+      <div class="section-header">
+        <div class="section-title-group">
+          <div class="section-bar section-bar--secondary" aria-hidden="true"></div>
+          <h2 class="section-title font-display">Opiniao</h2>
+        </div>
+        <button class="btn-add-opinion" aria-label="Adicionar opinião">+ Adicionar Opinião</button>
+      </div>
+
+      <!-- Grid de cartoes de opiniao -->
+      <div class="opinion-grid">
+        
+        <!-- Opiniao 1: Manuel Sousa -->
+        <article class="opinion-card">
+          <div class="opinion-card-header">
+            <!-- Avatar com iniciais do autor -->
+            <div class="opinion-avatar">MS</div>
+            <div>
+              <p class="opinion-author-name">Manuel Sousa</p>
+              <p class="opinion-author-role">Editor Chefe</p>
+            </div>
+          </div>
+          <h3 class="opinion-title font-display">
+            <a href="#">O Girabola precisa de investir na formacao</a>
+          </h3>
+          <p class="opinion-excerpt">
+            O futuro do futebol angolano depende do investimento na formacao de jovens talentos. 
+            Os clubes precisam de academias modernas...
+          </p>
+          <a href="#" class="opinion-read-more">Ler Mais</a>
+        </article>
+
+        <!-- Opiniao 2: Ana Martins -->
+        <article class="opinion-card">
+          <div class="opinion-card-header">
+            <div class="opinion-avatar">AM</div>
+            <div>
+              <p class="opinion-author-name">Ana Martins</p>
+              <p class="opinion-author-role">Analista Desportiva</p>
+            </div>
+          </div>
+          <h3 class="opinion-title font-display">
+            <a href="#">Basquetebol angolano: o gigante adormecido</a>
+          </h3>
+          <p class="opinion-excerpt">
+            Angola ja foi uma potencia africana no basquetebol. Com o investimento certo, 
+            podemos voltar ao topo do continente...
+          </p>
+          <a href="#" class="opinion-read-more">Ler Mais</a>
+        </article>
+
+        <!-- Opiniao 3: Carlos Mendes -->
+        <article class="opinion-card">
+          <div class="opinion-card-header">
+            <div class="opinion-avatar">CM</div>
+            <div>
+              <p class="opinion-author-name">Carlos Mendes</p>
+              <p class="opinion-author-role">Comentador</p>
+            </div>
+          </div>
+          <h3 class="opinion-title font-display">
+            <a href="#">A nova geracao dos Palancas Negras</a>
+          </h3>
+          <p class="opinion-excerpt">
+            Com jovens talentos a brilhar na Europa, a seleccao angolana tem motivos 
+            para sonhar com o regresso a uma fase final...
+          </p>
+          <a href="#" class="opinion-read-more">Ler Mais</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Modal para Adicionar Opinião -->
+    <div class="opinion-modal">
+      <div class="modal-content">
+        <button class="modal-close" aria-label="Fechar modal">&times;</button>
+        <h3 class="modal-title font-display">Adicione a Sua Opinião</h3>
+        <form class="opinion-form">
+          <div class="form-group">
+            <label for="opinion-name">Seu Nome *</label>
+            <input type="text" id="opinion-name" placeholder="Seu nome completo" required>
+          </div>
+          <div class="form-group">
+            <label for="opinion-role">Seu Cargo/Função *</label>
+            <input type="text" id="opinion-role" placeholder="Ex: Jornalista, Analista" required>
+          </div>
+          <div class="form-group">
+            <label for="opinion-title">Título da Opinião *</label>
+            <input type="text" id="opinion-title" placeholder="Título em maiúsculas" required>
+          </div>
+          <div class="form-group">
+            <label for="opinion-text">Sua Opinião *</label>
+            <textarea id="opinion-text" placeholder="Escreva a sua opinião aqui..." rows="6" required></textarea>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn-submit">Publicar Opinião</button>
+            <button type="button" class="btn-cancel" onclick="document.querySelector('.opinion-modal').classList.remove('active')">Cancelar</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- ============================================================
+         NEWSLETTER (Subscricao)
+         Seccao centralizada com formulario para subscricao
+         de newsletter por email. O formulario tem validacao
+         nativa do HTML5 com atributo required e type="email".
+         ============================================================ -->
+    <section class="newsletter-section" aria-label="Newsletter">
+      <div class="newsletter-container">
+        <h2 class="newsletter-title font-display">Receba as Noticias</h2>
+        <p class="newsletter-description">
+          Subscreva a nossa newsletter e receba as melhores noticias do desporto 
+          angolano directamente no seu email.
+        </p>
+        <!-- Formulario com validacao HTML5 nativa -->
+        <form class="newsletter-form">
+          <!-- Label acessivel escondida visualmente -->
+          <label for="newsletter-email" class="sr-only">O seu email</label>
+          <!-- Campo de email com validacao nativa -->
+          <input 
+            id="newsletter-email" 
+            type="email" 
+            placeholder="O seu email..." 
+            class="newsletter-input" 
+            required
+          >
+          <!-- Botao de submissao -->
+          <button type="submit" class="newsletter-button">Subscrever</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER (RODAPE)
+       Dividido em 4 colunas com:
+       - Marca e descricao
+       - Modalidades (links)
+       - Competicoes (links)
+       - Institucional (links)
+       E barra inferior com copyright e icones de redes sociais.
+       ============================================================ -->
+  <footer class="site-footer">
+    
+    <!-- Grid do rodape -->
+    <div class="footer-grid">
+      
+      <!-- Coluna 1: Marca -->
+      <div>
+        <div class="footer-brand">
+          <!-- Icone pequeno do logo -->
+          <div class="footer-logo-icon">
+            <img src="img/logo-new.png" alt="GIBÉLÉ NEWS" class="footer-logo-img">
+          </div>
+          <span class="footer-brand-name font-display">GIBÉLÉ NEWS</span>
+        </div>
+        <p class="footer-brand-description">
+          O portal de referencia do desporto angolano. Noticias, resultados, 
+          analises e muito mais.
+        </p>
+      </div>
+
+      <!-- Coluna 2: Modalidades -->
+      <div>
+        <h3 class="footer-column-title">Modalidades</h3>
+        <ul class="footer-links">
+          <li><a href="#">Futebol</a></li>
+          <li><a href="#">Basquetebol</a></li>
+          <li><a href="#">Andebol</a></li>
+          <li><a href="#">Atletismo</a></li>
+        </ul>
+      </div>
+
+      <!-- Coluna 3: Competicoes -->
+      <div>
+        <h3 class="footer-column-title">Competicoes</h3>
+        <ul class="footer-links">
+          <li><a href="#">Girabola</a></li>
+          <li><a href="#">Taca de Angola</a></li>
+          <li><a href="#">Supertaca</a></li>
+          <li><a href="#">Liga Africana</a></li>
+          <li><a href="#">CAN</a></li>
+          <li><a href="#">Qualificacao Mundial</a></li>
+        </ul>
+      </div>
+
+      <!-- Coluna 4: Institucional -->
+      <div>
+        <h3 class="footer-column-title">Institucional</h3>
+        <ul class="footer-links">
+          <li><a href="sobre.html">Sobre Nos</a></li>
+          <li><a href="#">Equipa Editorial</a></li>
+          <li><a href="#">Contacto</a></li>
+          <li><a href="#">Termos de Uso</a></li>
+          <li><a href="#">Politica de Privacidade</a></li>
+        </ul>
+      </div>
+    </div>
+
+      <!-- Seccao Adicional: Redes Sociais -->
+      <div class="footer-social-section">
+        <h3 class="font-display">Siga-nos</h3>
+        <p>Receba as notícias em primeira mão nas nossas redes sociais.</p>
+        <div class="social-links">
+          <a href="#" class="social-link">Facebook</a>
+          <a href="#" class="social-link">Instagram</a>
+        </div>
+      </div>
+
+  </footer>
+
+  <script src="js/script.js"></script>
+<script src="js/interactions.js"></script></body>
+</html>

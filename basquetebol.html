@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+<!--
+  ============================================================
+  ANGOLA DESPORTO - Página: Basquetebol
+  ============================================================
+
+  Tecnologias utilizadas:
+  - HTML5 semântico (header, nav, main, section, article, aside, footer)
+  - CSS3 puro (custom properties, flexbox, grid, animações, media queries)
+  - Zero dependências externas (exceto Google Fonts)
+
+  Estrutura do documento:
+  1. Header (cabeçalho fixo com navegação)
+  2. Hero Section (notícia de destaque)
+  3. Últimas Notícias (grid de artigos)
+  4. Modalidades (categorias desportivas)
+  5. Opinião e Newsletter
+
+  Autor: Angola Desporto
+  Data: Fevereiro 2026
+  ============================================================
+-->
+<html lang="pt">
+<head>
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="shortcut icon" href="img/favicon.ico">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GIBÉLÉ NEWS — Basquetebol Angolano</title>
+  <link rel="stylesheet" href="css/styles.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Saltar para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="header-top-bar">
+      <span class="header-date">Luanda, Angola | 23 de Abril de 2026</span>
+      <div class="header-top-links">
+        <a href="sobre.html">Sobre</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="publicidade.html">Publicidade</a>
+      </div>
+    </div>
+    <div class="header-main">
+      <div class="header-brand">
+        <div class="header-logo-icon">
+          <img src="img/logo-new.png" alt="GIBÉLÉ NEWS - O Pulsar do Desporto Angolano" class="header-logo-image">
+        </div>
+        <div class="header-brand-text">
+          <h1 class="header-title">GIBÉLÉ NEWS</h1>
+          <p class="header-subtitle">O Pulsar do Desporto Angolano</p>
+        </div>
+      </div>
+
+      <!-- Campo de pesquisa - visivel apenas em desktop -->
+      <div class="header-search">
+        <div class="search-box">
+          <!-- Icone de lupa SVG -->
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"/>
+            <path d="m21 21-4.3-4.3"/>
+          </svg>
+          <!-- Input de pesquisa com label acessivel -->
+          <input type="search" placeholder="Pesquisar..." class="search-input" aria-label="Pesquisar no site">
+        </div>
+      </div>
+    </div>
+    <nav class="header-nav">
+      <a href="index.html" class="nav-link">Inicio</a>
+      <a href="futebol.html" class="nav-link">Futebol</a>
+      <a href="basquetebol.html" class="nav-link nav-link--active">Basquetebol</a>
+      <a href="andebol.html" class="nav-link">Andebol</a>
+      <a href="atletismo.html" class="nav-link">Atletismo</a>
+      <a href="sobre.html" class="nav-link">SOBRE</a>
+    </nav>
+  </header>
+
+  <div class="overlay-fundo"></div>
+
+  <main id="main-content">
+    <!-- ============================================================
+         HERO SECTION (Noticia de Destaque)
+         Layout em grid: artigo principal grande (2/3)
+         e dois artigos secundarios empilhados (1/3).
+         As imagens tem gradiente escuro por cima para
+         garantir legibilidade do texto sobreposto.
+         ============================================================ -->
+    <section class="hero-section" aria-label="Noticia em destaque">
+      <div class="hero-grid">
+        
+        <!-- Artigo principal de destaque -->
+        <article class="hero-main">
+          <div class="hero-main-image">
+            <!-- Imagem do destaque com alt text descritivo -->
+            <img src="img/Vitoria do afrobasket 2025.png" alt="Seleccao de basquetebol angolana celebra vitoria no Afrobasket 2025">
+            <!-- Gradiente sobre a imagem para legibilidade -->
+            <div class="hero-overlay"></div>
+            <!-- Conteudo textual posicionado no fundo da imagem -->
+            <div class="hero-main-content">
+              <!-- Badge de categoria -->
+              <span class="badge badge--primary">Destaque</span>
+              <!-- Titulo da noticia principal -->
+                <h2 class="hero-main-title font-display">
+                  <a href="#">Angola quebra jejum de 12 anos e é campeã do Afrobasket Masculino 2025</a>
+                </h2>
+              <!-- Resumo da noticia -->
+              <p class="hero-main-excerpt">
+              Angola voltou ao topo do continente africano no basquete masculino, no Pavilhão Multiusos (arena do Kilamba) de Luanda, capital do país, a seleção angolana masculina venceu o Mali por 70 a 43.
+              </p>
+              <!-- Metadados: autor e data -->
+              <div class="article-meta">
+                <span>Por Manuel Sousa</span>
+                <span class="article-meta-separator" aria-hidden="true">|</span>
+                <time datetime="2025-08-24" class="article-date">24 Ago 2025</time>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Artigos secundarios (empilhados verticalmente) -->
+        <div class="hero-side">
+          
+          <!-- Artigo secundario 1: Basquetebol -->
+          <article class="hero-side-article">
+            <div class="hero-side-image">
+              <img src="img/afrobasket 2026.png" alt="Seleccao de basquetebol em preparacao">
+              <div class="hero-side-overlay"></div>
+              <div class="hero-side-content">
+                <span class="badge badge--secondary">Basquetebol</span>
+                <h3 class="hero-side-title font-display">
+                  <a href="#">Seleccao de basquetebol inicia preparacao para o AfroBasket 2026</a>
+                </h3>
+                <time datetime="2026-02-07" class="article-date">7 Fev 2026</time>
+              </div>
+            </div>
+          </article>
+
+          <!-- Artigo secundario 2: Atletismo -->
+          <article class="hero-side-article">
+            <div class="hero-side-image">
+              <img src="img/fuga de basquetibolistas.png" alt="Fuga de basquetebolistas angolanos para o exterior">
+              <div class="hero-side-overlay"></div>
+              <div class="hero-side-content">
+                <span class="badge badge--primary">Preocupação</span>
+                <h3 class="hero-side-title font-display">
+                  <a href="#">Presidente da FAB preocupado com fuga de
+basquetebolistas jovens para o exterior</a>
+                </h3>
+                <time datetime="2026-02-06" class="article-date">6 Fev 2026</time>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+     <!-- ============================================================
+         ULTIMAS NOTICIAS (News Grid)
+         Grid responsiva de artigos: 
+         1 coluna (mobile) > 2 colunas (tablet) > 4 colunas (desktop)
+         Cada cartao tem imagem, badge de categoria, titulo,
+         excerto e metadados.
+         ============================================================ -->
+    <section class="news-section">
+      <div class="section-header">
+        <div class="section-title-group">
+          <div class="section-bar section-bar--primary"></div>
+          <h2 class="section-title font-display">Basquetebol Angolano</h2>
+        </div>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/nba africa.png" alt="NBA África">
+            <div class="news-card-badge"><span class="badge badge--primary">NBA África</span></div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">Angola reforça parceria estratégica com a NBA, FIBA e BAL</h3>
+            <p class="news-card-excerpt">O ministro da Juventude e Desportos, Rui Falcão Pinto de Andrade, recebeu nesta quarta-feira, em audiência, representantes da NBA África, FIBA-África e da Basketball Africa League (BAL), na sede do Ministério, em Luanda, segundo uma nota chegada à redacção do jornal OPAÍS.
+
+A audiência, orientada pelo titular da pasta, consolidou uma agenda comum centrada na modernização das infra-estruturas, no desenvolvimento do talento juvenil e na organização da próxima edição da BAL em Angola.
+
+A nota refere que durante a reunião, a CEO da NBA África, Clare Akamanzi, destacou o compromisso contínuo entre as partes, afirmando: “Angola still supportive”.
+
+Já o presidente da BAL, Amadou Gallo Fall, reforçou a visão continental, tendo sublinhado a parceria com a NBA e a FIBA existe para potenciar o desporto e os clubes em África.</p>
+            
+            <div class="news-card-meta"><span>Admin</span> | <time>20 Nov 2025</time></div>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/Angola alberga Liga africana.png" alt="Angola alberga Liga africana de basquetebol">
+            <div class="news-card-badge"><span class="badge badge--secondary">Supertaça</span></div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">Angola alberga Liga Africana de Basquetebol</h3>
+            <p class="news-card-excerpt">Angola vai albergar, em 2026, a Liga Africana de Basquetebol (LIGA BAL), uma competição que já decorreu no Egipto, África do Sul, Senegal e Ruanda.
+
+A informação foi avançada pela presidente do Conselho de Administração da Associação de Basketball para África(NBA África), Clare Akamanzi, esta quinta-feira, 14 de Novembro, em Luanda, no final da audiência com o Presidente da República, João Lourenço.
+
+Clare Akamanzi disse que o convite foi aceite por Angola e deveu-se ao reconhecimento do seu potencial na modalidade e por ser actual campeã da competição.
+
+
+
+Para o êxito da Liga BAL em 2026, informou que a organização vai trabalhar com o Ministério da Juventude e Desporto para encontrar a data de realização da competição e tratar todos os assuntos inerentes ao campeonato.
+
+No âmbito da cooperação com Angola, Clare Akamanzi deu a conhecer a NBA propôs ao Presidente da República um programa para desenvolver as capacidades e valências dos jogadores angolanos e participar na construção de alguns campos para a prática da modalidade.
+
+O Petro de Luanda é o actual campeão da Liga Africana de Basquetebol (BAL).
+
+A BAL é uma competição internacional de basquetebol masculino entre clubes de África, lançada em 2021 e coorganizada pela National Basketball Association dos Estados Unidos e pela Federação Internacional de Basquetebol.</p>
+            <div class="news-card-meta"><span>Redação</span> | <time>Jan 2026</time></div>
+          </div>
+        </article>
+        <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/afrobasket 2026.png" alt="AfroBasket">
+            <div class="news-card-badge"><span class="badge badge--secondary">AfroBasket</span></div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">Seleccao de basquetebol inicia preparacao para o AfroBasket 2026</h3>
+            <p class="news-card-excerpt">Os hendecacampeões africanos começam os trabalhos de campo visando a reconquista do título continental.</p>
+            <div class="news-card-details">
+              <p>O selecionador nacional destacou a importância de uma preparação rigorosa. Os treinos intensivos começam na próxima semana com foco na condição física e tática. Vários jogadores a atuar no estrangeiro já confirmaram a sua presença na primeira fase do estágio.</p>
+            </div>
+            <div class="news-card-meta"><span>Admin</span> | <time>2026</time></div>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/lendas do basket,png.jpeg" alt="Lendas do Basket">
+            <div class="news-card-badge"><span class="badge badge--primary">História</span></div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">Homenagem às lendas do basquetebol angolano</h3>
+            <p class="news-card-excerpt">Uma noite de gala para recordar os nomes que colocaram Angola no topo do basquetebol africano.</p>
+            <div class="news-card-details">
+              <p>Antigos jogadores e treinadores foram homenageados numa cerimónia emocionante em Luanda. O evento destacou as conquistas passadas e serviu de inspiração para a nova geração de atletas que busca manter o legado de excelência no desporto.</p>
+            </div>
+            <div class="news-card-meta"><span>Redação</span> | <time>2026</time></div>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/equipa B engrossa camp.png" alt="NBA África">
+            <div class="news-card-badge"><span class="badge badge--primary">Campeonato</span></div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">Equipas B engrossam Campeonato Nacional que marca o regresso do Ferroviário - Competição arrancou com 17 participantes</h3>
+            <p class="news-card-excerpt">Das 17 equipas participantes, cinco têm representação dupla. Comentadores defendem que o cenário não é o ideal, mas serve para garantir rodagem aos jogadores que transitam do escalão sub-19 para o sub-23. Luanda e Benguela são as únicas províncias representadas no Nacional.
+
+Foto: DR
+O Campeonato Nacional de Basquetebol sénior masculino, denominado 'Unitel Basket', arrancou com 17 equipas, um número nunca antes registado. Do grosso de clubes, cinco têm participação dupla, com formações A e B.
+
+Para o vice-presidente do 1.º de Agosto para o basquetebol, Armando Costa, a presença de equipas B vem beneficiar a competição, pois permite que atletas jovens possam participar de jogos mais competitivos.
+
+"As equipas B são benéficas porque não temos um escalonamento sub-23, e os miúdos, depois do sub-19, na sua maioria, não têm ainda capacidade para jogar nas equipas seniores. "Estes atletas vão poder participar do Campeonato Nacional, ter jogos muito competitivos e ganhar rodagem", disse.</p>
+            
+            <div class="news-card-meta"><span>Admin</span> | <time>15 Nov 2025</time></div>
+          </div>
+        </article>
+
+
+        <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/crianças pagando.png" alt="NBA África">
+            <div class="news-card-badge"><span class="badge badge--primary">NBA África</span></div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">Afrobasket 2025: Crianças até aos cinco anos estão a pagar bilhetes para ter acesso ao pavilhão de jogos</h3>
+            <p class="news-card-excerpt">Não há distinção nem excepções para as crianças que acompanham os pais ou adultos nas partidas dos jogos da 31.ª edição do Afrobasket 2025, que decorre no país, nas províncias de Luanda e Namibe, algo que nunca aconteceu nas muitas competições desportivas internacionais realizadas em Angola.
+
+Foto: Carlos Muyenga
+As crianças até aos cinco anos estão a ser obrigadas a pagar bilhetes de acesso, tal como os adultos, e ao mesmo preço, para o espanto e surpresa de todos, soube o Novo Jornal.
+
+Na abertura do Afrobasket, isto no dia 12, as crianças até aos 12 anos tiveram acesso livre, mas no dia seguinte a organização passou a exigir também bilhetes às crianças, bilhetes esses que variam entre 1.000 kz e os 45.000 kz.
+
+Sobre o assunto, a comissão organizadora angolana do Afrobasket, quando contactada pelo Novo Jornal, remeteu-se ao silêncio.
+
+No final-de-semana, no pavilhão multiusos do Kilamba, o Novo Jornal constatou este facto e conversou com alguns pais e adultos que foram assistir a uma partida do Afrobasket.
+
+Os adultos, na sua maioria pais, viram-se surpresos quando a equipa de segurança passou a exigir também a apresentação dos bilhetes de acesso dos menores.
+
+Como muitos outros adeptos que se deslocaram com os filhos ao pavilhão multiusos do Kilamba, Eduardo Vaz comprou um bilhete e levou o seu filho de três anos para assistir ao jogo entre os Camarões e Madagáscar, quando foi interpelado e obrigado a comprar também o bilhete do pequeno.
+
+"Fiquei surpreso com essa situação! Nunca soube que numa partida desportiva como a de basquetebol as crianças também pagassem tal como os adultos, isso é um absurdo", contou.
+
+Sem alternativa, Eduardo Vaz teve que comprar um bilhete para o seu filho porque queria ver o jogo.
+
+Jorge Almeida comprou um bilhete de 5.000 kz, para a bancada central e, ao dirigir-se ao pavilhão com o filho de dois anos, foi obrigado a apresentar bilhete de acesso do pequeno, que teve de comprar.
+
+"Nunca se viu coisa parecida nos jogos de futebol e de basquetebol", disse, lamentando esta atitude da organização.
+
+"Fiquei amplamente surpreendido quando voltei à bilheteira e questionei uma senhora do porquê de as crianças também terem de pagar o mesmo valor que os adultos, a resposta que me foi dada é que todas as pessoas têm de pagar para assistir ao jogo", lamentou.
+
+Entretanto, a 31.ª edição do Afrobasket 2025 que o país organiza está a ser muito criticada pelo elevado nível de desorganização.
+
+No jogo de abertura, entre Angola e a Líbia, o jogo ficou parado por mais de uma hora devido a problemas no cronómetro dos 24 segundos, que forçou o Presidente da República, João Lourenço, a abandonar o pavilhão.
+
+Sobre as razões da organização passar o cobrar a entrada das crianças, o Novo Jorna contactou Moniz Silva, presidente da Federação Angolana de Basquetebol (FAB), mas este responsável remeteu-se ao silêncio.</p>
+            
+            <div class="news-card-meta"><span>Admin</span> | <time>19 Ago 2025</time></div>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/inicio do basquete nacional.png" alt="basquetebol nacional">
+            <div class="news-card-badge"><span class="badge badge--primary">Nacional</span></div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">Basquetebol, um doce fruto da liberdade</h3>
+            <p class="news-card-excerpt">O dia 18 de Maio de 1930 marca o início da prática do basquetebol em Angola, tendo o mérito de impulsionador desta modalidade por cá sido atribuído ao capitão do exército português Pina Cabral. Entretanto, o Professor Vitorino Cunha revela, categoricamente, que o desenvolvimento real do basquetebol praticado em Angola ocorreu apenas após a Independência Nacional, assente sobre um projecto baseado em três pilares fundamentais - visão, estratégia e liderança.
+
+Foto: Arquivo NJ
+Cinco anos após a conquista da Independência Nacional, num período em que a jovem nação ainda procurava afirmar-se, no contexto global, no campo social, político e económico, acontece a primeira grande conquista do basquetebol angolano. Em Luanda, num jogo épico contra uma grande potência do basquetebol africano de então, a República Centro Africana, conquistámos o nosso primeiro campeonato africano na categoria de juniores.
+
+
+No ano de 1981 conseguimos a nossa primeira medalha em seniores, na cidade de Dakar, Senegal, por obra e graça da nossa Selecção Nacional sénior feminina, que aí conquistou, honrosamente, um "bronze de ouro". Dois anos depois, em 1983, chegámos ao podium do basquetebol africano masculino pela primeira vez, ocupando o segundo lugar no campeonato africano disputado na cidade egípcia de Alexandria, para nunca mais daí sairmos por de 35 longos anos. O eterno professor Vladimiro Romero foi o treinador principal da Selecção Nacional, coadjuvado pelo nosso Tony Sofrimento, actual director para as competições da FAB, e pelo saudoso Beto Portugal.
+
+
+Com a conquista do segundo lugar no campeonato africano de Abidjan em 1985, Angola teve a oportunidade de estrear-se no ano seguinte em competições mundiais, tendo realizado, logo no início da sua participação, um jogo memorável contra a sua aliada política e desportiva da época, a antiga União das Repúblicas Socialistas Soviéticas, uma das potências da modalidade. Foi uma estreia mundial absolutamente memorável, tendo os bravos rapazes protagonizado a proeza de derrotar, copiosamente, a desenvolvida Austrália, chocando o mundo desportivo na altura.
+
+
+Nos jogos pan-africanos de Nairobi, em 1987, acontece a nossa primeira grande conquista em seniores masculinos. Era uma ocasião em que jovens angolanos desta geração hasteavam a bandeira nacional pelos famigerados campos de combate de Kuito Kuanavale, defendendo-os, com bravura, de uma invasão estrangeira protagonizada pelas tropas pertencentes ao ignóbil regime do Apartheid da África do Sul.
+
+
+Foi num contexto histórico de profundas alterações políticas, económicas e sociais no mundo inteiro. É, portanto, nos tempos do SEF (Programa de Saneamento Económico e Financeiro) entre nós, da Perestroika, na antiga União Soviética, e da queda do muro de Berlim, na Alemanha, que acontece, em 1989, cá em Luanda, a conquista do nosso primeiro Afrobasket sénior masculino. Viveram-se momentos de grande euforia e exaltação patriótica, pois os nossos valorosos atletas venceram o todo-poderoso Egipto por 27 pontos na final, para além de terem sido absolutamente implacáveis em todos os jogos disputados nas fases antecedentes, brindando o mundo do basquetebol com uma qualidade de jogo nunca vista nas quadras do continente africano.
+
+
+Os Jogos Olímpicos de Barcelona, em 1992, marcaram a nossa estreia nesta competição, tendo, então, ocorrido uma inesperada vitória de uma jovem nação com 17 anos de independência sobre a anfitriã selecção espanhola, por 20 pontos de diferença, praticando um basquetebol com refinadíssimos requintes técnicos. A FIBA-Mundo regista este jogo com um dos 50 grandes momentos da história do basquetebol mundial (a imprensa internacional passou a tratar a equipa nacional por "Miracle Team", a equipa milagrosa).
+
+
+A nossa Selecção Nacional sénior masculina é, actualmente, a terceira classificada no ranking da FIBA AFRICA, sendo, inquestionavelmente, a que melhor palmarés ostenta: conquistámos 11 medalhas de ouro em afrobasquetes, competimos em cinco jogos olímpicos - Barcelona, Atlanta, Sidney, Atenas e Beijing - e em 9 campeonatos do mundo.
+
+
+Por seu lado, o nosso basquetebol feminino também tem trajectória de gloriosas conquistas para o País, que iniciou com a medalha de ouro no campeonato africano de juniores no Senegal em 1999.
+Doze anos mais tarde (em 2011), em plena cidade de Bamako, sob o olhar silencioso dos gritos malianos, as nossas bravas guerreiras "chocaram" o continente, conquistando, pela primeira vez, o campeonato africano sénior feminino, derrotando, na meia-final, a equipa anfitriã e, a seguir, a todo-poderosa selecção senegalesa, então detentora do troféu.
+
+
+Em 2013, na pátria irmã de Samora Machel, as nossas briosas atletas, apelidadas "Filhas de Njinga Mbandi", conquistaram, pela segunda vez consecutiva, a competição, num jogo de grande emoção que Angola venceu graças ao carácter e à grande vocação vitoriosa das nossas bravas meninas, aliás, características comuns deste povo nobre e generoso.
+
+
+Não há dúvidas de que esse trajecto de mais de 30 anos de ininterruptos sucessos desportivos do basquetebol angolano em África e no mundo proporcionou a divulgação de uma imagem positiva do povo angolano além-fronteiras, sendo um reflexo de gente corajosa e gloriosa capaz de superar as enormes barreiras impostas por um longo e injusto conflito armado e pelo subdesenvolvimento.
+
+
+Decorridos 47 anos de liberdade e total soberania, não é uma obra de mero acaso que Angola seja, actualmente, reconhecida, unanimemente, como o "País do basquetebol em África", sendo esta uma conquista de um punhado de valorosos e briosos cidadãos que, desde a alvorada, desde o primeiro momento que emergimos como uma nação livre e independente, sem quaisquer hesitações, se entregaram de corpo e alma, vertendo sangue, suor e lágrimas, na frente desportiva em prol do florescimento e da consolidação deste grandioso País no contexto mundial das nações. Honra e glória a todos vocês, eternos heróis da nossa pátria!</p>
+            
+            <div class="news-card-meta"><span>Admin</span> | <time>20 Nov 2025</time></div>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <div class="news-card-image">
+            <img src="img/angola conquista duplo ouro.png" alt="NBA África">
+            <div class="news-card-badge"><span class="badge badge--primary">NBA África</span></div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">Angola conquista duplo ouro no basquetebol 3x3</h3>
+            <p class="news-card-excerpt">Angola con­quis­tou duplo ouro no Tor­neio de Bas­que­te­bol 3x3 dos Jogos Afri­ca­nos da Juven­tude, com as selec­ções femi­nina e mas­cu­lina, e com­pro­vou ser uma refe­rên­cia obri­ga­tó­ria no con­ti­nente no que à bola ao cesto diz res­peito.
+
+Equipa às ordens de Mário Belar­mino ergueu a taça
+Uma hora e meia antes de garan­tir o pri­meiro lugar do pódio, o com­bi­nado femi­nino, com­posto pelas atle­tas Alí­cia Muhondo, Luísa Ser­viço, Ana Neto e Benilde Cauca, bateu a Tuní­sia por cla­ros 17-6, ao passo que, na outra meia-final, a Côte d'ivoire afas­tou, por 11-4, o Qué­nia.
+
+Na deci­são, ape­sar do apoio incon­di­ci­o­nal do público, as joga­do­ras pare­ciam algo ner­vo­sas nos pri­mei­ros minu­tos, mas, aos pou­cos, acer­ta­ram o jogo para come­çar a gal­gar a cami­nhada rumo ao tri­unfo. Para des­fa­zer o equi­lí­brio, as atle­tas apos­ta­ram na cir­cu­la­ção de bola, con­forme soli­ci­tado pela t rei­na­dora, evi­tando acções indi­vi­du­ais.
+
+A tác­tica sur­tiu o efeito dese­jado. A dois minu­tos do fim, as ivoi­ren­ses ainda ten­ta­ram rea­gir, mas o tempo já não jogava a seu favor, tendo ficado con­fir­mada a vitó­ria de Angola, por 144, ao cabo dos dez minu­tos cro­no­me­tra­dos.
+
+Na final mas­cu­lina, esti­ve­ram frente-a-frente as duas selec­ções invic­tas, Angola e Argé­lia. O quar­teto
+
+anfi­trião com­posto por Ale­xan­dre Matondo, Alfredo Macaba, Vanil­son Doming o s e J ub i l e u s a bi a da impor­tân­cia de repe­tir o feito das com­pa­tri­o­tas e orgu­lhar o público pre­sente na Baía de Luanda, que acor­reu em massa para tes­te­mu­nhar a tão alme­jada meda­lha de ouro.
+
+Desde os pri­mei­ros minu­tos, a par­tida foi muito equi­li­brada com forte mar­ca­ção homem a homem para impe­dir, ao máximo, lan­ça­men­tos fáceis. No entanto, os argel i nos mos­tra­ram não se impor­tar com o baru­lho dos adep­tos ango­la­nos e demons­tra­ram por­que che­ga­ram à final. O jogo foi impró­prio para car­dí­aco, com para­das e res­pos­tas cons­tan­tes, mas os pupi­los de Mário Belar­mino Chi­pon­gue sou­be­ram man­ter a calma nos
+momen­tos deci­si­vos, recu­pe­rar a des­van­ta­gem e empa­tar o encon­tro.
+Quando res­ta­vam pouco mais de dois minu­tos, a par­tida encon­trava-se empatada a nove pontos. A solidez defen­siva e os lan­ça­men­tos exte­ri­o­res fize­ram a dife­rença na recta final, para garan­tir a vitó­ria por 14-12 e a con­se­quente meda­lha de ouro, numa moda­li­dade em que Angola con­fir­mou uma vez mais a tra­di­ção.
+As par­ti­das da final e as clas­si­fi­ca­ti­vas do ter­ceiro lugar foram acom­pa­nha­das pelo minis­tro da Juven­tude e Des­por­tos, Rui Fal­cão, pelo pre­si­dente da Fede­ra­ção Ango­lana de Bas­que­te­bol, Moniz Silva, pelo pre­si­dente da ACNOA, Mus­tapha Ber­raf, bem como por outras enti­da­des liga­das à moda­li­dade e ao des­porto em geral.</p>
+            
+            <div class="news-card-meta"><span>Admin</span> | <time>20 Dez 2025</time></div>
+          </div>
+        </article>
+
+         <!-- Artigo 1: Contratacao -->
+        <article class="news-card" data-expanded="false">
+          <div class="news-card-image">
+            <img src="img/seleção viaja pra alexandria.png" alt="viagem da selecção para alexandria">
+            <!-- Badge de categoria sobre a imagem -->
+            <div class="news-card-badge">
+              <span class="badge badge--primary">Viagem</span>
+            </div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">
+              <a href="#">Basquetebol: Selecção viaja na próxima semana para Alexandria</a>
+            </h3>
+            <p class="news-card-excerpt">
+            A Selecção Nacional sénior masculina de basquetebol segue viagem para o Egipto na próxima semana, terça-feira, onde de 26 do corrente a 1 de Março, em Alexandria, disputa a segunda Janela Africana de qualificação à Copa do Mundo de 2027, no Qatar.
+            Segundo o programa de treinos elaborado pela equipa técnica e divulgado pela Federação Angolana da modalidade (FAB), o grupo às ordens de Pep Clarós realiza mais sete sessões de treino, em território nacional, no Pavilhão Multiusos do Kilamba, até à data do embarque.
+
+Coadjuvado por Aníbal Moreira e Miguel Luton- da, actualmente Pep Clarós trabalha apenas com os jogadores que actuam no Campeonato Nacional, Unitel Basket, sendo que, em princípio, os atletas da diáspora se juntam ao grupo já no palco da competição.
+
+Childe Dundão, Custódio Germano, Afonso Diogo, Gerson Gonçalves, Jeovane Kassange, Timóteo Txin, Milton Valente, Bamba Cisse, Daniel Lubambuka, Willy Kongola, Aboubakar Gakou, Islando Manuel, José Tando, Lucas Bondo, Cléusio Castro, Gilson Martins, Keven Albino e Wilson Cassav integram os convocados.
+
+Para o analista da modalidade, Baptista Moscavide, a chamada do poste Wilson Cassav, depois de confirmada a ausência de Sílvio de Sousa, representa uma oportunidade de observação para o jovem de 1,89 metros, assim como para outros que, pela primeira vez, integram a pré-selecção.
+
+No entanto, Moscavide alertou para o factor psicológico, frequentemente determinante quando se passa da prova doméstica para o palco internacional.
+
+“Há jogadores que fazem bons campeonatos nacionais, mas, quando chegam à Selecção, na hora de discutir um lugar, se afundam em termos psicológicos. 
+
+Vamos ver como vai reagir no seio de companheiros, com experiência internacional”, advertiu, admitindo que Cassav pode ter outras oportunidades no futuro.
+
+Segundo a análise do especialista da bola ao cesto, a base da equipa não deve sofrer alterações profundas em relação ao grupo que disputou e venceu o último Afrobasket. 
+
+“Penso que a Selecção não vai fugir muito dos nove jogadores que estiveram no Afrobasket”, disse, crente nas hipóteses de integração de atletas como Cléusio Castro, Islando Manuel e Bamba Cissé.
+
+Ainda assim, Moscavide confia no critério da equipa técnica, “o treinador sabe melhor o que pretende fazer. Vamos ver, sobretudo em termos psicológicos, como os jogadores vão reagir”, concluiu, deixando em aberto a expectativa para o desempenho da equipa nacional na decisiva etapa de qualificação.
+
+Angola está inserida no Grupo D, com Uganda, adversário de estreia, Egipto e Mali, finalista derrotado do último Campeonato Africano das Nações (Afrobasket), em que o “cinco nacional” logrou o 12.º título continental.
+
+            </p>
+            <div class="news-card-meta">
+              <span>Joao Pedro</span>
+              <span aria-hidden="true">|</span>
+              <time datetime="2026-02-17">17 Fev 2026</time>
+            </div>
+          </div>
+        </article>
+
+         <!-- Artigo 2: Contratacao -->
+        <article class="news-card" data-expanded="false">
+          <div class="news-card-image">
+            <img src="img/gerson lukeny.png" alt="">
+            <!-- Badge de categoria sobre a imagem -->
+              <div class="news-card-badge">
+              <span class="badge badge--primary badge--white">Basquetebol</span>
+            </div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">
+              <a href="#">Gerson Lukeny garante entrega total na Janela</a>
+            </h3>
+            <p class="news-card-excerpt">
+            O extremo-base angolano Gerson Gonçalves “Lukeny”, capitão da Selecção Nacional sénior masculina de basquetebol, assegurou que o grupo vai encarar com máxima responsabilidade a disputa da segunda Janela Africana de qualificação à Copa do Mundo do Qatar, no próximo ano.
+            Em declarações à imprensa, o jogador do Petro de Luanda reafirmou o compromisso com resultados positivos e a consolidação do crescimento colectivo.
+
+Ao projectar a eliminatória a disputar-se de 26 do corrente mês a 1 de Março, na cidade egípcia de Alexandria, Lukeny considerou que esta etapa representa uma nova empreitada, diferente da vivida em Angola, no ano passado no Afrobasket. Mas no entender do atleta, deve ser enfrentada com o mesmo rigor e sentido de missão.
+
+“Vamos encarar com a mesma seriedade de sempre, porque os adeptos depositaram confiança em nós. Certamente estão à espera de bons resultados e não podemos defraudar as expectativas”, sublinhou o capitão.
+
+O extremo-base destacou ainda que a qualificação para o Mundial constitui uma oportunidade para demonstrar que a conquista do 12.º título continental, em Agosto último, não foi fruto do acaso.
+
+“Será uma forma de mostrar que a conquista do Campeonato Africano das Nações, Afrobasket´2025, não foi sorte ou obra do acaso. A nossa meta é e sempre será melhorar e crescer como grupo. Somos jovens e a união tem sido o sentimento que norteia o nosso trabalho”, afirmou.
+
+Lukeny realçou o ambiente vivido no seio do conjunto nacional, marcado pela integração de novos atletas convocados para esta fase da preparação. Segundo o capitão, é fundamental que os jogadores mais experientes assumam um papel de liderança e exemplo.
+
+“Temos colegas no grupo pela primeira vez e há a necessidade de sentirem que foram bem recebidos. Os mais experientes devem ser exemplos a seguir, porque o objectivo principal passa sempre por vencer”, frisou.
+
+Quanto ao apoio dos adeptos, o internacional angolano espera que a selecção continue a sentir a força da massa associativa, mesmo actuando fora de portas, onde vai enfrentar os anfitriões, Egipto, Uganda e Mali, adversários do Grupo D.
+
+“Assim como aconteceu no Afrobasket, queremos continuar a receber a energia positiva vinda dos adeptos angolanos, desta vez à distância. É um gesto acolhedor e importante para a selecção e em resposta vamos procurar retribuir dentro das quadras, fazer todos esses adeptos vibrarem”, concluiu.
+
+Sob orientação do técnico Pep Clarós, o grupo volta a trabalhar em regime bidiário, com a primeira sessão a ter lugar, às 10h00, no Multiusos do Kilamba, e no princípio da noite, no Pavilhão do ISPTEC, em Talatona.
+  
+Em declarações ao Jornal de Angola, na última sexta-feira, Clarós lamentou a ausência momentânea dos jogadores que militam na diáspora e destacou a ambição de consolidar o estatuto de maior potência africana.
+            </p>
+  
+            <div class="news-card-meta">
+              <span>Joao Pedro</span>
+              <span aria-hidden="true">|</span>
+              <time datetime="2026-02-18">18 Fev 2026</time>
+            </div>
+          </div>
+        </article>
+
+         <!-- Artigo 1: Contratacao -->
+        <article class="news-card" data-expanded="false">
+          <div class="news-card-image">
+            <img src="img/lubitas aguardam.png" alt="Lubitas aguardam reforço">
+            <!-- Badge de categoria sobre a imagem -->
+            <div class="news-card-badge">
+              <span class="badge badge--primary badge--violet">Femenino</span>
+            </div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">
+              <a href="#">Lobitangas aguardam estreia na Liga Azule</a>
+            </h3>
+            <p class="news-card-excerpt">
+             A estreia da Casa do Pessoal do Porto do Lobito (CPPL) no Campeonato Nacional sénior feminino de basquetebol, Liga Azule, é aguardada com grande expectativa pelas jogadoras lobitangas e aficcionados da província de Benguela.
+             O aprumo para a prova maior da bola ao cesto encontra-se na fase crucial e o “baptismo” acontece na quinta-feira, no Pavilhão Gimnodesportivo Engenheiro Miranda Guedes, frente ao Formigas do Cazenga, em jogo da primeira jornada.
+
+O grupo é uma mescla de atletas novatas e veteranas. Ao Jornal dos Desportos as atletas abor- daram os objectivos na prova, dificuldades na preparação, motivos de ansiedades e avaliação que fazem das outras equipas.
+
+Judith Abreu Bangu, 33 anos, 1,87 metros, 83 de peso, pratica o basquetebol desde os 12 anos e joga na posição extremo-poste. Antes de rumar para a CPPL, já vestiu as cores do Desportivo Maculusso e do Núcleo Recreativo La Bomba.
+
+Na qualidade de veterana, Judith Abreu Bangu promete ajudar ao máximo a nova equipa e passar para as colegas toda a experiência adquirida ao longo dos anos.
+
+“Vamos entrar com uma boa dinâmica. O grupo está coeso, mas foi preparado às pressas”, reconheceu a extremo-poste e realçou que apesar de a equipa correr contra o tempo, “os espectadores terão bom espectáculo na estreia e nos jogos subsequentes”.
+
+A extremo-poste ficou três anos sem jogar e confessa que a ansiedade em regressar às quadras é imensa, sobretudo para defrontar as Formigas do Cazenga, uma equipa que qualificou de excelente e aguerrida com sangue juvenil.
+
+ “Felizmente, não difere muito da Casa do Pessoal do Porto do Lobito. Também temos muita juventude. Por isso, haverá dificuldades para ambas as partes”, frisou.
+
+Nicoleth Sangueve, extremo-poste, 31 anos, 1,76 metros e 80 de peso, é outra atleta que regressa à alta competição, após interregno de seis anos, tendo retomado os treinos há quase um mês.
+
+Sangueve abordou as dificuldades no processo de adaptação, porém garantiu, aos poucos, ganho de ritmo competitivo.
+
+A extremo-poste é produto da formação do Interclube de Benguela e já passou pela Universidade Lusíada e o Sporting de Benguela. A paragem, seis anos, tem efeitos negativos, pois apresenta dificuldades em voltar ao ritmo intenso.
+
+“Continuam as dores musculares e às vezes fico com contracções nos músculos. Mas é normal, porque estou a recomeçar. 
+
+A equipa tem atletas que ficaram paradas durante muito tempo, mas estamos a trabalhar para ter uma prestação aceitável na Liga Azule. 
+
+O processo de adaptação decorre sem sobressaltos”, assegurou, acrescentando que as sessões de treinos incidem sobre a preparação física, técnica individual e táctica colectiva.
+
+À semelhança de outras atletas, Nicoleth Sangueve antevê dificuldades na jornada inaugural, em que defrontam as Formigas do Cazenga: “Não será fácil. Trata-se de um conjunto bem dotado e que ficou no terceiro lugar na Liga Azule. O grupo está a trabalhar para dar o seu melhor e alcançar bons resultados no decurso da competição, sem pensar no pódio”.
+
+Inicialmente, o facto de as jogadoras serem provenientes de vários clubes, segundo a jogadora, criava uma convivência díspar, porém com o passar do tempo, a equipa apresenta boas performances e todas estão empenhadas em tornar o conjunto mais coeso.
+
+Com a união, contou, procuram conhecer-se e mantêm o foco com vista ao alcance dos objectivos traçados pela equipa técnica e direcção. Nicoleth Sangueve assegurou que as condições de trabalho disponibilizadas são favoráveis e as motiva a trabalhar arduamente.
+
+Neusa Cândido é principal esteio
+A ex-jogadora do Interclube, Neusa Cândido, 28 anos, 1,65 metros e 65 de peso, é a aquisição de vulto da equipa azul e branca para o nacional da bola ao cesto.
+
+A base pratica basquetebol há mais de 8 anos e teve ainda passagem na Académica de Malanje, Desportivo La Bomba e Jesus Cristo.
+
+Em declarações ao Jornal dos Desportos, a jogadora prometeu entrega e dedicação para a CPPL alcançar uma boa prestação na prova.
+
+A coesão do grupo foi outro aspecto sublinhado por Neusa Cândido: “A adaptação é boa, parece estarmos juntas há muito tempo. Precisamos redobrar esforços para melhorar o jogo colectivo, sendo mais importante a defesa”.
+
+            </p>
+            <div class="news-card-meta">
+              <span>Joao Pedro</span>
+              <span aria-hidden="true">|</span>
+              <time datetime="2026-02-17">17 Fev 2026</time>
+            </div>
+          </div>
+        </article>
+
+         <!-- Artigo 1: Contratacao -->
+        <article class="news-card" data-expanded="false">
+          <div class="news-card-image">
+            <img src="img/peter jok reforça petro.png" alt="Sagrada Esperanca contrata avancado brasileiro">
+            <!-- Badge de categoria sobre a imagem -->
+            <div class="news-card-badge">
+              <span class="badge badge--primary">Basquetebol</span>
+            </div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">
+              <a href="#">Peter Jok reforça Petro até final da temporada
+</a>
+            </h3>
+            <p class="news-card-excerpt">
+             Peter Jok, sul-sudanês, extremo de 1,95 metros, 31 anos, é a nova aquisição da equipa sénior masculina de basquetebol do Petro de Luanda, com contrato válido até ao final da presente época desportiva.
+             A revalidação do título do Campeonato Nacional, Unitel Basket, e a disputa da Basketball Africa League (BAL) são os objectivos dos petrolíferos às ordens do espanhol Sergio Moreno.
+
+Segundo o jornal A BOLA, o atleta apresenta um perfil físico que lhe permite actuar em situações de penetração para o cesto. Natural do Sudão do Sul, Jok integra a nova geração de jogadores oriundos de um país que tem se afirmado progressivamente no panorama internacional.
+
+O reforço petrolífero actuava no KK Cibona, da Croácia, país onde a Liga de basquetebol é muito competitiva e de enorme qualidade. Antes da afirmação no campeonato croata, Peter Jok destacou-se no universitário dos Estados Unidos, representando a Universidade de Iowa, onde impressionou como um dos principais marcadores da equipa, capacidade de lançamento exterior, leitura de jogo e consistência ofensiva.
+
+Jok integrou a selecção do Sudão do Sul, tendo participado na histórica qualificação e presença na Copa do Mundo FIBA’2023, competição que marcou a afirmação do país no panorama mundial. Posteriormente, esteve nos Jogos Olímpicos de Paris.
+
+No princípio do mês em curso, os tricolores anunciaram a contratação do extremo-base Javion Blake, de nacionalidade americana e síria, cuja estreia aconteceu na disputa do clássico da bola ao cesto com triunfo da turma do Eixo Viário.
+            </p>
+            <div class="news-card-meta">
+              <span>Joao Pedro</span>
+              <span aria-hidden="true">|</span>
+              <time datetime="2026-02-17">17 Fev 2026</time>
+            </div>
+          </div>
+        </article>
+
+ <!-- Artigo 1: Contratacao -->
+        <article class="news-card" data-expanded="false">
+          <div class="news-card-image">
+            <img src="img/francisco epalanga vê.png" alt="Francisco Epalanga vê o futuro do Sagrada Esperança">
+            <!-- Badge de categoria sobre a imagem -->
+            <div class="news-card-badge">
+              <span class="badge badge--primary">Basquetebol</span>
+            </div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">
+              <a href="#">Basquetebol: Francisco Epalanga prevê resultados satisfatórios</a>
+            </h3>
+            <p class="news-card-excerpt">
+             O alcance de resultados satisfatórios no Campeonato Nacional sénior feminino de basquetebol é o objectivo definido pela direcção da Casa do Pessoal do Porto do Lobito (CPPL) e do treinador Francisco Epalanga.
+             Epalanga explicou que a equipa CPPL vai entrar motivada em todos os jogos para ocupar uma classificação honrosa na estreia, tendo assegurado que a preparação decorre sem sobressaltos com vista à partida de estreia.
+
+No seio do plantel, garantiu, há atletas bem dotadas fisicamente, com boa entrega e motivadas para competir.
+
+“O plantel ainda não está fechado. Estamos a trabalhar com jogadoras dotadas de experiência em provas de género. Tem sido fácil trabalhar os ataques, técnicas individuais e colectivas, lançamentos livres e outros. Nesta primeira fase, queremos formar uma boa equipa e depois traçar outras metas. De momento, não temos grandes ambições, por ser a primeira vez na Liga Azule. Mas queremos fazer um bom campeonato”.
+
+As condições de trabalho, segundo o treinador, são boas e não há motivos de reclamação: “Quando falta alguma coisa a direcção apoia sempre, desde equipamento, transporte, alimentação e outras questões”.
+
+Actualmente, o grupo conta com 19 atletas, mas está previsto formar mais um plantel com 16, a fim de ajudarem as demais.
+
+            </p>
+            <div class="news-card-meta">
+              <span>Andrade Pacheco</span>
+              <span aria-hidden="true">|</span>
+              <time datetime="2026-02-17">17 Fev 2026</time>
+            </div>
+          </div>
+        </article>
+
+         <!-- Artigo 1: Contratacao -->
+        <article class="news-card" data-expanded="false">
+          <div class="news-card-image">
+            <img src="img/Moscavide alerta.png" alt="Moscavide alerta para o factor psicológico">
+            <!-- Badge de categoria sobre a imagem -->
+            <div class="news-card-badge">
+              <span class="badge badge--primary">em partida</span>
+            </div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">
+              <a href="#">Moscavide alerta sobre ausência de Sílvio Sousa</a>
+            </h3>
+            <p class="news-card-excerpt">
+           A ausência do internacional Sílvio de Sousa poderá causar impacto no seio da Selecção Nacional sénior masculina de basquetebol durante a disputa da Segunda Janela Africana de qualificação à Copa do Mundo do Qatar 2027, analisou o comentarista Eduardo Baptista Moscavide.
+           Em declarações ao Jornal de Angola sobre a preparação dos dodecacampeões africanos, Moscavide foi peremptório relativamente à ausência do poste de 2,6 metros. “Não há nenhuma dúvida de que o Sílvio de Sousa fará muita falta, sobretudo porque não vamos contar com o Jilson Bango por lesão”, afirmou, sublinhando o vazio aberto no jogo interior da equipa.
+
+O analista admite desconhecer as razões que levaram o jogador de 27 anos a solicitar dispensa, mas avança uma possível explicação.
+
+“É muito provável que, por estar numa equipa nova, onde não tem sido jogador do cinco inicial, nem utilizado por muito tempo, queira permanecer para uma melhor integração, com determinado tipo de treino e para conhecer melhor os colegas. Não vejo outras razões que não sejam estas”, referiu.
+
+Outra situação que suscita dúvidas prende-se com a possível utilização de Bruno Fernando. Segundo Moscavide, o atleta tem compromisso pelo clube no dia 24 e só poderá se juntar à Selecção no dia 25, em vésperas da competição.
+
+“Tenho algumas dúvidas quanto à presença do Bruno Fernandes. Juntar-se apenas no dia 25, sem qualquer integração prévia, não sei qual é a ideia do treinador, nem do próprio jogador”, observou, mas, ainda assim, reconhece o bom momento do atleta ao serviço do Partizan, da Sérvia.
+
+Sobre a chamada tardia de Wilson Cassav, Moscavide entende tratar-se de uma oportunidade de observação. O jovem, de 1,98 metros, actua nas posições quatro e cinco e surge como mais uma alternativa para o seleccionador avaliar, como outros que fazem parte desta convocatória.
+            </p>
+            <div class="news-card-meta">
+              <span>Stenio Carvalho</span>
+              <span aria-hidden="true">|</span>
+              <time datetime="2026-02-16">16 Fev 2026</time>
+            </div>
+          </div>
+        </article>
+
+         <!-- Artigo 1: Contratacao -->
+        <article class="news-card" data-expanded="false">
+          <div class="news-card-image">
+            <img src="img/primeira triagem basquetebol.png" alt="Sagrada Esperanca contrata avancado brasileiro">
+            <!-- Badge de categoria sobre a imagem -->
+            <div class="news-card-badge">
+              <span class="badge badge--primary">Basquetebol</span>
+            </div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">
+              <a href="#">Basquetebol: Primeira triagem à vista no grupo de Pep Clarós</a>
+            </h3>
+            <p class="news-card-excerpt">
+           O seleccionador nacional sénior masculino de basquetebol, Pep Clarós, poderá proceder à primeira triagem do grupo de trabalho até quarta-feira, no âmbito da preparação da Segunda Janela Africana de qualificação à Copa do Mundo do Qatar, agendada para o próximo ano.
+           A eliminatória decorre de 26 do corrente mês a 1 de Março, em Alexandria, Egipto, e nesta fase inicial, Pep Clarós orienta apenas 18 dos 24 jogadores convocados, todos vinculados a clubes do Campeonato Nacional.
+
+A dez dias do início da competição, o seleccionador precisa de reduzir, paulatinamente, o número de convocados para aprofundar rotinas, sistemas tácticos e dinâmicas específicas com os atletas que entram nas contas para a convocatória final.
+
+O trabalho com 24 pré-seleccionados alarga a base de observação numa primeira etapa, e permite avaliar comportamentos competitivos, capacidade de assimilação táctica e resposta física às cargas impostas pelo corpo técnico.
+
+Contudo, à medida que a competição se aproxima, o foco deverá tornar-se mais cirúrgico, pois um grupo menor possibilita sessões de treino mais específicas, maior incidência em situações de jogo simulado e melhor gestão das unidades, factores decisivos num torneio curto e de elevada exigência competitiva.
+
+O número de atletas a ser dispensados na primeira triagem continua a ser uma incógnita.
+
+Em declarações à imprensa, Pep Clarós destacou o empenho dos atletas que integram, pela primeira vez, o grupo de trabalho para a “Operação Alexandria”.
+
+“São jogadores que nunca estiveram na selecção. Estamos a trabalhar para assimilarem rapidamente a nossa filosofia, com atenção especial para aqueles que podem ficar entre os 12 eleitos. Ao mesmo tempo, temos de condicionar o trabalho para os que poderão integrar o grupo à última hora. O basquetebol atravessa um momento semelhante ao futebol, em que jogadores chegam às selecções um ou dois dias antes do início da competição. Isso é complicado quando falamos de apuramento para o Mundial”, referiu.
+
+O técnico espanhol considera que esta realidade deve merecer reflexão por parte da FIBA, e defende que o ideal seria dispor de um período de preparação mais alargado. “O normal seria trabalhar pelo menos cinco semanas com os convocados”, sublinhou.
+Angola está no Grupo D, ao lado do Uganda, adversário de estreia, Egipto e Mali.
+            </p>
+            <div class="news-card-meta">
+              <span>Alexandre Yova</span>
+              <span aria-hidden="true">|</span>
+              <time datetime="2026-02-16">16 Fev 2026</time>
+            </div>
+          </div>
+        </article>
+
+         <!-- Artigo 1: Contratacao -->
+        <article class="news-card" data-expanded="false">
+          <div class="news-card-image">
+            <img src="img/Silvio de sousa falha.png" alt="">
+            <!-- Badge de categoria sobre a imagem -->
+            <div class="news-card-badge">
+              <span class="badge badge--primary">Basquetebol</span>
+            </div>
+          </div>
+          <div class="news-card-body">
+            <h3 class="news-card-title font-display">
+              <a href="#">Sílvio de Sousa falha Janela de qualificação</a>
+            </h3>
+            <p class="news-card-excerpt">
+              O poste Sílvio de Sousa, 2,03 metros e 27 anos, falha a segunda Janela Africana de qualificação à Copa do Mundo Qatar’2027, anunciou sexta-feira o seleccionador nacional sénior masculino de basquetebol, Pep Clarós.
+              A revelação foi feita no fim da primeira sessão de treino realizada no Pavilhão Multiusos do Kilamba, que marcou o arranque da preparação da equipa para a etapa decisiva a disputar-se de 26 do corrente a 1 de Março, na cidade de Alexandria, Egipto.
+
+Segundo o técnico espanhol, o próprio jogador solicitou dispensa por razões pessoais, situação que obrigou a equipa técnica a reajustar o planeamento para a competição.
+
+Sílvio de Sousa representa actualmente o Maroussi B.C. da Grécia. O poste integrou a última Selecção Nacional que conquistou o título do Afrobasket, prova em que Angola se sagrou campeã africana pela 12.ª vez, em Luanda.
+
+A ausência do internacional pode ter acelerado a integração do poste do Interclube, Wilson Cassav, chamado aos trabalhos há quatro dias, cerca de duas semanas depois da divulgação da convocatória inicial.
+
+A inclusão do jogador surge como alternativa para reforçar o jogo interior do “cinco” nacional, numa fase em que cada detalhe pode ser determinante para a ambição de garantir presença no Mundial, o primeiro a ter lugar no Médio Oriente.
+
+Ontem, no treino inaugural, estiveram presentes os pré-convocados que evoluem no Unitel Basket, num ambiente marcado por intensidade e espírito competitivo. A equipa realizou sessão bi-diária e regressa hoje, às 9h00, ao Pavilhão Multiusos do Kilamba para o terceiro apronto, no prosseguimento da preparação com foco total na “operação” Alexandria.
+
+Quanto aos atletas que militam no exterior, o JA apurou que parte deles deve integrar o grupo na próxima semana, em função dos compromissos com os respectivos clubes, enquanto outros podem juntar-se directamente à equipa já na cidade egípcia, reforçando o leque de opções à disposição da equipa técnica. Angola está inserida no Grupo D, ao lado do Egipto, Mali e Uganda.
+            </p>
+            <div class="news-card-meta">
+              <span>Joao Pedro</span>
+              <span aria-hidden="true">|</span>
+              <time datetime="2026-02-14">14 Fev 2026</time>
+            </div>
+          </div>
+        </article>
+        
+      </div>
+    </section>
+
+    <!-- ============================================================
+         OPINIAO (Opinion Section)
+         Cartoes de artigos de opiniao com avatar do autor,
+         nome, funcao, titulo e excerto.
+         Grid de 3 colunas em desktop.
+         ============================================================ -->
+    <section class="opinion-section" aria-label="Opiniao">
+      
+      <!-- Cabecalho com link "Ver Todas" -->
+      <div class="section-header">
+        <div class="section-title-group">
+          <div class="section-bar section-bar--secondary" aria-hidden="true"></div>
+          <h2 class="section-title font-display">Opiniao</h2>
+        </div>
+        <button class="btn-add-opinion" aria-label="Adicionar opinião">Adicionar Opinião</button>
+      </div>
+
+      <!-- Grid de cartoes de opiniao -->
+      <div class="opinion-grid">
+        
+        <!-- Opiniao 1: Manuel Sousa -->
+        <article class="opinion-card">
+          <div class="opinion-card-header">
+            <!-- Avatar com iniciais do autor -->
+            <div class="opinion-avatar">MS</div>
+            <div>
+              <p class="opinion-author-name">Manuel Sousa</p>
+              <p class="opinion-author-role">Editor Chefe</p>
+            </div>
+          </div>
+          <h3 class="opinion-title font-display">
+            <a href="#">O Girabola precisa de investir na formacao</a>
+          </h3>
+          <p class="opinion-excerpt">
+            O futuro do futebol angolano depende do investimento na formacao de jovens talentos. 
+            Os clubes precisam de academias modernas...
+          </p>
+          <a href="#" class="opinion-read-more">Ler Mais</a>
+        </article>
+
+        <!-- Opiniao 2: Ana Martins -->
+        <article class="opinion-card">
+          <div class="opinion-card-header">
+            <div class="opinion-avatar">AM</div>
+            <div>
+              <p class="opinion-author-name">Ana Martins</p>
+              <p class="opinion-author-role">Analista Desportiva</p>
+            </div>
+          </div>
+          <h3 class="opinion-title font-display">
+            <a href="#">Basquetebol angolano: o gigante adormecido</a>
+          </h3>
+          <p class="opinion-excerpt">
+            Angola ja foi uma potencia africana no basquetebol. Com o investimento certo, 
+            podemos voltar ao topo do continente...
+          </p>
+          <a href="#" class="opinion-read-more">Ler Mais</a>
+        </article>
+
+        <!-- Opiniao 3: Carlos Mendes -->
+        <article class="opinion-card">
+          <div class="opinion-card-header">
+            <div class="opinion-avatar">CM</div>
+            <div>
+              <p class="opinion-author-name">Carlos Mendes</p>
+              <p class="opinion-author-role">Comentador</p>
+            </div>
+          </div>
+          <h3 class="opinion-title font-display">
+            <a href="#">A nova geracao dos Palancas Negras</a>
+          </h3>
+          <p class="opinion-excerpt">
+            Com jovens talentos a brilhar na Europa, a seleccao angolana tem motivos 
+            para sonhar com o regresso a uma fase final...
+          </p>
+          <a href="#" class="opinion-read-more">Ler Mais</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Modal para Adicionar Opinião -->
+    <div class="opinion-modal">
+      <div class="modal-content">
+        <button class="modal-close" aria-label="Fechar modal">&times;</button>
+        <h3 class="modal-title font-display">Adicione a Sua Opinião</h3>
+        <form class="opinion-form">
+          <div class="form-group">
+            <label for="opinion-name">Seu Nome *</label>
+            <input type="text" id="opinion-name" placeholder="Seu nome completo" required>
+          </div>
+          <div class="form-group">
+            <label for="opinion-role">Seu Cargo/Função *</label>
+            <input type="text" id="opinion-role" placeholder="Ex: Jornalista, Analista" required>
+          </div>
+          <div class="form-group">
+            <label for="opinion-title">Título da Opinião *</label>
+            <input type="text" id="opinion-title" placeholder="Título em maiúsculas" required>
+          </div>
+          <div class="form-group">
+            <label for="opinion-text">Sua Opinião *</label>
+            <textarea id="opinion-text" placeholder="Escreva a sua opinião aqui..." rows="6" required></textarea>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn-submit">Publicar Opinião</button>
+            <button type="button" class="btn-cancel" onclick="document.querySelector('.opinion-modal').classList.remove('active')">Cancelar</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- ============================================================
+         NEWSLETTER (Subscricao)
+         Seccao centralizada com formulario para subscricao
+         de newsletter por email. O formulario tem validacao
+         nativa do HTML5 com atributo required e type="email".
+         ============================================================ -->
+    <section class="newsletter-section" aria-label="Newsletter">
+      <div class="newsletter-container">
+        <h2 class="newsletter-title font-display">Receba as Noticias</h2>
+        <p class="newsletter-description">
+          Subscreva a nossa newsletter e receba as melhores noticias do desporto 
+          angolano directamente no seu email.
+        </p>
+        <!-- Formulario com validacao HTML5 nativa -->
+        <form class="newsletter-form">
+          <!-- Label acessivel escondida visualmente -->
+          <label for="newsletter-email" class="sr-only">O seu email</label>
+          <!-- Campo de email com validacao nativa -->
+          <input 
+            id="newsletter-email" 
+            type="email" 
+            placeholder="O seu email..." 
+            class="newsletter-input" 
+            required
+          >
+          <!-- Botao de submissao -->
+          <button type="submit" class="newsletter-button">Subscrever</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    
+    <!-- Grid do rodape -->
+    <div class="footer-grid">
+      
+      <!-- Coluna 1: Marca -->
+      <div>
+        <div class="footer-brand">
+          <!-- Icone pequeno do logo -->
+          <div class="footer-logo-icon">
+            <img src="img/logo-new.png" alt="GIBÉLÉ NEWS" class="footer-logo-img">
+          </div>
+          <span class="footer-brand-name font-display">GIBÉLÉ NEWS</span>
+        </div>
+        <p class="footer-brand-description">
+          O portal de referencia do desporto angolano. Noticias, resultados, 
+          analises e muito mais.
+        </p>
+      </div>
+
+      <!-- Coluna 2: Modalidades -->
+      <div>
+        <h3 class="footer-column-title">Modalidades</h3>
+        <ul class="footer-links">
+          <li><a href="#">Futebol</a></li>
+          <li><a href="#">Basquetebol</a></li>
+          <li><a href="#">Andebol</a></li>
+          <li><a href="#">Atletismo</a></li>
+        </ul>
+      </div>
+
+      <!-- Coluna 3: Competicoes -->
+      <div>
+        <h3 class="footer-column-title">Competicoes</h3>
+        <ul class="footer-links">
+          <li><a href="#">Girabola</a></li>
+          <li><a href="#">Taca de Angola</a></li>
+          <li><a href="#">Supertaca</a></li>
+          <li><a href="#">Liga Africana</a></li>
+          <li><a href="#">CAN</a></li>
+          <li><a href="#">Qualificacao Mundial</a></li>
+        </ul>
+      </div>
+
+      <!-- Coluna 4: Institucional -->
+      <div>
+        <h3 class="footer-column-title">Institucional</h3>
+        <ul class="footer-links">
+          <li><a href="sobre.html#sobre-nos">Sobre Nos</a></li>
+          <li><a href="sobre.html#equipa-editorial">Equipa Editorial</a></li>
+          <li><a href="sobre.html#termos-de-uso">Termos de Uso</a></li>
+          <li><a href="sobre.html#politica-privacidade">Politica de Privacidade</a></li>
+        </ul>
+      </div>
+    </div>
+
+      <!-- Seccao Adicional: Redes Sociais -->
+      <div class="footer-social-section">
+        <h3 class="font-display">Siga-nos</h3>
+        <p>Receba as notícias em primeira mão nas nossas redes sociais.</p>
+        <div class="social-links">
+          <a href="#" class="social-link">Facebook</a>
+          <a href="#" class="social-link">Instagram</a>
+        </div>
+      </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+<script src="js/interactions.js"></script></body>
+</html>

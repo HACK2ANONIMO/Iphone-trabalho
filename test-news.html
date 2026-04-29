@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<!--
+    ============================================================
+    ANGOLA DESPORTO - Página: Teste de Notícias
+    ============================================================
+
+    Tecnologias utilizadas:
+    - HTML simples para testes de layout e carregamento de notícias
+    - Estilos inline para prototipagem rápida
+
+    Uso:
+    Página de testes para verificar renderização e payloads de notícias.
+
+    Autor: Angola Desporto
+    Data: Fevereiro 2026
+    ============================================================
+-->
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste de Notícias - GIBÉLÉ NEWS</title>
+    <style>
+        body { font-family: Arial; padding: 20px; background: #f5f5f5; }
+        .container { max-width: 1000px; margin: 0 auto; }
+        .test { background: white; padding: 20px; margin: 20px 0; border-radius: 8px; }
+        .test h2 { margin-top: 0; color: #e74c3c; }
+        .test pre { background: #f0f0f0; padding: 15px; overflow-x: auto; }
+        .status { padding: 10px; border-radius: 4px; margin: 10px 0; }
+        .status.success { background: #d4edda; color: #155724; }
+        .status.error { background: #f8d7da; color: #721c24; }
+        button { padding: 10px 20px; background: #e74c3c; color: white; border: none; border-radius: 4px; cursor: pointer; }
+        button:hover { background: #c0392b; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔍 Teste de Notícias - GIBÉLÉ NEWS</h1>
+        
+        <div class="test">
+            <h2>1. Teste da API</h2>
+            <button onclick="testarAPI()">Testar API</button>
+            <div id="apiResult"></div>
+        </div>
+
+        <div class="test">
+            <h2>2. Teste do Carregamento de Notícias</h2>
+            <button onclick="testarCarregamento()">Testar Carregamento</button>
+            <div id="carregamentoResult"></div>
+        </div>
+
+        <div class="test">
+            <h2>3. Grid de Notícias (Result)</h2>
+            <div id="newsGrid" class="news-grid-tests"></div>
+        </div>
+
+        <div class="test">
+            <h2>4. Console (Logs)</h2>
+            <pre id="console"></pre>
+        </div>
+    </div>
+
+    <script>
+        const logs = [];
+        const originalLog = console.log;
+        const originalError = console.error;
+
+        console.log = function(...args) {
+            originalLog(...args);
+            logs.push('[LOG] ' + args.join(' '));
+            atualizarConsole();
+        };
+
+        console.error = function(...args) {
+            originalError(...args);
+            logs.push('[ERROR] ' + args.join(' '));
+            atualizarConsole();
+        };
+
+        function atualizarConsole() {
+            document.getElementById('console').textContent = logs.slice(-20).join('\n');
+        }
+
+        async function testarAPI() {
+            const result = document.getElementById('apiResult');
+            result.innerHTML = '<div class="status">Testando...</div>';
+
+            try {
+                const response = await fetch('/api/news/futebol');
+                const data = await response.json();
+                
+                if (response.ok) {
+                    result.innerHTML = `<div class="status success">✓ API funcionando! Retornou ${data.length} notícias</div>`;
+                    result.innerHTML += `<pre>${JSON.stringify(data.slice(0,1), null, 2)}</pre>`;
+                } else {
+                    result.innerHTML = `<div class="status error">✗ Erro: ${response.status}</div>`;
+                }
+            } catch (err) {
+                result.innerHTML = `<div class="status error">✗ Erro: ${err.message}</div>`;
+            }
+        }
+
+        async function testarCarregamento() {
+            const result = document.getElementById('carregamentoResult');
+            result.innerHTML = '<div class="status">Carregando...</div>';
+
+            try {
+                console.log('[TESTE] Iniciando carregamento');
+                const response = await fetch('/api/news/futebol');
+                const articles = await response.json();
+                
+                console.log(`[TESTE] Recebido ${articles.length} artigos`);
+
+                if (!Array.isArray(articles)) {
+                    throw new Error('Resposta não é um array');
+                }
+
+                const newsGrid = document.getElementById('newsGrid');
+                newsGrid.innerHTML = '';
+
+                articles.forEach((article, i) => {
+                    console.log(`[TESTE] Criando card ${i+1}: ${article.title}`);
+                    
+                    const card = document.createElement('div');
+                    card.className = 'test-card';
+                    card.innerHTML = `
+                        <h3>${article.title}</h3>
+                        <p><strong>Desempenho:</strong> ${article.description}</p>
+                        <p><strong>Autor:</strong> ${article.author}</p>
+                        <p><strong>Imagem:</strong> ${article.image}</p>
+                    `;
+                    newsGrid.appendChild(card);
+                });
+
+                result.innerHTML = `<div class="status success">✓ Carregadas ${articles.length} notícias com sucesso!</div>`;
+                
+            } catch (err) {
+                result.innerHTML = `<div class="status error">✗ Erro: ${err.message}</div>`;
+                console.error('[TESTE] Erro:', err);
+            }
+        }
+
+        console.log('[TESTE] Página de teste carregada');
+    </script>
+</body>
+</html>

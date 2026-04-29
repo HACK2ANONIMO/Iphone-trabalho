@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<!--
+  ============================================================
+  ANGOLA DESPORTO - Blog de Noticias Desportivo Angolano
+  ============================================================
+  
+  Tecnologias utilizadas:
+  - HTML5 semantico (header, nav, main, section, article, aside, footer)
+  - CSS3 puro (custom properties, flexbox, grid, animacoes, media queries)
+  - Zero dependencias externas (excepto Google Fonts)
+  
+  Estrutura do documento:
+  1. Header (cabecalho fixo com navegacao)
+  2. Resultados ao Vivo (barra de scores)
+  3. Hero Section (noticia de destaque)
+  4. Ultimas Noticias (grid de artigos)
+  5. Modalidades (categorias desportivas)
+  6. Em Tendencia (noticias mais lidas + proximos jogos)
+  7. Classificacao (tabela do Girabola)
+  8. Opiniao (artigos de colunistas)
+  9. Newsletter (formulario de subscricao)
+  10. Footer (rodape com links e redes sociais)
+  
+  Autor: Angola Desporto
+  Data: Fevereiro 2026
+  ============================================================
+-->
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="shortcut icon" href="img/favicon.ico">
+
+  
+  
+  <!-- Meta tags essenciais para o documento -->
+  <!-- Viewport responsivo - fundamental para mobile -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- SEO: descricao do site -->
+  <meta name="description" content="As melhores noticias do desporto angolano. Futebol, Basquetebol, Andebol, Atletismo e mais.">
+  
+  <!-- Titulo do site - aparece na aba do navegador -->
+  <title>GIBÉLÉ NEWS — O Pulsar do Desporto Angolano</title>
+  
+  <!-- Folha de estilos externa com todo o CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Saltar para o conteúdo</a>
+
+  <!-- ============================================================
+       HEADER (CABECALHO)
+       Cabecalho fixo no topo com 3 seccoes:
+       1. Barra superior (data + links)
+       2. Marca (logo + pesquisa)
+       3. Navegacao por categorias
+       ============================================================ -->
+  <header class="site-header">
+    
+    <!-- Barra superior com data e links secundarios -->
+    <div class="header-top-bar">
+      <!-- Data e localizacao -->
+      <span class="header-date">Luanda, Angola | 23 de Abril de 2026</span>
+      
+      <!-- Links secundarios - visiveis apenas em tablet+ -->
+      <div class="header-top-links">
+        <a href="sobre.html">Sobre</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="publicidade.html">Publicidade</a>
+      </div>
+    </div>
+
+    <!-- Seccao principal: logo e pesquisa -->
+    <div class="header-main">
+      <!-- Marca/Logo do site -->
+      <div class="header-brand">
+        <!-- Imagem do logo -->
+        <div class="header-logo-icon">
+          <img src="img/logo-new.png" alt="GIBÉLÉ NEWS - O Pulsar do Desporto Angolano" class="header-logo-image">
+        </div>
+        <div class="header-brand-text">
+          <h1 class="header-title">GIBÉLÉ NEWS</h1>
+          <p class="header-subtitle">O Pulsar do Desporto Angolano</p>
+        </div>
+      </div>
+
+      <!-- Campo de pesquisa - visivel apenas em desktop -->
+      <div class="header-search">
+        <div class="search-box">
+          <!-- Icone de lupa SVG -->
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"/>
+            <path d="m21 21-4.3-4.3"/>
+          </svg>
+          <!-- Input de pesquisa com label acessivel -->
+          <input type="search" placeholder="Pesquisar..." class="search-input" aria-label="Pesquisar no site">
+        </div>
+      </div>
+    </div>
+
+    <!-- Navegacao principal por categorias -->
+    <nav class="header-nav" aria-label="Menu principal">
+      <!-- Link activo tem a classe nav-link--active -->
+      <a href="index.html" class="nav-link nav-link--active">Inicio</a>
+      <a href="futebol.html" class="nav-link">Futebol</a>
+      <a href="basquetebol.html" class="nav-link">Basquetebol</a>
+      <a href="andebol.html" class="nav-link">Andebol</a>
+      <a href="atletismo.html" class="nav-link">Atletismo</a>
+      <a href="sobre.html" class="nav-link">SOBRE</a>
+    </nav>
+  </header>
+
+  <div class="overlay-fundo"></div>
+
+  <main id="main-content">
+
+    <!-- ============================================================
+         HERO PRINCIPAL — Destaque misto de modalidades
+         ============================================================ -->
+    <section class="hero-section" aria-label="Destaque do dia">
+      <div class="hero-grid">
+        <article class="hero-main">
+          <div class="hero-main-image">
+            <img src="img/ANGOLA VS ARGENTINA.webp" alt="Palancas Negras defrontam a Argentina">
+            <div class="hero-overlay"></div>
+            <div class="hero-main-content">
+              <span class="badge badge--primary">Destaque do dia</span>
+              <h2 class="hero-main-title font-display">
+                <a href="futebol.html">Angola vibra com o desporto: a semana que marca o país</a>
+              </h2>
+              <p class="hero-main-excerpt">
+                Das Palancas Negras ao AfroBasket, do andebol ao atletismo — um resumo do que de melhor se passou no desporto angolano.
+              </p>
+              <div class="article-meta">
+                <span>Por Redação Gibélé</span>
+                <span class="article-meta-separator" aria-hidden="true">|</span>
+                <time datetime="2026-04-23" class="article-date">23 Abr 2026</time>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <div class="hero-side">
+          <article class="hero-side-article">
+            <div class="hero-side-image">
+              <img src="img/afrobasket 2026.png" alt="Selecção de basquetebol">
+              <div class="hero-side-overlay"></div>
+              <div class="hero-side-content">
+                <span class="badge badge--secondary">Basquetebol</span>
+                <h3 class="hero-side-title font-display">
+                  <a href="basquetebol.html">Selecção prepara o AfroBasket 2026</a>
+                </h3>
+                <time datetime="2026-02-07" class="article-date">7 Fev 2026</time>
+              </div>
+            </div>
+          </article>
+
+          <article class="hero-side-article">
+            <div class="hero-side-image">
+              <img src="img/Angola a um passo do mundial de andebol.png" alt="Andebol angolano">
+              <div class="hero-side-overlay"></div>
+              <div class="hero-side-content">
+                <span class="badge badge--primary">Andebol</span>
+                <h3 class="hero-side-title font-display">
+                  <a href="andebol.html">Angola a um passo do Mundial de Andebol</a>
+                </h3>
+                <time datetime="2026-02-05" class="article-date">5 Fev 2026</time>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECÇÕES POR MODALIDADE — destaque de cada uma
+         ============================================================ -->
+
+    <!-- FUTEBOL -->
+    <section class="news-section" id="futebol" aria-label="Notícias de Futebol">
+      <div class="section-header">
+        <div class="section-title-group">
+          <div class="section-bar section-bar--primary" aria-hidden="true"></div>
+          <h2 class="section-title font-display">Futebol</h2>
+        </div>
+        <a href="futebol.html" class="section-link">Ver tudo de Futebol →</a>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <a href="futebol.html" class="news-card-image-wrap">
+            <img src="img/can 2025 senegal vence.png" alt="CAN 2025">
+          </a>
+          <div class="news-card-content">
+            <span class="badge badge--primary">Futebol</span>
+            <h3 class="news-card-title font-display"><a href="futebol.html">Senegal vence o CAN 2025</a></h3>
+            <p class="news-card-excerpt">Os Leões da Teranga conquistam mais um título continental ao bater Marrocos na final, somando o segundo CAN da sua história e confirmando o domínio do futebol da África Ocidental.</p>
+            <time datetime="2026-02-10" class="article-date">10 Fev 2026</time>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <a href="futebol.html" class="news-card-image-wrap">
+            <img src="img/angola classifica para can 2025.png" alt="Angola no CAN 2025">
+          </a>
+          <div class="news-card-content">
+            <span class="badge badge--primary">Futebol</span>
+            <h3 class="news-card-title font-display"><a href="futebol.html">Angola classifica-se para o CAN 2025</a></h3>
+            <p class="news-card-excerpt">As Palancas Negras carimbam o passaporte para a fase final após uma campanha de qualificação consistente, com vitórias decisivas fora de casa e renovada confiança do plantel para a competição continental.</p>
+            <time datetime="2026-01-28" class="article-date">28 Jan 2026</time>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <a href="futebol.html" class="news-card-image-wrap">
+            <img src="img/contrato com brasileiro.png" alt="Novo treinador">
+          </a>
+          <div class="news-card-content">
+            <span class="badge badge--primary">Futebol</span>
+            <h3 class="news-card-title font-display"><a href="futebol.html">Federação fecha contrato com técnico brasileiro</a></h3>
+            <p class="news-card-excerpt">A FAF apresenta o novo seleccionador com vasta experiência em selecções africanas e europeias, prometendo um projecto técnico de dois anos centrado em jovens talentos e numa identidade de jogo mais ofensiva.</p>
+            <time datetime="2026-02-02" class="article-date">2 Fev 2026</time>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <a href="futebol.html" class="news-card-image-wrap">
+            <img src="img/Petro vence.png" alt="Petro de Luanda na liderança do Girabola">
+          </a>
+          <div class="news-card-content">
+            <span class="badge badge--primary">Futebol</span>
+            <h3 class="news-card-title font-display"><a href="futebol.html">Petro de Luanda assume a liderança do Girabola</a></h3>
+            <p class="news-card-excerpt">Os tricolores reforçam o estatuto de candidatos ao título nacional após mais uma vitória convincente, somam agora cinco jogos consecutivos sem perder e abrem vantagem confortável sobre o 1.º de Agosto na tabela.</p>
+            <time datetime="2026-02-15" class="article-date">15 Fev 2026</time>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- BASQUETEBOL -->
+    <section class="news-section" id="basquetebol" aria-label="Notícias de Basquetebol">
+      <div class="section-header">
+        <div class="section-title-group">
+          <div class="section-bar section-bar--primary" aria-hidden="true"></div>
+          <h2 class="section-title font-display">Basquetebol</h2>
+        </div>
+        <a href="basquetebol.html" class="section-link">Ver tudo de Basquetebol →</a>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <a href="basquetebol.html" class="news-card-image-wrap">
+            <img src="img/Angola alberga Liga africana.png" alt="Liga africana">
+          </a>
+          <div class="news-card-content">
+            <span class="badge badge--secondary">Basquetebol</span>
+            <h3 class="news-card-title font-display"><a href="basquetebol.html">Angola alberga fase da Liga Africana</a></h3>
+            <p class="news-card-excerpt">O Pavilhão Multiusos de Luanda recebe os melhores clubes do continente para uma das fases mais decisivas da Basketball Africa League, com transmissão internacional e expectativa de grande adesão do público angolano.</p>
+            <time datetime="2026-02-12" class="article-date">12 Fev 2026</time>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <a href="basquetebol.html" class="news-card-image-wrap">
+            <img src="img/nba africa.png" alt="NBA Africa">
+          </a>
+          <div class="news-card-content">
+            <span class="badge badge--secondary">Basquetebol</span>
+            <h3 class="news-card-title font-display"><a href="basquetebol.html">NBA Africa de olho em talentos angolanos</a></h3>
+            <p class="news-card-excerpt">Scouts da NBA Africa visitam clubes de Luanda e do Huambo à procura de novas estrelas, com avaliações em treinos abertos e relatórios técnicos que poderão abrir as portas das ligas universitárias dos Estados Unidos.</p>
+            <time datetime="2026-02-09" class="article-date">9 Fev 2026</time>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <a href="basquetebol.html" class="news-card-image-wrap">
+            <img src="img/inicio do basquete nacional.png" alt="Início do nacional">
+          </a>
+          <div class="news-card-content">
+            <span class="badge badge--secondary">Basquetebol</span>
+            <h3 class="news-card-title font-display"><a href="basquetebol.html">Arranca o Campeonato Nacional</a></h3>
+            <p class="news-card-excerpt">Petro de Luanda e 1.º de Agosto surgem como principais candidatos ao título numa edição mais competitiva, com novos reforços internacionais e um calendário alargado que promete agitar o panorama do basquetebol nacional.</p>
+            <time datetime="2026-02-04" class="article-date">4 Fev 2026</time>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <a href="basquetebol.html" class="news-card-image-wrap">
+            <img src="img/peter jok reforça petro.png" alt="Peter Jok reforça o Petro">
+          </a>
+          <div class="news-card-content">
+            <span class="badge badge--secondary">Basquetebol</span>
+            <h3 class="news-card-title font-display"><a href="basquetebol.html">Peter Jok reforça o Petro de Luanda</a></h3>
+            <p class="news-card-excerpt">O extremo sul-sudanês com passagem pela NBA junta-se ao plantel tricolor para a recta final da temporada, trazendo experiência internacional e capacidade de finalização que devem elevar o nível ofensivo da equipa.</p>
+            <time datetime="2026-02-14" class="article-date">14 Fev 2026</time>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ANDEBOL -->
+    <section class="news-section" id="andebol" aria-label="Notícias de Andebol">
+      <div class="section-header">
+        <div class="section-title-group">
+          <div class="section-bar section-bar--primary" aria-hidden="true"></div>
+          <h2 class="section-title font-display">Andebol</h2>
+        </div>
+        <a href="andebol.html" class="section-link">Ver tudo de Andebol →</a>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <a href="andebol.html" class="news-card-image-wrap">
+            <img src="img/angola para os quartos de finais andebol.png" alt="Quartos de final">
+          </a>
+          <div class="news-card-content">
+            <span class="badge badge--primary">Andebol</span>
+            <h3 class="news-card-title font-display"><a href="andebol.html">Angola nos quartos-de-final do CAN de Andebol</a></h3>
+            <p class="news-card-excerpt">Uma vitória decisiva na última jornada da fase de grupos garante a continuidade na competição e devolve o sorriso aos adeptos, com a selecção a apresentar a sua melhor exibição desde o arranque do torneio.</p>
+            <time datetime="2026-02-11" class="article-date">11 Fev 2026</time>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <a href="andebol.html" class="news-card-image-wrap">
+            <img src="img/angola vence uganda andebol.png" alt="Angola vence Uganda">
+          </a>
+          <div class="news-card-content">
+            <span class="badge badge--primary">Andebol</span>
+            <h3 class="news-card-title font-display"><a href="andebol.html">Angola vence Uganda em jogo emocionante</a></h3>
+            <p class="news-card-excerpt">Triunfo suado das Pérolas Negras numa partida bem disputada e decidida apenas nos minutos finais, com destaque para a defesa angolana e para a exibição segura da guarda-redes que protagonizou várias defesas decisivas.</p>
+            <time datetime="2026-02-08" class="article-date">8 Fev 2026</time>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <a href="andebol.html" class="news-card-image-wrap">
+            <img src="img/mundial de Andebol.png" alt="Mundial de andebol">
+          </a>
+          <div class="news-card-content">
+            <span class="badge badge--primary">Andebol</span>
+            <h3 class="news-card-title font-display"><a href="andebol.html">Caminho aberto para o Mundial</a></h3>
+            <p class="news-card-excerpt">A selecção nacional sonha alto e prepara-se para o grande palco com um plano de estágios na Europa, jogos de preparação contra adversários de topo e o regresso de jogadores com experiência em campeonatos internacionais.</p>
+            <time datetime="2026-02-03" class="article-date">3 Fev 2026</time>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <a href="andebol.html" class="news-card-image-wrap">
+            <img src="img/Angola perde comEgito no can andebol.png" alt="Angola perde com o Egipto">
+          </a>
+          <div class="news-card-content">
+            <span class="badge badge--primary">Andebol</span>
+            <h3 class="news-card-title font-display"><a href="andebol.html">Angola cede frente ao Egipto no CAN</a></h3>
+            <p class="news-card-excerpt">Apesar de uma primeira parte equilibrada, as Pérolas Negras acabam por ceder perante a experiência dos Faraós, mas mantêm intactas as aspirações de qualificação para a próxima fase da prova continental.</p>
+            <time datetime="2026-02-06" class="article-date">6 Fev 2026</time>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ATLETISMO -->
+    <section class="news-section" id="atletismo" aria-label="Notícias de Atletismo">
+      <div class="section-header">
+        <div class="section-title-group">
+          <div class="section-bar section-bar--primary" aria-hidden="true"></div>
+          <h2 class="section-title font-display">Atletismo</h2>
+        </div>
+        <a href="atletismo.html" class="section-link">Ver tudo de Atletismo →</a>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <a href="atletismo.html" class="news-card-image-wrap">
+            <img src="img/angola conquista duplo ouro.png" alt="Duplo ouro">
+          </a>
+          <div class="news-card-content">
+            <span class="badge badge--secondary">Atletismo</span>
+            <h3 class="news-card-title font-display"><a href="atletismo.html">Angola conquista duplo ouro</a></h3>
+            <p class="news-card-excerpt">Atletas angolanos brilham nos Jogos Africanos e enchem o país de orgulho ao subirem ao lugar mais alto do pódio em duas provas distintas, confirmando o trabalho consistente das últimas épocas e elevando o nome do atletismo nacional.</p>
+            <time datetime="2026-02-13" class="article-date">13 Fev 2026</time>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <a href="atletismo.html" class="news-card-image-wrap">
+            <img src="img/Atletismo em Alta.png" alt="Atletismo em alta">
+          </a>
+          <div class="news-card-content">
+            <span class="badge badge--secondary">Atletismo</span>
+            <h3 class="news-card-title font-display"><a href="atletismo.html">Atletismo em alta nas provas regionais</a></h3>
+            <p class="news-card-excerpt">Várias marcas pessoais foram batidas no fim-de-semana em provas espalhadas pelas províncias do país, com destaque para os jovens atletas que continuam a surpreender e a reforçar a base da modalidade em Angola.</p>
+            <time datetime="2026-02-06" class="article-date">6 Fev 2026</time>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <a href="atletismo.html" class="news-card-image-wrap">
+            <img src="img/Abertura do calendario atletismo.png" alt="Calendário 2026">
+          </a>
+          <div class="news-card-content">
+            <span class="badge badge--secondary">Atletismo</span>
+            <h3 class="news-card-title font-display"><a href="atletismo.html">Abertura do calendário 2026</a></h3>
+            <p class="news-card-excerpt">As principais provas da temporada já têm data marcada, com um calendário mais alargado, novas etapas regionais e o regresso de competições internacionais que prometem dinamizar a modalidade ao longo de todo o ano.</p>
+            <time datetime="2026-01-30" class="article-date">30 Jan 2026</time>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <a href="atletismo.html" class="news-card-image-wrap">
+            <img src="img/adelaide machado atletismo.png" alt="Adelaide Machado">
+          </a>
+          <div class="news-card-content">
+            <span class="badge badge--secondary">Atletismo</span>
+            <h3 class="news-card-title font-display"><a href="atletismo.html">Adelaide Machado bate recorde nacional</a></h3>
+            <p class="news-card-excerpt">A atleta angolana volta a inscrever o seu nome na história da modalidade ao melhorar a sua própria marca, num desempenho que reforça as expectativas para os próximos campeonatos africanos e mundiais de pista coberta.</p>
+            <time datetime="2026-02-09" class="article-date">9 Fev 2026</time>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         MODALIDADES (Sport Categories) — mesmo bloco das outras páginas
+         ============================================================ -->
+    <section class="categories-section" aria-label="Categorias desportivas">
+      <div class="section-header">
+        <div class="section-title-group">
+          <div class="section-bar section-bar--primary" aria-hidden="true"></div>
+          <h2 class="section-title font-display">Modalidades</h2>
+        </div>
+      </div>
+
+      <div class="categories-grid">
+        <a href="futebol.html" class="category-card">
+          <div class="category-card-image">
+            <img src="img/Seleção.png" alt="Futebol">
+            <div class="category-overlay"></div>
+            <div class="category-content">
+              <h3 class="category-name font-display">Futebol</h3>
+              <p class="category-description">Girabola, Taca de Angola e mais</p>
+              <span class="category-count">124 artigos</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="basquetebol.html" class="category-card">
+          <div class="category-card-image">
+            <img src="img/lendas do basket,png.jpeg" alt="Basquetebol">
+            <div class="category-overlay"></div>
+            <div class="category-content">
+              <h3 class="category-name font-display">Basquetebol</h3>
+              <p class="category-description">Liga nacional e AfroBasket</p>
+              <span class="category-count">56 artigos</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="andebol.html" class="category-card">
+          <div class="category-card-image">
+            <img src="img/andebol.png" alt="Andebol">
+            <div class="category-overlay"></div>
+            <div class="category-content">
+              <h3 class="category-name font-display">Andebol</h3>
+              <p class="category-description">Campeonato e seleccao</p>
+              <span class="category-count">38 artigos</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="atletismo.html" class="category-card">
+          <div class="category-card-image">
+            <img src="img/atletismo.png" alt="Atletismo">
+            <div class="category-overlay"></div>
+            <div class="category-content">
+              <h3 class="category-name font-display">Atletismo</h3>
+              <p class="category-description">Provas nacionais e internacionais</p>
+              <span class="category-count">42 artigos</span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         OPINIÃO (Opinion Section)
+         ============================================================ -->
+    <section class="opinion-section" aria-label="Opiniao">
+      <div class="section-header">
+        <div class="section-title-group">
+          <div class="section-bar section-bar--secondary" aria-hidden="true"></div>
+          <h2 class="section-title font-display">Opiniao</h2>
+        </div>
+        <button class="btn-add-opinion" aria-label="Adicionar opinião">+ Adicionar Opinião</button>
+      </div>
+
+      <div class="opinion-grid">
+        <article class="opinion-card">
+          <div class="opinion-card-header">
+            <div class="opinion-avatar">MS</div>
+            <div>
+              <p class="opinion-author-name">Manuel Sousa</p>
+              <p class="opinion-author-role">Editor Chefe</p>
+            </div>
+          </div>
+          <h3 class="opinion-title font-display">
+            <a href="#">O Girabola precisa de investir na formacao</a>
+          </h3>
+          <p class="opinion-excerpt">
+            O futuro do futebol angolano depende do investimento na formacao de jovens talentos.
+            Os clubes precisam de academias modernas...
+          </p>
+          <a href="#" class="opinion-read-more">Ler Mais</a>
+        </article>
+
+        <article class="opinion-card">
+          <div class="opinion-card-header">
+            <div class="opinion-avatar">AM</div>
+            <div>
+              <p class="opinion-author-name">Ana Martins</p>
+              <p class="opinion-author-role">Analista Desportiva</p>
+            </div>
+          </div>
+          <h3 class="opinion-title font-display">
+            <a href="#">Basquetebol angolano: o gigante adormecido</a>
+          </h3>
+          <p class="opinion-excerpt">
+            Angola ja foi uma potencia africana no basquetebol. Com o investimento certo,
+            podemos voltar ao topo do continente...
+          </p>
+          <a href="#" class="opinion-read-more">Ler Mais</a>
+        </article>
+
+        <article class="opinion-card">
+          <div class="opinion-card-header">
+            <div class="opinion-avatar">CM</div>
+            <div>
+              <p class="opinion-author-name">Carlos Mendes</p>
+              <p class="opinion-author-role">Comentador</p>
+            </div>
+          </div>
+          <h3 class="opinion-title font-display">
+            <a href="#">A nova geracao dos Palancas Negras</a>
+          </h3>
+          <p class="opinion-excerpt">
+            Com jovens talentos a brilhar na Europa, a seleccao angolana tem motivos
+            para sonhar com o regresso a uma fase final...
+          </p>
+          <a href="#" class="opinion-read-more">Ler Mais</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Modal Adicionar Opinião -->
+    <div class="opinion-modal">
+      <div class="modal-content">
+        <button class="modal-close" aria-label="Fechar modal">&times;</button>
+        <h3 class="modal-title font-display">Adicione a Sua Opinião</h3>
+        <form class="opinion-form">
+          <div class="form-group">
+            <label for="opinion-name">Seu Nome *</label>
+            <input type="text" id="opinion-name" placeholder="Seu nome completo" required>
+          </div>
+          <div class="form-group">
+            <label for="opinion-role">Seu Cargo/Função *</label>
+            <input type="text" id="opinion-role" placeholder="Ex: Jornalista, Analista" required>
+          </div>
+          <div class="form-group">
+            <label for="opinion-title">Título da Opinião *</label>
+            <input type="text" id="opinion-title" placeholder="Título em maiúsculas" required>
+          </div>
+          <div class="form-group">
+            <label for="opinion-text">Sua Opinião *</label>
+            <textarea id="opinion-text" placeholder="Escreva a sua opinião aqui..." rows="6" required></textarea>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn-submit">Publicar Opinião</button>
+            <button type="button" class="btn-cancel" onclick="document.querySelector('.opinion-modal').classList.remove('active')">Cancelar</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- ============================================================
+         NEWSLETTER (Subscricao)
+         ============================================================ -->
+    <section class="newsletter-section" aria-label="Newsletter">
+      <div class="newsletter-container">
+        <h2 class="newsletter-title font-display">Receba as Noticias</h2>
+        <p class="newsletter-description">
+          Subscreva a nossa newsletter e receba as melhores noticias do desporto
+          angolano directamente no seu email.
+        </p>
+        <form class="newsletter-form">
+          <label for="newsletter-email" class="sr-only">O seu email</label>
+          <input
+            id="newsletter-email"
+            type="email"
+            placeholder="O seu email..."
+            class="newsletter-input"
+            required
+          >
+          <button type="submit" class="newsletter-button">Subscrever</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    
+    <!-- Grid do rodape -->
+    <div class="footer-grid">
+      
+      <!-- Coluna 1: Marca -->
+      <div>
+        <div class="footer-brand">
+          <!-- Icone pequeno do logo -->
+          <div class="footer-logo-icon">
+            <img src="img/logo-new.png" alt="GIBÉLÉ NEWS" class="footer-logo-img">
+          </div>
+          <span class="footer-brand-name font-display">GIBÉLÉ NEWS</span>
+        </div>
+        <p class="footer-brand-description">
+          O portal de referencia do desporto angolano. Noticias, resultados, 
+          analises e muito mais.
+        </p>
+      </div>
+
+      <!-- Coluna 2: Modalidades -->
+      <div>
+        <h3 class="footer-column-title">Modalidades</h3>
+        <ul class="footer-links">
+          <li><a href="#">Futebol</a></li>
+          <li><a href="#">Basquetebol</a></li>
+          <li><a href="#">Andebol</a></li>
+          <li><a href="#">Atletismo</a></li>
+        </ul>
+      </div>
+
+      <!-- Coluna 3: Competicoes -->
+      <div>
+        <h3 class="footer-column-title">Competicoes</h3>
+        <ul class="footer-links">
+          <li><a href="#">Girabola</a></li>
+          <li><a href="#">Taca de Angola</a></li>
+          <li><a href="#">Supertaca</a></li>
+          <li><a href="#">Liga Africana</a></li>
+          <li><a href="#">CAN</a></li>
+          <li><a href="#">Qualificacao Mundial</a></li>
+        </ul>
+      </div>
+
+      <!-- Coluna 4: Institucional -->
+      <div>
+        <h3 class="footer-column-title">Institucional</h3>
+        <ul class="footer-links">
+          <li><a href="sobre.html">Sobre Nos</a></li>
+          <li><a href="#">Equipa Editorial</a></li>
+          <li><a href="#">Contacto</a></li>
+          <li><a href="#">Termos de Uso</a></li>
+          <li><a href="#">Politica de Privacidade</a></li>
+        </ul>
+      </div>
+    </div>
+
+      <!-- Seccao Adicional: Redes Sociais -->
+      <div class="footer-social-section">
+        <h3 class="font-display">Siga-nos</h3>
+        <p>Receba as notícias em primeira mão nas nossas redes sociais.</p>
+        <div class="social-links">
+          <a href="#" class="social-link">Facebook</a>
+          <a href="#" class="social-link">Instagram</a>
+        </div>
+      </div>
+
+  </footer>
+
+  <script src="js/script.js"></script>
+<script src="js/interactions.js"></script></body>
+</html>
